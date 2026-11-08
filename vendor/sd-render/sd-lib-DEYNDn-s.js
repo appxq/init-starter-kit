@@ -10675,7 +10675,7 @@ const Fg = /* @__PURE__ */ H(Ef, [["render", Cg], ["__scopeId", "data-v-a7415a16
 function uo(e) {
   return e.includes("admin") || e.includes("super");
 }
-const _g = Fs(() => import("./sd-render-D8TtNNS9.js").then((e) => e.S)), Dg = U({
+const _g = Fs(() => import("./sd-render-psfe_Lu3.js").then((e) => e.S)), Dg = U({
   name: "SdCrudForm",
   components: {
     SdFormRenderAsync: _g
