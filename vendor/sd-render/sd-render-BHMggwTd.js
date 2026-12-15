@@ -1,7 +1,7 @@
-import { defineComponent as C, inject as z, openBlock as l, createElementBlock as c, normalizeClass as S, renderSlot as Le, createBlock as a, withCtx as u, createTextVNode as O, toDisplayString as y, createCommentVNode as b, getCurrentInstance as Qe, withDirectives as Q, resolveDynamicComponent as N, mergeProps as te, Fragment as v, renderList as T, vShow as X, resolveComponent as Z, normalizeStyle as j, createSlots as Y, createElementVNode as F, createVNode as h, computed as _, useCssVars as Ye, withModifiers as U, ref as R, nextTick as Ei, reactive as $i, markRaw as ie, h as Li } from "vue";
-import { aj as I, ak as ji, W as V, al as Xe, am as D, an as E, ao as pe, ap as we, aq as Di, ar as oe, as as Ti, at as Vi, au as Ui, av as zi, aw as _e, ax as Bi, ay as Ai, az as Ni, aA as Hi, aB as $e, aC as Ce, aD as Wi, aE as qi, aF as A, aG as q, a as Gi, aH as Ji, t as xe, c as ei, N as Ki, d as Zi, e as Qi, f as Yi, g as Xi, i as ii, J as re, p as le, q as ti, s as Se, r as oi, aI as _i, aJ as Ie, D as Re, E as xi, F as li, O as et, aK as ni, aL as it, aM as tt, aN as si, aO as ri, aP as ze, aQ as Be, aR as Ae, aS as ve, aT as ot, aU as lt, aV as nt, aW as st, aX as rt, G as ai, aY as at, H as dt, aZ as di, Q as ut, K as ui, a_ as ce, m as je, L as ft, P as pt, M as fi, a$ as mt, b0 as ht, V as ct, n as pi, _ as mi, b1 as bt, b2 as gt, b3 as Ft, b4 as yt, b5 as vt, b6 as wt, b7 as Ct, b8 as ke, X as St, b9 as It, ba as Rt, bb as Mt, j as kt, k as Pt } from "./sd-lib-DEYNDn-s.js";
-import { useMediaQuery as Ot } from "@vueuse/core";
-import { ElTag as ae, ElCard as hi, ElTooltip as de, ElIcon as be, ElCollapse as Et, ElCollapseItem as $t, ElCol as ge, ElRow as Fe, ElScrollbar as Lt, ElSpace as jt, ElButton as W, ElTabs as Dt, ElTabPane as Tt, ElAlert as ci, ElFormItem as bi, ElInput as ye, ElAvatar as Vt, ElDialog as Me, ElButtonGroup as Ut, ElPopconfirm as he, ElBadge as zt, ElCheckboxGroup as Bt, ElCheckboxButton as At, ElCheckbox as Nt, ElColorPicker as Ht, ElDivider as gi, ElDropdown as Wt, ElDropdownMenu as qt, ElDropdownItem as Gt, ElUpload as De, ElAutocomplete as Jt, ElImage as Fi, ElLink as Kt, ElInputNumber as Zt, ElInputOtp as Qt, ElProgress as Yt, ElRadioGroup as yi, ElRadioButton as Xt, ElRadio as vi, ElRate as _t, ElSegmented as xt, ElSelect as eo, ElOption as io, ElSlider as to, ElStatistic as oo, ElSteps as lo, ElStep as no, ElSwitch as so, ElInputTag as ro, ElText as ao, ElTimePicker as wi, ElTimeSelect as uo, ElTour as fo, ElTourStep as po, ElForm as mo, ElLoadingDirective as ho } from "element-plus/es";
+import { defineComponent as C, inject as z, openBlock as l, createElementBlock as c, normalizeClass as S, renderSlot as Ve, createBlock as a, withCtx as f, createTextVNode as O, toDisplayString as y, createCommentVNode as b, getCurrentInstance as xe, withDirectives as Q, resolveDynamicComponent as N, mergeProps as oe, Fragment as v, renderList as T, vShow as _, resolveComponent as Z, normalizeStyle as j, createSlots as X, createElementVNode as F, createVNode as h, computed as x, useCssVars as ei, withModifiers as U, ref as R, nextTick as Di, reactive as Ti, markRaw as Y, h as Vi } from "vue";
+import { ak as I, al as Ui, X as V, am as ii, an as D, ao as E, ap as pe, aq as Se, ar as zi, as as ee, at as Bi, au as Ai, av as Ni, aw as Hi, ax as ti, ay as Wi, az as qi, aA as Gi, aB as Ji, aC as Te, aD as Ie, aE as Ki, aF as Zi, aG as A, aH as q, a as Qi, aI as Yi, t as oi, c as li, O as Xi, d as _i, e as xi, f as et, g as it, i as ni, K as re, p as le, q as si, s as Re, r as ri, aJ as tt, u as Me, aK as Pe, E as Oe, F as ot, G as ai, P as lt, aL as di, aM as nt, aN as st, aO as fi, aP as ui, aQ as He, aR as We, aS as qe, aT as ve, aU as rt, aV as at, aW as dt, aX as ft, aY as ut, H as pi, aZ as pt, I as mt, a_ as mi, R as ht, L as hi, a$ as ce, m as Ue, M as ct, Q as bt, N as ci, b0 as gt, b1 as Ft, W as yt, n as bi, _ as gi, b2 as vt, b3 as wt, b4 as Ct, b5 as St, b6 as It, b7 as Rt, b8 as Mt, b9 as $e, Y as kt, ba as Pt, bb as Ot, bc as Et, j as $t, k as Lt } from "./sd-lib-C3PT0qeE.js";
+import { useMediaQuery as jt } from "@vueuse/core";
+import { ElTag as ae, ElCard as Fi, ElTooltip as de, ElIcon as be, ElCollapse as Dt, ElCollapseItem as Tt, ElCol as ge, ElRow as Fe, ElScrollbar as Vt, ElSpace as Ut, ElButton as W, ElTabs as zt, ElTabPane as Bt, ElAlert as yi, ElFormItem as vi, ElInput as ye, ElAvatar as At, ElDialog as Ee, ElButtonGroup as Nt, ElPopconfirm as he, ElBadge as Ht, ElCheckboxGroup as Wt, ElCheckboxButton as qt, ElCheckbox as Gt, ElColorPicker as Jt, ElDivider as wi, ElDropdown as Kt, ElDropdownMenu as Zt, ElDropdownItem as Qt, ElUpload as ze, ElAutocomplete as Yt, ElImage as Ci, ElLink as Xt, ElInputNumber as _t, ElInputOtp as xt, ElProgress as eo, ElRadioGroup as Si, ElRadioButton as io, ElRadio as Ii, ElRate as to, ElSegmented as oo, ElSelect as lo, ElOption as no, ElSlider as so, ElStatistic as ro, ElSteps as ao, ElStep as fo, ElSwitch as uo, ElInputTag as po, ElText as mo, ElTimePicker as Ri, ElTimeSelect as ho, ElTour as co, ElTourStep as bo, ElForm as go, ElLoadingDirective as Fo } from "element-plus/es";
 import "element-plus/es/components/base/style/index";
 import "element-plus/es/components/card/style/index";
 import "element-plus/es/components/icon/style/index";
@@ -13,7 +13,7 @@ import "element-plus/es/components/col/style/index";
 import "element-plus/es/components/scrollbar/style/index";
 import "element-plus/es/components/space/style/index";
 import "element-plus/es/components/button/style/index";
-import { ElMessage as x, ElMessageBox as ne, ElNotification as Ci, ElLoading as co } from "element-plus";
+import { ElMessage as ie, ElMessageBox as ne, ElNotification as Mi, ElLoading as yo } from "element-plus";
 import "element-plus/es/components/tabs/style/index";
 import "element-plus/es/components/tab-pane/style/index";
 import "element-plus/es/components/tag/style/index";
@@ -36,15 +36,15 @@ import "element-plus/es/components/dropdown-menu/style/index";
 import "element-plus/es/components/dropdown-item/style/index";
 import "element-plus/es/components/upload/style/index";
 import "element-plus/es/components/autocomplete/style/index";
-import bo from "fuse.js";
+import vo from "fuse.js";
 import "element-plus/es/components/image/style/index";
-import { Mode as go } from "vanilla-jsoneditor";
-import Fo from "json-editor-vue";
+import { Mode as wo } from "vanilla-jsoneditor";
+import Co from "json-editor-vue";
 import "element-plus/es/components/link/style/index";
 import "element-plus/es/components/input-number/style/index";
 import "element-plus/es/components/input-otp/style/index";
 import "element-plus/es/components/progress/style/index";
-import yo from "@chenfengyuan/vue-qrcode";
+import So from "@chenfengyuan/vue-qrcode";
 import "element-plus/es/components/radio-group/style/index";
 import "element-plus/es/components/radio/style/index";
 import "element-plus/es/components/radio-button/style/index";
@@ -64,8 +64,8 @@ import "element-plus/es/components/form-item/style/index";
 import "element-plus/es/components/time-select/style/index";
 import "element-plus/es/components/tour/style/index";
 import "element-plus/es/components/tour-step/style/index";
-import { useRoute as Si, useRouter as Ii } from "vue-router";
-import { Panel as vo, Handle as wo, VueFlow as Co } from "@vue-flow/core";
+import { useRoute as ki, useRouter as Pi } from "vue-router";
+import { Panel as Io, Handle as Ro, VueFlow as Mo } from "@vue-flow/core";
 import "@vue-flow/core/dist/style.css";
 import "@vue-flow/core/dist/theme-default.css";
 import "element-plus/es/components/loading/style/index";
@@ -94,30 +94,31 @@ import "element-plus/es/locale/lang/th";
 import "element-plus/es/components/date-picker-panel/style/index";
 import "element-plus/es/components/tree-v2/style/index";
 import "element-plus/es/components/drawer/style/index";
-import { AES as So, pad as Io, mode as Ro, enc as Ri } from "crypto-ts";
-import Mo from "node-rsa";
-const Pe = /* @__PURE__ */ Object.assign({ "./affix-render.vue": () => Promise.resolve().then(() => To), "./card-render.vue": () => Promise.resolve().then(() => el), "./collapse-render.vue": () => Promise.resolve().then(() => nl), "./grid-render.vue": () => Promise.resolve().then(() => fl), "./object-group-render.vue": () => Promise.resolve().then(() => cl), "./scrollbar-render.vue": () => Promise.resolve().then(() => yl), "./space-render.vue": () => Promise.resolve().then(() => Sl), "./sub-form-render.vue": () => Promise.resolve().then(() => El), "./tab-render.vue": () => Promise.resolve().then(() => Tl), "./table-render.vue": () => Promise.resolve().then(() => Hl) }), ko = {
+import "element-plus/es/components/empty/style/index";
+import { AES as ko, pad as Po, mode as Oo, enc as Oi } from "crypto-ts";
+import Eo from "node-rsa";
+const Le = /* @__PURE__ */ Object.assign({ "./affix-render.vue": () => Promise.resolve().then(() => Bo), "./card-render.vue": () => Promise.resolve().then(() => ll), "./collapse-render.vue": () => Promise.resolve().then(() => dl), "./grid-render.vue": () => Promise.resolve().then(() => cl), "./object-group-render.vue": () => Promise.resolve().then(() => yl), "./scrollbar-render.vue": () => Promise.resolve().then(() => Sl), "./space-render.vue": () => Promise.resolve().then(() => kl), "./sub-form-render.vue": () => Promise.resolve().then(() => Dl), "./tab-render.vue": () => Promise.resolve().then(() => Bl), "./table-render.vue": () => Promise.resolve().then(() => Jl) }), $o = {
   install(e) {
-    for (const i in Pe)
-      Pe[i] && Pe[i]().then((t) => {
+    for (const i in Le)
+      Le[i] && Le[i]().then((t) => {
         const o = t.default.name;
         o && e.component(o, t.default);
       });
   }
-}, Oe = /* @__PURE__ */ Object.assign({ "./alert-ui.vue": () => Promise.resolve().then(() => _l), "./apexchart-ui.vue": () => Promise.resolve().then(() => on), "./autonumber-input.vue": () => Promise.resolve().then(() => hn), "./avatar-ui.vue": () => Promise.resolve().then(() => Fn), "./btn-editor-input.vue": () => Promise.resolve().then(() => Rn), "./button-ui.vue": () => Promise.resolve().then(() => On), "./calendar-ui.vue": () => Promise.resolve().then(() => jn), "./carousel-ui.vue": () => Promise.resolve().then(() => Un), "./cascader-form-input.vue": () => Promise.resolve().then(() => Nn), "./chart-ui.vue": () => Promise.resolve().then(() => Gn), "./checkbox-input.vue": () => Promise.resolve().then(() => Qn), "./code-input.vue": () => Promise.resolve().then(() => es), "./color-input.vue": () => Promise.resolve().then(() => ls), "./crop-upload-input.vue": () => Promise.resolve().then(() => as), "./datagrid-form-ui.vue": () => Promise.resolve().then(() => ps), "./datagrid-sql-ui.vue": () => Promise.resolve().then(() => bs), "./date-input.vue": () => Promise.resolve().then(() => vs), "./date-panel-input.vue": () => Promise.resolve().then(() => Is), "./date-range-input.vue": () => Promise.resolve().then(() => Ps), "./divider-ui.vue": () => Promise.resolve().then(() => Ls), "./drawing-input.vue": () => Promise.resolve().then(() => Bs), "./dropdown-ui.vue": () => Promise.resolve().then(() => Ws), "./dynamic-input.vue": () => Promise.resolve().then(() => Ks), "./file-upload-input.vue": () => Promise.resolve().then(() => or), "./group-list-input.vue": () => Promise.resolve().then(() => rr), "./html-input.vue": () => Promise.resolve().then(() => fr), "./html-ui.vue": () => Promise.resolve().then(() => cr), "./icon-input.vue": () => Promise.resolve().then(() => yr), "./image-ui.vue": () => Promise.resolve().then(() => Ir), "./json-input.vue": () => Promise.resolve().then(() => Pr), "./liff-ui.vue": () => Promise.resolve().then(() => Lr), "./link-ui.vue": () => Promise.resolve().then(() => Vr), "./list-ui.vue": () => Promise.resolve().then(() => Ar), "./local-agent-ui.vue": () => Promise.resolve().then(() => Gr), "./map-input.vue": () => Promise.resolve().then(() => oa), "./map-view.vue": () => Promise.resolve().then(() => ra), "./masked-input.vue": () => Promise.resolve().then(() => pa), "./multiple-date.vue": () => Promise.resolve().then(() => ba), "./number-input.vue": () => Promise.resolve().then(() => Ca), "./objectid-input.vue": () => Promise.resolve().then(() => Ma), "./otp-input.vue": () => Promise.resolve().then(() => Ea), "./picture-upload-input.vue": () => Promise.resolve().then(() => Ba), "./progress-ui.vue": () => Promise.resolve().then(() => Wa), "./qrcode-ui.vue": () => Promise.resolve().then(() => Ka), "./radio-input.vue": () => Promise.resolve().then(() => Xa), "./radio-text-input.vue": () => Promise.resolve().then(() => id), "./rate-input.vue": () => Promise.resolve().then(() => nd), "./record-ui.vue": () => Promise.resolve().then(() => ud), "./report-ui.vue": () => Promise.resolve().then(() => hd), "./scan-code-ui.vue": () => Promise.resolve().then(() => Fd), "./segmented-ui.vue": () => Promise.resolve().then(() => Cd), "./select-data-input.vue": () => Promise.resolve().then(() => Md), "./select-form-input.vue": () => Promise.resolve().then(() => Ed), "./select-input.vue": () => Promise.resolve().then(() => Dd), "./select-path-input.vue": () => Promise.resolve().then(() => zd), "./select-sql-input.vue": () => Promise.resolve().then(() => Hd), "./side-menu-ui.vue": () => Promise.resolve().then(() => Jd), "./slider-input.vue": () => Promise.resolve().then(() => Yd), "./smart-card-ui.vue": () => Promise.resolve().then(() => eu), "./statistic-ui.vue": () => Promise.resolve().then(() => du), "./step-ui.vue": () => Promise.resolve().then(() => mu), "./svg-input.vue": () => Promise.resolve().then(() => Fu), "./svg-ui.vue": () => Promise.resolve().then(() => Cu), "./switch-input.vue": () => Promise.resolve().then(() => Pu), "./tags-input.vue": () => Promise.resolve().then(() => Du), "./text-input.vue": () => Promise.resolve().then(() => zu), "./text-ui.vue": () => Promise.resolve().then(() => Hu), "./textarea-input.vue": () => Promise.resolve().then(() => Ju), "./time-input.vue": () => Promise.resolve().then(() => Yu), "./time-range-input.vue": () => Promise.resolve().then(() => ef), "./time-select-input.vue": () => Promise.resolve().then(() => nf), "./tour-ui.vue": () => Promise.resolve().then(() => df), "./tree-ui.vue": () => Promise.resolve().then(() => mf), "./vue-ui.vue": () => Promise.resolve().then(() => gf) }), Po = {
+}, je = /* @__PURE__ */ Object.assign({ "./alert-ui.vue": () => Promise.resolve().then(() => on), "./apexchart-ui.vue": () => Promise.resolve().then(() => rn), "./autonumber-input.vue": () => Promise.resolve().then(() => Fn), "./avatar-ui.vue": () => Promise.resolve().then(() => Cn), "./btn-editor-input.vue": () => Promise.resolve().then(() => On), "./button-ui.vue": () => Promise.resolve().then(() => jn), "./calendar-ui.vue": () => Promise.resolve().then(() => Un), "./carousel-ui.vue": () => Promise.resolve().then(() => Nn), "./cascader-form-input.vue": () => Promise.resolve().then(() => Gn), "./chart-ui.vue": () => Promise.resolve().then(() => Qn), "./checkbox-input.vue": () => Promise.resolve().then(() => xn), "./code-input.vue": () => Promise.resolve().then(() => ls), "./color-input.vue": () => Promise.resolve().then(() => as), "./crop-upload-input.vue": () => Promise.resolve().then(() => ps), "./datagrid-form-ui.vue": () => Promise.resolve().then(() => bs), "./datagrid-sql-ui.vue": () => Promise.resolve().then(() => vs), "./date-input.vue": () => Promise.resolve().then(() => Is), "./date-panel-input.vue": () => Promise.resolve().then(() => Ps), "./date-range-input.vue": () => Promise.resolve().then(() => Ls), "./divider-ui.vue": () => Promise.resolve().then(() => Vs), "./drawing-input.vue": () => Promise.resolve().then(() => Ws), "./dropdown-ui.vue": () => Promise.resolve().then(() => Ks), "./dynamic-input.vue": () => Promise.resolve().then(() => Xs), "./file-upload-input.vue": () => Promise.resolve().then(() => rr), "./form-embed-ui.vue": () => Promise.resolve().then(() => hr), "./group-list-input.vue": () => Promise.resolve().then(() => Fr), "./html-input.vue": () => Promise.resolve().then(() => Cr), "./html-ui.vue": () => Promise.resolve().then(() => Mr), "./icon-input.vue": () => Promise.resolve().then(() => Er), "./image-ui.vue": () => Promise.resolve().then(() => Tr), "./json-input.vue": () => Promise.resolve().then(() => Br), "./liff-ui.vue": () => Promise.resolve().then(() => Wr), "./link-ui.vue": () => Promise.resolve().then(() => Kr), "./list-ui.vue": () => Promise.resolve().then(() => Xr), "./local-agent-ui.vue": () => Promise.resolve().then(() => ta), "./map-input.vue": () => Promise.resolve().then(() => ha), "./map-view.vue": () => Promise.resolve().then(() => Fa), "./masked-input.vue": () => Promise.resolve().then(() => Sa), "./multiple-date.vue": () => Promise.resolve().then(() => ka), "./number-input.vue": () => Promise.resolve().then(() => ja), "./objectid-input.vue": () => Promise.resolve().then(() => Ua), "./otp-input.vue": () => Promise.resolve().then(() => Na), "./picture-upload-input.vue": () => Promise.resolve().then(() => Ya), "./progress-ui.vue": () => Promise.resolve().then(() => ed), "./qrcode-ui.vue": () => Promise.resolve().then(() => ld), "./radio-input.vue": () => Promise.resolve().then(() => ad), "./radio-text-input.vue": () => Promise.resolve().then(() => pd), "./rate-input.vue": () => Promise.resolve().then(() => bd), "./record-ui.vue": () => Promise.resolve().then(() => wd), "./report-ui.vue": () => Promise.resolve().then(() => Rd), "./scan-code-ui.vue": () => Promise.resolve().then(() => Od), "./segmented-ui.vue": () => Promise.resolve().then(() => jd), "./select-data-input.vue": () => Promise.resolve().then(() => Ud), "./select-form-input.vue": () => Promise.resolve().then(() => Nd), "./select-input.vue": () => Promise.resolve().then(() => Gd), "./select-path-input.vue": () => Promise.resolve().then(() => Qd), "./select-sql-input.vue": () => Promise.resolve().then(() => xd), "./side-menu-ui.vue": () => Promise.resolve().then(() => lf), "./slider-input.vue": () => Promise.resolve().then(() => af), "./smart-card-ui.vue": () => Promise.resolve().then(() => pf), "./statistic-ui.vue": () => Promise.resolve().then(() => wf), "./step-ui.vue": () => Promise.resolve().then(() => Rf), "./svg-input.vue": () => Promise.resolve().then(() => Ef), "./svg-ui.vue": () => Promise.resolve().then(() => Df), "./switch-input.vue": () => Promise.resolve().then(() => Af), "./tags-input.vue": () => Promise.resolve().then(() => Jf), "./text-input.vue": () => Promise.resolve().then(() => Yf), "./text-ui.vue": () => Promise.resolve().then(() => eu), "./textarea-input.vue": () => Promise.resolve().then(() => lu), "./time-input.vue": () => Promise.resolve().then(() => au), "./time-range-input.vue": () => Promise.resolve().then(() => pu), "./time-select-input.vue": () => Promise.resolve().then(() => bu), "./tour-ui.vue": () => Promise.resolve().then(() => vu), "./tree-ui.vue": () => Promise.resolve().then(() => Iu), "./vue-ui.vue": () => Promise.resolve().then(() => Pu) }), Lo = {
   install(e) {
-    for (const i in Oe)
-      Oe[i] && Oe[i]().then((t) => {
+    for (const i in je)
+      je[i] && je[i]().then((t) => {
         const o = t.default.name;
         o && e.component(o, t.default);
       });
   }
-}, Oo = (e) => {
-  e.use(ko), e.use(Po);
-}, vm = {
-  install: Oo
+}, jo = (e) => {
+  e.use($o), e.use(Lo);
+}, Lm = {
+  install: jo
   // SdFormRender,
-}, Eo = C({
+}, Do = C({
   name: "ContainerRenderWrapper",
   components: {},
   props: {
@@ -134,13 +135,13 @@ const Pe = /* @__PURE__ */ Object.assign({ "./affix-render.vue": () => Promise.r
     }
   }
 });
-function $o(e, i, t, o, n, m) {
+function To(e, i, t, o, n, m) {
   const s = ae;
   return l(), c("div", {
     class: S(["container-wrapper", [e.customClass]]),
     style: { position: "relative" }
   }, [
-    Le(e.$slots, "default"),
+    Ve(e.$slots, "default"),
     e.annotated() && (e.field.component == "object-group" || e.field.component == "sub-form") ? (l(), a(s, {
       key: 0,
       type: "info",
@@ -148,14 +149,14 @@ function $o(e, i, t, o, n, m) {
       size: "small",
       style: { position: "absolute", top: "-19px", right: "0", "z-index": "999" }
     }, {
-      default: u(() => [
+      default: f(() => [
         O(y(e.field.options.name), 1)
       ]),
       _: 1
     })) : b("", !0)
   ], 2);
 }
-const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
+const H = /* @__PURE__ */ I(Do, [["render", To]]), Be = C({
   props: {
     field: Object,
     objGroupName: {
@@ -171,7 +172,7 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
   methods: {
     alert(e, i = "info", t = 4e3) {
       try {
-        x({
+        ie({
           grouping: !0,
           type: i,
           message: e,
@@ -192,8 +193,8 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
       return this.refList.sd_form_ref;
     }
   }
-}), ee = C({
-  mixins: [Te],
+}), te = C({
+  mixins: [Be],
   data() {
     return {
       activeTabName: "",
@@ -232,7 +233,7 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
         let o = t.options.name, n = this.getFieldRef(o);
         e && n && n.clearFieldRules && n.clearFieldRules(), !e && n && n.buildFieldRules && n.buildFieldRules();
       };
-      ji(this.field, i);
+      Ui(this.field, i);
     },
     unregisterFromRefList() {
       if (this.refList !== null && this.field.options.name) {
@@ -335,7 +336,7 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
   },
   methods: {
     setCurrentInstance() {
-      this.currentInstance = Qe();
+      this.currentInstance = xe();
     },
     // Emitter handle =========================================
     emit$(e, i) {
@@ -388,17 +389,17 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
       }
     }
   }
-}), Lo = C({
+}), Vo = C({
   name: "affix-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   setup() {
-    return { isMobile: Ot("(max-width: 480px)") };
+    return { isMobile: jt("(max-width: 480px)") };
   },
   computed: {
     // ปิด affix เมื่อเปิด option disableOnMobile + อยู่บนจอมือถือ
@@ -434,32 +435,32 @@ const H = /* @__PURE__ */ I(Eo, [["render", $o]]), Te = C({
     this.unregisterFromRefList();
   }
 });
-function jo(e, i, t, o, n, m) {
+function Uo(e, i, t, o, n, m) {
   const s = H;
   return l(), a(s, {
     field: e.field,
     style: { "margin-bottom": "0px" }
   }, {
-    default: u(() => [
-      Q((l(), a(N(e.affixTag), te({
+    default: f(() => [
+      Q((l(), a(N(e.affixTag), oe({
         ref: e.field.id,
         key: e.field.id,
         class: ["affix-container", [e.customClass]]
       }, e.affixBindProps), {
-        default: u(() => [
-          e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (f, p) => (l(), c(v, null, [
-            f.category === "container" ? (l(), a(N(f.component + "-render"), {
-              field: f,
-              key: f.id ? f.id : p,
+        default: f(() => [
+          e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (u, p) => (l(), c(v, null, [
+            u.category === "container" ? (l(), a(N(u.component + "-render"), {
+              field: u,
+              key: u.id ? u.id : p,
               "parent-list": e.field.fields,
               "index-of-parent-list": p,
               "parent-field": e.field,
               "obj-group-name": e.objGroupName ? e.objGroupName : ""
-            }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"])) : (l(), a(N(f.component), {
-              field: f,
+            }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"])) : (l(), a(N(u.component), {
+              field: u,
               builder: null,
               "builder-status": !1,
-              key: f.id ? f.id : p,
+              key: u.id ? u.id : p,
               "parent-list": e.field.fields,
               "index-of-parent-list": p,
               "parent-field": e.field,
@@ -469,23 +470,23 @@ function jo(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 16, ["class"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const Do = /* @__PURE__ */ I(Lo, [["render", jo], ["__scopeId", "data-v-8b4333c7"]]), To = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const zo = /* @__PURE__ */ I(Vo, [["render", Uo], ["__scopeId", "data-v-8b4333c7"]]), Bo = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Do
-}, Symbol.toStringTag, { value: "Module" })), Vo = C({
+  default: zo
+}, Symbol.toStringTag, { value: "Module" })), Ao = C({
   name: "card-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {},
   data() {
@@ -508,17 +509,17 @@ const Do = /* @__PURE__ */ I(Lo, [["render", jo], ["__scopeId", "data-v-8b4333c7
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Uo = { class: "card-header clear-fix" }, zo = {
+}), No = { class: "card-header clear-fix" }, Ho = {
   key: 0,
   class: "custom-label wcard-head"
-}, Bo = { class: "wcard-icon" }, Ao = { class: "wcard-titles" }, No = { class: "wcard-sub" }, Ho = { class: "wcard-icon" }, Wo = { class: "wcard-titles" }, qo = { class: "wcard-sub" }, Go = { class: "wcard-titles" }, Jo = { class: "wcard-sub" }, Ko = { class: "wcard-icon wcard-icon--rear" }, Zo = { class: "wcard-titles" }, Qo = { class: "wcard-sub" }, Yo = { class: "wcard-icon wcard-icon--rear" }, Xo = { class: "wcard-sub ml-1" };
-function _o(e, i, t, o, n, m) {
-  const s = V, f = de, p = Z("arrow-down"), g = Z("arrow-up"), w = be, L = hi, r = H;
+}, Wo = { class: "wcard-icon" }, qo = { class: "wcard-titles" }, Go = { class: "wcard-sub" }, Jo = { class: "wcard-icon" }, Ko = { class: "wcard-titles" }, Zo = { class: "wcard-sub" }, Qo = { class: "wcard-titles" }, Yo = { class: "wcard-sub" }, Xo = { class: "wcard-icon wcard-icon--rear" }, _o = { class: "wcard-titles" }, xo = { class: "wcard-sub" }, el = { class: "wcard-icon wcard-icon--rear" }, il = { class: "wcard-sub ml-1" };
+function tl(e, i, t, o, n, m) {
+  const s = V, u = de, p = Z("arrow-down"), g = Z("arrow-up"), w = be, L = Fi, r = H;
   return l(), a(r, {
     field: e.field,
     style: { "margin-bottom": "15px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), a(L, {
         key: e.field.id,
         class: S(["card-container", [
@@ -535,8 +536,8 @@ function _o(e, i, t, o, n, m) {
         "body-class": e.field.options.headerDisable ? "el-card__header" : "",
         style: j({ width: e.field.options.cardWidth != "" ? e.field.options.cardWidth + " !important" : "" }),
         ref: e.field.id
-      }, Y({
-        default: u(() => [
+      }, X({
+        default: f(() => [
           e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (d, P) => (l(), c(v, null, [
             d.category === "container" ? (l(), a(N(d.component + "-render"), {
               field: d,
@@ -561,17 +562,17 @@ function _o(e, i, t, o, n, m) {
       }, [
         e.field.options.headerDisable ? void 0 : {
           name: "header",
-          fn: u(() => [
-            F("div", Uo, [
-              e.field.options.labelIconClass ? (l(), c("span", zo, [
+          fn: f(() => [
+            F("div", No, [
+              e.field.options.labelIconClass ? (l(), c("span", Ho, [
                 e.field.options.labelIconPosition === "front" ? (l(), c(v, { key: 0 }, [
                   e.field.options.labelTooltip ? (l(), c(v, { key: 0 }, [
-                    h(f, {
+                    h(u, {
                       content: e.field.options.labelTooltip,
                       "popper-class": "card-label-tip"
                     }, {
-                      default: u(() => [
-                        F("span", Bo, [
+                      default: f(() => [
+                        F("span", Wo, [
                           e.field.options.labelIconText ? (l(), c(v, { key: 1 }, [
                             O(y(e.field.options.labelIconClass), 1)
                           ], 64)) : (l(), a(s, {
@@ -582,15 +583,15 @@ function _o(e, i, t, o, n, m) {
                       ]),
                       _: 1
                     }, 8, ["content"]),
-                    F("div", Ao, [
+                    F("div", qo, [
                       F("span", {
                         class: "wcard-title",
                         style: j({ color: e.field.options.labelColor })
                       }, y(e.field.options.label), 5),
-                      F("span", No, y(e.field.options.subLabel), 1)
+                      F("span", Go, y(e.field.options.subLabel), 1)
                     ])
                   ], 64)) : (l(), c(v, { key: 1 }, [
-                    F("span", Ho, [
+                    F("span", Jo, [
                       e.field.options.labelIconText ? (l(), c(v, { key: 1 }, [
                         O(y(e.field.options.labelIconClass), 1)
                       ], 64)) : (l(), a(s, {
@@ -598,29 +599,29 @@ function _o(e, i, t, o, n, m) {
                         "icon-name": e.field.options.labelIconClass
                       }, null, 8, ["icon-name"]))
                     ]),
-                    F("div", Wo, [
+                    F("div", Ko, [
                       F("span", {
                         class: "wcard-title",
                         style: j({ color: e.field.options.labelColor })
                       }, y(e.field.options.label), 5),
-                      F("span", qo, y(e.field.options.subLabel), 1)
+                      F("span", Zo, y(e.field.options.subLabel), 1)
                     ])
                   ], 64))
                 ], 64)) : e.field.options.labelIconPosition === "rear" ? (l(), c(v, { key: 1 }, [
                   e.field.options.labelTooltip ? (l(), c(v, { key: 0 }, [
-                    F("div", Go, [
+                    F("div", Qo, [
                       F("span", {
                         class: "wcard-title",
                         style: j({ color: e.field.options.labelColor })
                       }, y(e.field.options.label), 5),
-                      F("span", Jo, y(e.field.options.subLabel), 1)
+                      F("span", Yo, y(e.field.options.subLabel), 1)
                     ]),
-                    h(f, {
+                    h(u, {
                       content: e.field.options.labelTooltip,
                       "popper-class": "card-label-tip"
                     }, {
-                      default: u(() => [
-                        F("span", Ko, [
+                      default: f(() => [
+                        F("span", Xo, [
                           e.field.options.labelIconText ? (l(), c(v, { key: 1 }, [
                             O(y(e.field.options.labelIconClass), 1)
                           ], 64)) : (l(), a(s, {
@@ -632,14 +633,14 @@ function _o(e, i, t, o, n, m) {
                       _: 1
                     }, 8, ["content"])
                   ], 64)) : (l(), c(v, { key: 1 }, [
-                    F("div", Zo, [
+                    F("div", _o, [
                       F("span", {
                         class: "wcard-title",
                         style: j({ color: e.field.options.labelColor })
                       }, y(e.field.options.label), 5),
-                      F("span", Qo, y(e.field.options.subLabel), 1)
+                      F("span", xo, y(e.field.options.subLabel), 1)
                     ]),
-                    F("span", Yo, [
+                    F("span", el, [
                       e.field.options.labelIconText ? (l(), c(v, { key: 1 }, [
                         O(y(e.field.options.labelIconClass), 1)
                       ], 64)) : (l(), a(s, {
@@ -655,7 +656,7 @@ function _o(e, i, t, o, n, m) {
                 style: j({ color: e.field.options.labelColor })
               }, [
                 O(y(e.field.options.label) + " ", 1),
-                F("span", Xo, y(e.field.options.subLabel), 1)
+                F("span", il, y(e.field.options.subLabel), 1)
               ], 4)),
               e.field.options.showFold ? (l(), a(w, {
                 key: 2,
@@ -663,7 +664,7 @@ function _o(e, i, t, o, n, m) {
                 class: "el-icon--right",
                 style: { cursor: "pointer" }
               }, {
-                default: u(() => [
+                default: f(() => [
                   e.field.options.folded ? (l(), a(g, { key: 1 })) : (l(), a(p, { key: 0 }))
                 ]),
                 _: 1
@@ -673,23 +674,23 @@ function _o(e, i, t, o, n, m) {
           key: "0"
         }
       ]), 1032, ["class", "shadow", "body-style", "body-class", "style"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const xo = /* @__PURE__ */ I(Vo, [["render", _o], ["__scopeId", "data-v-5674615a"]]), el = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ol = /* @__PURE__ */ I(Ao, [["render", tl], ["__scopeId", "data-v-5674615a"]]), ll = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: xo
-}, Symbol.toStringTag, { value: "Module" })), il = C({
+  default: ol
+}, Symbol.toStringTag, { value: "Module" })), nl = C({
   name: "collapse-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {
     visibleTabs() {
@@ -721,14 +722,14 @@ const xo = /* @__PURE__ */ I(Vo, [["render", _o], ["__scopeId", "data-v-5674615a
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), tl = { class: "custom-collapses-title" };
-function ol(e, i, t, o, n, m) {
-  const s = V, f = $t, p = Et, g = H;
+}), sl = { class: "custom-collapses-title" };
+function rl(e, i, t, o, n, m) {
+  const s = V, u = Tt, p = Dt, g = H;
   return l(), a(g, {
     field: e.field,
     style: { "margin-bottom": "15px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), c("div", {
         key: e.field.id,
         class: "collapse-container"
@@ -740,15 +741,15 @@ function ol(e, i, t, o, n, m) {
           ref: e.field.id,
           class: S([e.customClass])
         }, {
-          default: u(() => [
-            (l(!0), c(v, null, T(e.visibleTabs, (w, L) => (l(), a(f, {
+          default: f(() => [
+            (l(!0), c(v, null, T(e.visibleTabs, (w, L) => (l(), a(u, {
               key: L,
               title: w.options.label,
               disabled: w.options.disabled,
               name: w.options.name
             }, {
-              title: u(() => [
-                F("span", tl, [
+              title: f(() => [
+                F("span", sl, [
                   w.options.icon ? (l(), a(s, {
                     key: 0,
                     "icon-name": w.options.icon
@@ -756,7 +757,7 @@ function ol(e, i, t, o, n, m) {
                   F("span", null, y(w.options.label), 1)
                 ])
               ]),
-              default: u(() => [
+              default: f(() => [
                 (l(!0), c(v, null, T(w.fields, (r, d) => (l(), c(v, null, [
                   r.category === "container" ? (l(), a(N(r.component + "-render"), {
                     field: r,
@@ -783,22 +784,22 @@ function ol(e, i, t, o, n, m) {
           _: 1
         }, 8, ["modelValue", "accordion", "class"])
       ])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const ll = /* @__PURE__ */ I(il, [["render", ol], ["__scopeId", "data-v-e477f3cf"]]), nl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const al = /* @__PURE__ */ I(nl, [["render", rl], ["__scopeId", "data-v-e477f3cf"]]), dl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ll
-}, Symbol.toStringTag, { value: "Module" })), sl = C({
+  default: al
+}, Symbol.toStringTag, { value: "Module" })), fl = C({
   name: "grid-col-render",
   typeName: "FormContainer",
   components: {
     // ...FieldComponents,
   },
-  mixins: [Te, J],
+  mixins: [Be, J],
   inject: ["refList", "globalModel", "getFormConfig", "previewState"],
   props: {
     parentField: Object,
@@ -864,28 +865,28 @@ const ll = /* @__PURE__ */ I(il, [["render", ol], ["__scopeId", "data-v-e477f3cf
   beforeUnmount() {
   }
 });
-function rl(e, i, t, o, n, m) {
+function ul(e, i, t, o, n, m) {
   const s = ge;
-  return Q((l(), a(s, te({
+  return Q((l(), a(s, oe({
     class: ["grid-cell", [e.customClass]]
   }, e.layoutProps, {
     style: { colHeightStyle: e.colHeightStyle, ...e.bgColorStyle },
     key: e.field.id
   }), {
-    default: u(() => [
-      e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (f, p) => (l(), c(v, null, [
-        f.category === "container" ? (l(), a(N(f.component + "-render"), {
-          field: f,
-          key: f.id ? f.id : p,
+    default: f(() => [
+      e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (u, p) => (l(), c(v, null, [
+        u.category === "container" ? (l(), a(N(u.component + "-render"), {
+          field: u,
+          key: u.id ? u.id : p,
           "parent-list": e.field.fields,
           "index-of-parent-list": p,
           "parent-field": e.field,
           "obj-group-name": e.objGroupName ? e.objGroupName : ""
-        }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"])) : (l(), a(N(f.component), {
-          field: f,
+        }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"])) : (l(), a(N(u.component), {
+          field: u,
           builder: null,
           "builder-status": !1,
-          key: f.id ? f.id : p,
+          key: u.id ? u.id : p,
           "parent-list": e.field.fields,
           "index-of-parent-list": p,
           "parent-field": e.field,
@@ -895,17 +896,17 @@ function rl(e, i, t, o, n, m) {
     ]),
     _: 1
   }, 16, ["class", "style"])), [
-    [X, !e.field.options.hidden]
+    [_, !e.field.options.hidden]
   ]);
 }
-const Mi = /* @__PURE__ */ I(sl, [["render", rl]]), al = C({
+const Ei = /* @__PURE__ */ I(fl, [["render", ul]]), pl = C({
   name: "grid-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H,
-    GridColRender: Mi
+    GridColRender: Ei
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {},
   beforeCreate() {
@@ -920,17 +921,17 @@ const Mi = /* @__PURE__ */ I(sl, [["render", rl]]), al = C({
     this.unregisterFromRefList();
   }
 });
-function dl(e, i, t, o, n, m) {
-  const s = Mi, f = Fe, p = H;
+function ml(e, i, t, o, n, m) {
+  const s = Ei, u = Fe, p = H;
   return l(), a(p, { field: e.field }, {
-    default: u(() => [
-      Q((l(), a(f, {
+    default: f(() => [
+      Q((l(), a(u, {
         key: e.field.id,
         gutter: e.field.options.gutter,
         class: S(["grid-container", [e.customClass]]),
         ref: e.field.id
       }, {
-        default: u(() => [
+        default: f(() => [
           (l(!0), c(v, null, T(e.field.cols, (g, w) => (l(), a(s, {
             key: w,
             field: g,
@@ -943,23 +944,23 @@ function dl(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 8, ["gutter", "class"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const ul = /* @__PURE__ */ I(al, [["render", dl], ["__scopeId", "data-v-3e72ec8c"]]), fl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const hl = /* @__PURE__ */ I(pl, [["render", ml], ["__scopeId", "data-v-3e72ec8c"]]), cl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ul
-}, Symbol.toStringTag, { value: "Module" })), pl = C({
+  default: hl
+}, Symbol.toStringTag, { value: "Module" })), bl = C({
   name: "object-group-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {},
   beforeCreate() {
@@ -978,20 +979,20 @@ const ul = /* @__PURE__ */ I(al, [["render", dl], ["__scopeId", "data-v-3e72ec8c
     this.unregisterFromRefList();
   }
 });
-function ml(e, i, t, o, n, m) {
-  const s = hi, f = H;
-  return l(), a(f, {
+function gl(e, i, t, o, n, m) {
+  const s = Fi, u = H;
+  return l(), a(u, {
     field: e.field,
     style: { "margin-bottom": "0px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), a(s, {
         key: e.field.id,
         class: S(["object-group-container", [e.customClass]]),
         shadow: "never",
         ref: e.field.id
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (p, g) => (l(), c(v, null, [
             p.category === "container" ? (l(), a(N(p.component + "-render"), {
               field: p,
@@ -1014,23 +1015,23 @@ function ml(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 8, ["class"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const hl = /* @__PURE__ */ I(pl, [["render", ml], ["__scopeId", "data-v-36c5f3e4"]]), cl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Fl = /* @__PURE__ */ I(bl, [["render", gl], ["__scopeId", "data-v-36c5f3e4"]]), yl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: hl
-}, Symbol.toStringTag, { value: "Module" })), bl = C({
+  default: Fl
+}, Symbol.toStringTag, { value: "Module" })), vl = C({
   name: "scrollbar-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {
     getHeight() {
@@ -1059,7 +1060,7 @@ const hl = /* @__PURE__ */ I(pl, [["render", ml], ["__scopeId", "data-v-36c5f3e4
   },
   mounted() {
     const e = this.field.options.height ? this.field.options.height : 0;
-    this.scrollerHeight = window.innerHeight - e + "px", this.resizeCleanup = Xe(() => {
+    this.scrollerHeight = window.innerHeight - e + "px", this.resizeCleanup = ii(() => {
       this.$nextTick(() => {
         const i = this.field.options.height ? this.field.options.height : 0;
         this.scrollerHeight = window.innerHeight - i + "px";
@@ -1071,13 +1072,13 @@ const hl = /* @__PURE__ */ I(pl, [["render", ml], ["__scopeId", "data-v-36c5f3e4
     this.resizeCleanup?.(), this.unregisterFromRefList();
   }
 });
-function gl(e, i, t, o, n, m) {
-  const s = Lt, f = H;
-  return l(), a(f, {
+function wl(e, i, t, o, n, m) {
+  const s = Vt, u = H;
+  return l(), a(u, {
     field: e.field,
     style: { "margin-bottom": "0px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), a(s, {
         ref: e.field.id,
         key: e.field.id,
@@ -1092,7 +1093,7 @@ function gl(e, i, t, o, n, m) {
         height: e.getHeight,
         "max-height": e.field.options.maxHeight ? e.field.options.maxHeight : void 0
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (p, g) => (l(), c(v, null, [
             p.category === "container" ? (l(), a(N(p.component + "-render"), {
               field: p,
@@ -1115,23 +1116,23 @@ function gl(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 8, ["class", "always", "native", "wrapClass", "viewClass", "noresize", "tag", "minSize", "height", "max-height"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const Fl = /* @__PURE__ */ I(bl, [["render", gl], ["__scopeId", "data-v-e02996fd"]]), yl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Cl = /* @__PURE__ */ I(vl, [["render", wl], ["__scopeId", "data-v-e02996fd"]]), Sl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Fl
-}, Symbol.toStringTag, { value: "Module" })), vl = C({
+  default: Cl
+}, Symbol.toStringTag, { value: "Module" })), Il = C({
   name: "space-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {},
   beforeCreate() {
@@ -1146,13 +1147,13 @@ const Fl = /* @__PURE__ */ I(bl, [["render", gl], ["__scopeId", "data-v-e02996fd
     this.unregisterFromRefList();
   }
 });
-function wl(e, i, t, o, n, m) {
-  const s = jt, f = H;
-  return l(), a(f, {
+function Rl(e, i, t, o, n, m) {
+  const s = Ut, u = H;
+  return l(), a(u, {
     field: e.field,
     style: j([{ "margin-bottom": "0px" }, { textAlign: e.field.options.contentPosition || "left" }])
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), a(s, {
         ref: e.field.id,
         key: e.field.id,
@@ -1165,7 +1166,7 @@ function wl(e, i, t, o, n, m) {
         prefixCls: e.field.options.prefixCls,
         spacer: e.field.options.spacer
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.fields && e.field.fields.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (p, g) => (l(), c(v, null, [
             p.category === "container" ? (l(), a(N(p.component + "-render"), {
               field: p,
@@ -1188,23 +1189,23 @@ function wl(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 8, ["class", "wrap", "fill", "size", "alignment", "direction", "prefixCls", "spacer"])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field", "style"]);
 }
-const Cl = /* @__PURE__ */ I(vl, [["render", wl], ["__scopeId", "data-v-cafd5b38"]]), Sl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ml = /* @__PURE__ */ I(Il, [["render", Rl], ["__scopeId", "data-v-cafd5b38"]]), kl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Cl
-}, Symbol.toStringTag, { value: "Module" })), Il = C({
+  default: Ml
+}, Symbol.toStringTag, { value: "Module" })), Pl = C({
   name: "sub-form-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel", "getFormConfig"],
   //, 'getFormConfig'
   data() {
@@ -1273,10 +1274,10 @@ const Cl = /* @__PURE__ */ I(vl, [["render", wl], ["__scopeId", "data-v-cafd5b38
       i == null || t == null || i === t || this.reorderSubFormRow(i, t);
     },
     reorderSubFormRow(e, i) {
-      const t = (m, s, f) => {
+      const t = (m, s, u) => {
         if (!Array.isArray(m) || s < 0 || s >= m.length) return;
         const [p] = m.splice(s, 1);
-        m.splice(f, 0, p);
+        m.splice(u, 0, p);
       };
       let o = this.formModel[this.field.options.name] || [];
       t(o, e, i), t(this.fieldSchemaData, e, i);
@@ -1466,20 +1467,20 @@ const Cl = /* @__PURE__ */ I(vl, [["render", wl], ["__scopeId", "data-v-cafd5b38
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Rl = ["title"], Ml = {
+}), Ol = ["title"], El = {
   key: 2,
   class: "row-number-span"
-}, kl = {
+}, $l = {
   key: 0,
   class: "row-number-span"
 };
-function Pl(e, i, t, o, n, m) {
-  const s = V, f = W, p = ge, g = Fe, w = de, L = Z("draggable"), r = H;
+function Ll(e, i, t, o, n, m) {
+  const s = V, u = W, p = ge, g = Fe, w = de, L = Z("draggable"), r = H;
   return l(), a(r, {
     field: e.field,
     style: { "margin-bottom": "15px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), c("div", {
         key: e.field.id,
         class: "sub-form-container"
@@ -1487,14 +1488,14 @@ function Pl(e, i, t, o, n, m) {
         h(g, {
           class: S(["header-row", [e.widgetSize]])
         }, {
-          default: u(() => [
+          default: f(() => [
             e.field.options.actionPosition === "left" ? (l(), a(p, {
               key: 0,
               span: 2,
               class: "action-header-column"
             }, {
-              default: u(() => [
-                h(f, {
+              default: f(() => [
+                h(u, {
                   disabled: e.actionDisabled,
                   circle: "",
                   plain: "",
@@ -1504,7 +1505,7 @@ function Pl(e, i, t, o, n, m) {
                   onClick: e.addSubFormRow,
                   title: "Add new row"
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(s, { "icon-name": "el-plus" })
                   ]),
                   _: 1
@@ -1516,11 +1517,11 @@ function Pl(e, i, t, o, n, m) {
               span: 2,
               class: "action-header-column action-label"
             }, {
-              default: u(() => [
+              default: f(() => [
                 h(g, null, {
-                  default: u(() => [
+                  default: f(() => [
                     h(p, { span: 24 }, {
-                      default: u(() => [...i[0] || (i[0] = [
+                      default: f(() => [...i[0] || (i[0] = [
                         F("span", {
                           class: "action-label",
                           style: { "margin-left": "10px" }
@@ -1538,9 +1539,9 @@ function Pl(e, i, t, o, n, m) {
               span: e.field.options.actionPosition === "left" ? 22 : e.field.options.showRowNumber ? 20 : 22,
               class: "fields-header-column"
             }, {
-              default: u(() => [
+              default: f(() => [
                 h(g, null, {
-                  default: u(() => [
+                  default: f(() => [
                     (l(!0), c(v, null, T(e.field.fields, (d, P) => (l(), c(v, {
                       key: d.id + "thc"
                     }, [
@@ -1550,7 +1551,7 @@ function Pl(e, i, t, o, n, m) {
                         class: S([[e.getLabelAlign(e.field, d), d.options.required ? "is-required" : ""], "field-header-column"]),
                         style: { "padding-right": "5px", "padding-left": "5px", height: "100%" }
                       }, {
-                        default: u(() => [
+                        default: f(() => [
                           d.options.labelIconClass ? (l(), c("span", {
                             key: 0,
                             class: "custom-label",
@@ -1561,7 +1562,7 @@ function Pl(e, i, t, o, n, m) {
                                 h(w, {
                                   content: d.options.labelTooltip
                                 }, {
-                                  default: u(() => [
+                                  default: f(() => [
                                     h(s, {
                                       "icon-name": d.options.labelIconClass,
                                       class: "mr-1",
@@ -1585,7 +1586,7 @@ function Pl(e, i, t, o, n, m) {
                                 h(w, {
                                   content: d.options.labelTooltip
                                 }, {
-                                  default: u(() => [
+                                  default: f(() => [
                                     h(s, {
                                       "icon-name": d.options.labelIconClass,
                                       class: "ml-1",
@@ -1607,7 +1608,7 @@ function Pl(e, i, t, o, n, m) {
                             key: 1,
                             title: d.options.labelTooltip,
                             style: j({ color: d.options.labelColor })
-                          }, y(d.options.label), 13, Rl))
+                          }, y(d.options.label), 13, Ol))
                         ]),
                         _: 2
                       }, 1032, ["span", "class"])) : b("", !0)
@@ -1624,8 +1625,8 @@ function Pl(e, i, t, o, n, m) {
               class: "action-header-column",
               style: { "justify-content": "flex-end" }
             }, {
-              default: u(() => [
-                h(f, {
+              default: f(() => [
+                h(u, {
                   disabled: e.actionDisabled,
                   circle: "",
                   plain: "",
@@ -1635,7 +1636,7 @@ function Pl(e, i, t, o, n, m) {
                   onClick: e.addSubFormRow,
                   title: "Add new row"
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(s, { "icon-name": "el-plus" })
                   ]),
                   _: 1
@@ -1646,7 +1647,7 @@ function Pl(e, i, t, o, n, m) {
           ]),
           _: 1
         }, 8, ["class"]),
-        h(L, te({
+        h(L, oe({
           list: e.rowIdData,
           "item-key": "id",
           tag: "div"
@@ -1655,19 +1656,19 @@ function Pl(e, i, t, o, n, m) {
           handle: ".drag-handler",
           onEnd: e.onSubFormRowDragEnd
         }), {
-          item: u(({ element: d, index: P }) => [
+          item: f(({ element: d, index: P }) => [
             (l(), a(g, {
               class: S(["sub-form-row", [e.widgetSize]]),
               key: d
             }, {
-              default: u(() => [
+              default: f(() => [
                 e.field.options.actionPosition === "left" ? (l(), a(p, {
                   key: 0,
                   span: 2,
                   class: "sub-form-action-column hide-label action-button-column"
                 }, {
-                  default: u(() => [
-                    e.field.options.rowDraggable ? (l(), a(f, {
+                  default: f(() => [
+                    e.field.options.rowDraggable ? (l(), a(u, {
                       key: 0,
                       disabled: e.actionDisabled,
                       circle: "",
@@ -1676,12 +1677,12 @@ function Pl(e, i, t, o, n, m) {
                       size: e.widgetSize,
                       title: "Drag to reorder"
                     }, {
-                      default: u(() => [
+                      default: f(() => [
                         h(s, { "icon-name": "addon-grip-vertical" })
                       ]),
                       _: 1
                     }, 8, ["disabled", "size"])) : b("", !0),
-                    e.field.options.showRowInsertButton !== !1 ? (l(), a(f, {
+                    e.field.options.showRowInsertButton !== !1 ? (l(), a(u, {
                       key: 1,
                       disabled: e.actionDisabled,
                       circle: "",
@@ -1692,7 +1693,7 @@ function Pl(e, i, t, o, n, m) {
                       title: "insert new row",
                       icon: "Plus"
                     }, null, 8, ["disabled", "size", "onClick"])) : b("", !0),
-                    h(f, {
+                    h(u, {
                       disabled: e.actionDisabled,
                       circle: "",
                       plain: "",
@@ -1702,7 +1703,7 @@ function Pl(e, i, t, o, n, m) {
                       title: "delete this row",
                       icon: "Delete"
                     }, null, 8, ["disabled", "size", "onClick"]),
-                    e.field.options.showRowNumber ? (l(), c("span", Ml, "#" + y(Number(P) + 1), 1)) : b("", !0)
+                    e.field.options.showRowNumber ? (l(), c("span", El, "#" + y(Number(P) + 1), 1)) : b("", !0)
                   ]),
                   _: 2
                 }, 1024)) : e.field.options.showRowNumber ? (l(), a(p, {
@@ -1710,33 +1711,33 @@ function Pl(e, i, t, o, n, m) {
                   span: 2,
                   class: "sub-form-action-column hide-label action-button-column"
                 }, {
-                  default: u(() => [
-                    e.field.options.showRowNumber ? (l(), c("span", kl, "#" + y(Number(P) + 1), 1)) : b("", !0)
+                  default: f(() => [
+                    e.field.options.showRowNumber ? (l(), c("span", $l, "#" + y(Number(P) + 1), 1)) : b("", !0)
                   ]),
                   _: 2
                 }, 1024)) : b("", !0),
                 h(p, {
                   span: e.field.options.actionPosition === "left" ? 22 : e.field.options.showRowNumber ? 20 : 22
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(g, null, {
-                      default: u(() => [
-                        e.fieldSchemaData.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (B, ue) => (l(), a(p, {
+                      default: f(() => [
+                        e.fieldSchemaData.length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.fields, (B, fe) => (l(), a(p, {
                           key: B.id + "tc" + d,
                           span: B.options.columnSpan,
                           class: "sub-form-field-column hide-label",
                           style: { "padding-right": "5px", "padding-left": "5px", "margin-bottom": "5px", height: "100%" }
                         }, {
-                          default: u(() => [
+                          default: f(() => [
                             (l(), a(N(B.component), {
-                              field: e.fieldSchemaData[P][ue],
-                              key: e.fieldSchemaData[P][ue].id,
+                              field: e.fieldSchemaData[P][fe],
+                              key: e.fieldSchemaData[P][fe].id,
                               "parent-list": e.field.fields,
-                              "index-of-parent-list": ue,
+                              "index-of-parent-list": fe,
                               "parent-field": e.field,
                               "sub-form-row-id": d,
                               "sub-form-row-index": P,
-                              "sub-form-col-index": ue
+                              "sub-form-col-index": fe
                             }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "sub-form-row-id", "sub-form-row-index", "sub-form-col-index"]))
                           ]),
                           _: 2
@@ -1753,8 +1754,8 @@ function Pl(e, i, t, o, n, m) {
                   class: "sub-form-action-column hide-label action-button-column",
                   style: { "justify-content": "flex-end" }
                 }, {
-                  default: u(() => [
-                    e.field.options.rowDraggable ? (l(), a(f, {
+                  default: f(() => [
+                    e.field.options.rowDraggable ? (l(), a(u, {
                       key: 0,
                       disabled: e.actionDisabled,
                       circle: "",
@@ -1763,12 +1764,12 @@ function Pl(e, i, t, o, n, m) {
                       size: e.widgetSize,
                       title: "Drag to reorder"
                     }, {
-                      default: u(() => [
+                      default: f(() => [
                         h(s, { "icon-name": "addon-grip-vertical" })
                       ]),
                       _: 1
                     }, 8, ["disabled", "size"])) : b("", !0),
-                    e.field.options.showRowInsertButton !== !1 ? (l(), a(f, {
+                    e.field.options.showRowInsertButton !== !1 ? (l(), a(u, {
                       key: 1,
                       disabled: e.actionDisabled,
                       size: e.widgetSize,
@@ -1779,7 +1780,7 @@ function Pl(e, i, t, o, n, m) {
                       title: "insert new row",
                       icon: "Plus"
                     }, null, 8, ["disabled", "size", "onClick"])) : b("", !0),
-                    h(f, {
+                    h(u, {
                       disabled: e.actionDisabled,
                       size: e.widgetSize,
                       circle: "",
@@ -1799,23 +1800,23 @@ function Pl(e, i, t, o, n, m) {
           _: 1
         }, 16, ["list", "disabled", "onEnd"])
       ])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const Ol = /* @__PURE__ */ I(Il, [["render", Pl], ["__scopeId", "data-v-8ad26f19"]]), El = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const jl = /* @__PURE__ */ I(Pl, [["render", Ll], ["__scopeId", "data-v-8ad26f19"]]), Dl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ol
-}, Symbol.toStringTag, { value: "Module" })), $l = C({
+  default: jl
+}, Symbol.toStringTag, { value: "Module" })), Tl = C({
   name: "tab-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H
     // ...FieldComponents,
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {
     visibleTabs() {
@@ -1841,14 +1842,14 @@ const Ol = /* @__PURE__ */ I(Il, [["render", Pl], ["__scopeId", "data-v-8ad26f19
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Ll = { class: "custom-tabs-label" };
-function jl(e, i, t, o, n, m) {
-  const s = V, f = Tt, p = Dt, g = H;
+}), Vl = { class: "custom-tabs-label" };
+function Ul(e, i, t, o, n, m) {
+  const s = V, u = Bt, p = zt, g = H;
   return l(), a(g, {
     field: e.field,
     style: { "margin-bottom": "15px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), c("div", {
         key: e.field.id,
         class: "tab-container"
@@ -1861,16 +1862,16 @@ function jl(e, i, t, o, n, m) {
           ref: e.field.id,
           class: S([e.customClass])
         }, {
-          default: u(() => [
-            (l(!0), c(v, null, T(e.visibleTabs, (w, L) => (l(), a(f, {
+          default: f(() => [
+            (l(!0), c(v, null, T(e.visibleTabs, (w, L) => (l(), a(u, {
               key: L,
               label: w.options.label,
               disabled: w.options.disabled,
               name: w.options.name,
               lazy: !!e.field.options.lazy
             }, {
-              label: u(() => [
-                F("span", Ll, [
+              label: f(() => [
+                F("span", Vl, [
                   w.options.icon ? (l(), a(s, {
                     key: 0,
                     "icon-name": w.options.icon
@@ -1878,7 +1879,7 @@ function jl(e, i, t, o, n, m) {
                   F("span", null, y(w.options.label), 1)
                 ])
               ]),
-              default: u(() => [
+              default: f(() => [
                 (l(!0), c(v, null, T(w.fields, (r, d) => (l(), c(v, null, [
                   r.category === "container" ? (l(), a(N(r.component + "-render"), {
                     field: r,
@@ -1905,22 +1906,22 @@ function jl(e, i, t, o, n, m) {
           _: 1
         }, 8, ["modelValue", "type", "tab-position", "class"])
       ])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const Dl = /* @__PURE__ */ I($l, [["render", jl], ["__scopeId", "data-v-292f3a08"]]), Tl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const zl = /* @__PURE__ */ I(Tl, [["render", Ul], ["__scopeId", "data-v-292f3a08"]]), Bl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Dl
-}, Symbol.toStringTag, { value: "Module" })), Vl = C({
+  default: zl
+}, Symbol.toStringTag, { value: "Module" })), Al = C({
   name: "table-cell-render",
   typeName: "FormContainer",
   components: {
     // ...FieldComponents,
   },
-  mixins: [Te, J],
+  mixins: [Be, J],
   inject: ["refList", "globalModel"],
   props: {
     parentField: Object,
@@ -1946,43 +1947,43 @@ const Dl = /* @__PURE__ */ I($l, [["render", jl], ["__scopeId", "data-v-292f3a08
   methods: {},
   beforeUnmount() {
   }
-}), Ul = ["colspan", "rowspan"];
-function zl(e, i, t, o, n, m) {
+}), Nl = ["colspan", "rowspan"];
+function Hl(e, i, t, o, n, m) {
   return l(), c("td", {
     class: S(["table-cell", [e.customClass]]),
     colspan: e.field.options.colspan || 1,
     rowspan: e.field.options.rowspan || 1,
     style: j({ width: e.field.options.cellWidth + " !important" || "", height: e.field.options.cellHeight + " !important" || "", ...e.bgColorStyle })
   }, [
-    (l(!0), c(v, null, T(e.field.fields, (s, f) => (l(), c(v, null, [
+    (l(!0), c(v, null, T(e.field.fields, (s, u) => (l(), c(v, null, [
       s.category === "container" ? (l(), a(N(s.component + "-render"), {
         field: s,
-        key: s.id ? s.id : f,
+        key: s.id ? s.id : u,
         "parent-list": e.field.fields,
-        "index-of-parent-list": f,
+        "index-of-parent-list": u,
         "parent-field": e.field,
         "obj-group-name": e.objGroupName ? e.objGroupName : ""
       }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"])) : (l(), a(N(s.component), {
         field: s,
         builder: null,
         "builder-status": !1,
-        key: s.id ? s.id : f,
+        key: s.id ? s.id : u,
         "parent-list": e.field.fields,
-        "index-of-parent-list": f,
+        "index-of-parent-list": u,
         "parent-field": e.field,
         "obj-group-name": e.objGroupName ? e.objGroupName : ""
       }, null, 8, ["field", "parent-list", "index-of-parent-list", "parent-field", "obj-group-name"]))
     ], 64))), 256))
-  ], 14, Ul);
+  ], 14, Nl);
 }
-const ki = /* @__PURE__ */ I(Vl, [["render", zl], ["__scopeId", "data-v-7cfc555a"]]), Bl = C({
+const $i = /* @__PURE__ */ I(Al, [["render", Hl], ["__scopeId", "data-v-7cfc555a"]]), Wl = C({
   name: "table-render",
   typeName: "FormContainer",
   components: {
     ContainerRenderWrapper: H,
-    TableCellRender: ki
+    TableCellRender: $i
   },
-  mixins: [ee, J],
+  mixins: [te, J],
   inject: ["refList", "sfRefList", "globalModel"],
   computed: {
     bordered() {
@@ -2001,13 +2002,13 @@ const ki = /* @__PURE__ */ I(Vl, [["render", zl], ["__scopeId", "data-v-7cfc555a
     this.unregisterFromRefList();
   }
 });
-function Al(e, i, t, o, n, m) {
-  const s = ki, f = H;
-  return l(), a(f, {
+function ql(e, i, t, o, n, m) {
+  const s = $i, u = H;
+  return l(), a(u, {
     field: e.field,
     style: { "margin-bottom": "15px" }
   }, {
-    default: u(() => [
+    default: f(() => [
       Q((l(), c("div", {
         key: e.field.id,
         class: "table-container"
@@ -2036,16 +2037,16 @@ function Al(e, i, t, o, n, m) {
           ])
         ], 2)
       ])), [
-        [X, !e.field.options.hidden]
+        [_, !e.field.options.hidden]
       ])
     ]),
     _: 1
   }, 8, ["field"]);
 }
-const Nl = /* @__PURE__ */ I(Bl, [["render", Al], ["__scopeId", "data-v-1f4873e1"]]), Hl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Gl = /* @__PURE__ */ I(Wl, [["render", ql], ["__scopeId", "data-v-1f4873e1"]]), Jl = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Nl
-}, Symbol.toStringTag, { value: "Module" })), Pi = {
+  default: Gl
+}, Symbol.toStringTag, { value: "Module" })), Li = {
   builder: Object,
   field: Object,
   parentField: Object,
@@ -2082,8 +2083,8 @@ const Nl = /* @__PURE__ */ I(Bl, [["render", Al], ["__scopeId", "data-v-1f4873e1
     type: String,
     default: "block"
   }
-}, Oi = C({
-  props: Pi,
+}, ji = C({
+  props: Li,
   computed: {
     customClass() {
       return this.field.options.customClass ? this.field.options.customClass.join(" ") : "";
@@ -2095,7 +2096,7 @@ const Nl = /* @__PURE__ */ I(Bl, [["render", Al], ["__scopeId", "data-v-1f4873e1
   methods: {
     alert(e, i = "info", t = 4e3) {
       try {
-        x({
+        ie({
           grouping: !0,
           type: i,
           message: e,
@@ -2156,13 +2157,13 @@ const Nl = /* @__PURE__ */ I(Bl, [["render", Al], ["__scopeId", "data-v-1f4873e1
       }
     }
   }
-}), Ve = C({
+}), Ae = C({
   name: "StaticContentWrapper",
   components: {},
-  mixins: [Oi],
+  mixins: [ji],
   setup(e) {
     return {
-      fieldColor: _(() => {
+      fieldColor: x(() => {
         let t = {
           basic_input: "#409EFF",
           advanced_input: "#67c23a",
@@ -2174,20 +2175,20 @@ const Nl = /* @__PURE__ */ I(Bl, [["render", Al], ["__scopeId", "data-v-1f4873e1
     };
   },
   methods: {}
-}), Ne = () => {
-  Ye((e) => ({
+}), Ge = () => {
+  ei((e) => ({
     v2de7e8dc: e.fieldColor
   }));
-}, He = Ve.setup;
-Ve.setup = He ? (e, i) => (Ne(), He(e, i)) : Ne;
-const Wl = {
+}, Je = Ae.setup;
+Ae.setup = Je ? (e, i) => (Ge(), Je(e, i)) : Ge;
+const Kl = {
   key: 0,
   class: "field-action"
-}, ql = {
+}, Zl = {
   key: 1,
   class: "drag-handler background-opacity"
-}, Gl = { title: "Drag" }, Jl = { key: 0 };
-function Kl(e, i, t, o, n, m) {
+}, Ql = { title: "Drag" }, Yl = { key: 0 };
+function Xl(e, i, t, o, n, m) {
   const s = V;
   return l(), c("div", {
     class: S(["field-wrapper", { "builder-time-bottom-margin": !!e.builder }])
@@ -2196,60 +2197,60 @@ function Kl(e, i, t, o, n, m) {
       key: 0,
       class: S(["static-content-item", [e.selected ? "selected" : "", e.customClass]]),
       style: j({ display: e.displayStyle }),
-      onClick: i[0] || (i[0] = U((f) => e.selectField(e.field), ["stop"]))
+      onClick: i[0] || (i[0] = U((u) => e.selectField(e.field), ["stop"]))
     }, [
-      Le(e.$slots, "default", {}, void 0, !0)
+      Ve(e.$slots, "default", {}, void 0, !0)
     ], 6)) : b("", !0),
     e.builder ? (l(), c(v, { key: 1 }, [
-      e.builder.selectedId === e.field.id ? (l(), c("div", Wl, [
+      e.builder.selectedId === e.field.id ? (l(), c("div", Kl, [
         F("i", {
           title: "Select Parent",
-          onClick: i[1] || (i[1] = U((f) => e.selectParentField(), ["stop"]))
+          onClick: i[1] || (i[1] = U((u) => e.selectParentField(), ["stop"]))
         }, [
           h(s, { "icon-name": "addon-select-parent" })
         ]),
         e.parentList && e.parentList.length > 1 ? (l(), c("i", {
           key: 0,
           title: "Move Up",
-          onClick: i[2] || (i[2] = U((f) => e.moveUpField(), ["stop"]))
+          onClick: i[2] || (i[2] = U((u) => e.moveUpField(), ["stop"]))
         }, [
           h(s, { "icon-name": "el-top" })
         ])) : b("", !0),
         e.parentList && e.parentList.length > 1 ? (l(), c("i", {
           key: 1,
           title: "Move Down",
-          onClick: i[3] || (i[3] = U((f) => e.moveDownField(), ["stop"]))
+          onClick: i[3] || (i[3] = U((u) => e.moveDownField(), ["stop"]))
         }, [
           h(s, { "icon-name": "el-bottom" })
         ])) : b("", !0),
         F("i", {
           title: "Clone",
-          onClick: i[4] || (i[4] = U((f) => e.cloneFields(e.field), ["stop"]))
+          onClick: i[4] || (i[4] = U((u) => e.cloneFields(e.field), ["stop"]))
         }, [
           h(s, { "icon-name": "el-copy-document" })
         ]),
         F("i", {
           title: "Add Library",
-          onClick: i[5] || (i[5] = U((f) => e.addLibFields(e.field), ["stop"]))
+          onClick: i[5] || (i[5] = U((u) => e.addLibFields(e.field), ["stop"]))
         }, [
           h(s, { "icon-name": "addon-library" })
         ]),
         F("i", {
           title: "Remove",
-          onClick: i[6] || (i[6] = U((...f) => e.removeField && e.removeField(...f), ["stop"]))
+          onClick: i[6] || (i[6] = U((...u) => e.removeField && e.removeField(...u), ["stop"]))
         }, [
           h(s, { "icon-name": "el-delete" })
         ])
       ])) : b("", !0),
-      e.builder.selectedId === e.field.id ? (l(), c("div", ql, [
-        F("i", Gl, [
+      e.builder.selectedId === e.field.id ? (l(), c("div", Zl, [
+        F("i", Ql, [
           h(s, {
             "icon-name": "el-rank",
             size: "14px"
           })
         ]),
         F("i", null, y(e.field.name ? e.field.name : e.field.component), 1),
-        e.field.options.hidden === !0 ? (l(), c("i", Jl, [
+        e.field.options.hidden === !0 ? (l(), c("i", Yl, [
           h(s, {
             "icon-name": "el-hide",
             size: "14px"
@@ -2259,7 +2260,7 @@ function Kl(e, i, t, o, n, m) {
     ], 64)) : b("", !0)
   ], 2);
 }
-const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"]]), Zl = function(e) {
+const $ = /* @__PURE__ */ I(Ae, [["render", Xl], ["__scopeId", "data-v-67efe709"]]), _l = function(e) {
   return {
     number: "/^[-]?\\d+(\\.\\d+)?$/",
     letter: "/^[A-Za-z]+$/",
@@ -2280,17 +2281,17 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     code: "/^[A-Za-z0-9._-]+$/"
   }[e];
 }, G = function(e, i, t, o, n) {
-  if (we(t) || t.length <= 0) {
+  if (Se(t) || t.length <= 0) {
     o();
     return;
   }
-  if (new Function("return " + Zl(e))().test(t))
+  if (new Function("return " + _l(e))().test(t))
     o();
   else {
-    let f = i.errorMsg || n;
-    o(new Error(f));
+    let u = i.errorMsg || n;
+    o(new Error(u));
   }
-}, Ee = {
+}, De = {
   number(e, i, t) {
     G("number", e, i, t, "[" + e.label + "] contains non-numeric characters");
   },
@@ -2334,7 +2335,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     G("code", e, i, t, "[" + e.label + "] allows only A-Z, 0-9, . - _ (no spaces)");
   },
   regExp(e, i, t) {
-    if (we(i) || i.length <= 0) {
+    if (Se(i) || i.length <= 0) {
       t();
       return;
     }
@@ -2346,7 +2347,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     }
   },
   citizenId(e, i, t) {
-    if (we(i) || i.length <= 0) {
+    if (Se(i) || i.length <= 0) {
       t();
       return;
     }
@@ -2369,7 +2370,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     }
   }
 }, k = C({
-  props: Pi,
+  props: Li,
   mixins: [J],
   data() {
     return {
@@ -2386,8 +2387,8 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
       uploadHeaders: {},
       uploadData: { key: "" },
       customToolbar: null,
-      router: Ii(),
-      route: Si()
+      router: Pi(),
+      route: ki()
       //   sdEvents: {} as any,
       //   fieldRefList: null as any,
     };
@@ -2426,7 +2427,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
             return o && o.formParams ? (t = o.formParams.xrstatx ? o.formParams.xrstatx : 0, i = o.formParams && o.formParams._id ? o.formParams._id : null) : (t = this.formParams && this.formParams.xrstatx ? this.formParams.xrstatx : 0, i = this.formParams && this.formParams._id ? this.formParams._id : null), e = o.formDataId, !this.builderStatus && e && i && (t ? this.show() : this.hide()), e;
         }
       } else if (this.field.options.parentPath)
-        return o && o.formParams ? (e = oe(o.formParams, this.field.options.parentPath) || "", t = o.formParams.xrstatx ? o.formParams.xrstatx : 0, i = o.formParams && o.formParams._id ? o.formParams._id : null) : (e = oe(this.formParams, this.field.options.parentPath) || "", t = this.formParams && this.formParams.xrstatx ? this.formParams.xrstatx : 0, i = this.formParams && this.formParams._id ? this.formParams._id : null), !this.builderStatus && e && i && (t ? this.show() : this.hide()), e;
+        return o && o.formParams ? (e = ee(o.formParams, this.field.options.parentPath) || "", t = o.formParams.xrstatx ? o.formParams.xrstatx : 0, i = o.formParams && o.formParams._id ? o.formParams._id : null) : (e = ee(this.formParams, this.field.options.parentPath) || "", t = this.formParams && this.formParams.xrstatx ? this.formParams.xrstatx : 0, i = this.formParams && this.formParams._id ? this.formParams._id : null), !this.builderStatus && e && i && (t ? this.show() : this.hide()), e;
       return e;
     },
     params() {
@@ -2478,7 +2479,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     // ========================== Start SdFramework ==================================
     notify(e, i = "info", t = "Notification", o = 5e3) {
       try {
-        Ci({
+        Mi({
           title: t,
           type: i,
           message: e,
@@ -2490,7 +2491,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     },
     alert(e, i = "info", t = 4e3) {
       try {
-        x({
+        ie({
           grouping: !0,
           type: i,
           message: e,
@@ -2569,14 +2570,14 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     },
     numberFormat(e, i = 0, t = "currency", o = "THB") {
       try {
-        return qi(e, i, t, o);
+        return Zi(e, i, t, o);
       } catch (n) {
         return this.alert(n.message, "error"), null;
       }
     },
     object2Path(e) {
       try {
-        return Wi(e);
+        return Ki(e);
       } catch (i) {
         return this.alert(i.message, "error"), {};
       }
@@ -2710,53 +2711,53 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     },
     getAge(e, i = "YYYY-MM-DD") {
       let t = me(e, i), o = me(), n = o.diff(t, "year"), m = o.diff(t, "month"), s = o.diff(t, "day");
-      var f = m % 12;
-      return { ageOfYear: n, monthOfYear: f, ageOfMonth: m, ageOfDay: s };
+      var u = m % 12;
+      return { ageOfYear: n, monthOfYear: u, ageOfMonth: m, ageOfDay: s };
     },
     genUidTime() {
-      return Ce();
+      return Ie();
     },
     generateId() {
       return pe();
     },
     isNull() {
-      return we(this.getValue());
+      return Se(this.getValue());
     },
     isNotNull() {
-      return $e(this.getValue());
+      return Te(this.getValue());
     },
     isEmptyStr() {
-      return Hi(this.getValue());
+      return Ji(this.getValue());
     },
     isEmptyObj() {
-      return Ni(this.getValue());
+      return Gi(this.getValue());
     },
     ucfirst() {
-      return Ai(this.getValue());
+      return qi(this.getValue());
     },
     lcfirst() {
-      return Bi(this.getValue());
+      return Wi(this.getValue());
     },
     htmlEncode() {
-      return _e(this.getValue());
+      return ti(this.getValue());
     },
     string2boolean(e) {
-      return zi(e);
+      return Hi(e);
     },
     inStrFormatted(e) {
-      return Ui(e);
+      return Ni(e);
     },
     inIntFormatted(e) {
-      return Vi(e);
+      return Ai(e);
     },
     setObjectByPath(e, i, t) {
-      return Ti(e, i, t);
+      return Bi(e, i, t);
     },
     getObjectByPath(e, i) {
-      return oe(e, i);
+      return ee(e, i);
     },
     getQueryParam(e) {
-      return Di(e);
+      return zi(e);
     },
     clearValidateAll() {
       this.builderStatus || this.getFormRef().clearValidate();
@@ -2919,13 +2920,13 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
               trigger: [],
               label: this.field.options.label,
               errorMsg: this.field.options.validationHint
-            }) : Ee[i] ? this.rules.push({
-              validator: Ee[i],
+            }) : De[i] ? this.rules.push({
+              validator: De[i],
               trigger: [],
               label: this.field.options.label,
               errorMsg: this.field.options.validationHint
             }) : this.rules.push({
-              validator: Ee.regExp,
+              validator: De.regExp,
               trigger: [],
               regExp: i,
               label: this.field.options.label,
@@ -3192,7 +3193,7 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
   unmounted() {
     this.handleOnUnmount(), this.clearSafeTimers(), this._fnCache = null;
   }
-}), Ql = C({
+}), xl = C({
   name: "alert-ui",
   typeName: "FormField",
   components: {
@@ -3229,9 +3230,9 @@ const $ = /* @__PURE__ */ I(Ve, [["render", Kl], ["__scopeId", "data-v-67efe709"
     this.unregisterFromRefList();
   }
 });
-function Yl(e, i, t, o, n, m) {
-  const s = ci, f = $;
-  return l(), a(f, {
+function en(e, i, t, o, n, m) {
+  const s = yi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -3243,7 +3244,7 @@ function Yl(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -3262,10 +3263,10 @@ function Yl(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Xl = /* @__PURE__ */ I(Ql, [["render", Yl], ["__scopeId", "data-v-14bdd0f7"]]), _l = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const tn = /* @__PURE__ */ I(xl, [["render", en], ["__scopeId", "data-v-14bdd0f7"]]), on = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Xl
-}, Symbol.toStringTag, { value: "Module" })), xl = C({
+  default: tn
+}, Symbol.toStringTag, { value: "Module" })), ln = C({
   name: "apexchart-ui",
   typeName: "FormField",
   components: {
@@ -3312,9 +3313,9 @@ const Xl = /* @__PURE__ */ I(Ql, [["render", Yl], ["__scopeId", "data-v-14bdd0f7
     this.unregisterFromRefList();
   }
 });
-function en(e, i, t, o, n, m) {
-  const s = Gi, f = $;
-  return l(), a(f, {
+function nn(e, i, t, o, n, m) {
+  const s = Qi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -3328,7 +3329,7 @@ function en(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.builderStatus ? (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -3373,15 +3374,15 @@ function en(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const tn = /* @__PURE__ */ I(xl, [["render", en], ["__scopeId", "data-v-16c4873c"]]), on = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const sn = /* @__PURE__ */ I(ln, [["render", nn], ["__scopeId", "data-v-16c4873c"]]), rn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: tn
-}, Symbol.toStringTag, { value: "Module" })), Ue = C({
+  default: sn
+}, Symbol.toStringTag, { value: "Module" })), Ne = C({
   name: "FormItemWrapper",
   components: {},
-  mixins: [Oi],
+  mixins: [ji],
   setup(e) {
-    const i = _(() => {
+    const i = x(() => {
       let d = {
         basic_input: "#409EFF",
         advanced_input: "#67c23a",
@@ -3389,10 +3390,10 @@ const tn = /* @__PURE__ */ I(xl, [["render", en], ["__scopeId", "data-v-16c4873c
         container: "#e6a23c"
       };
       return e.field.category != null ? d[e.field.category] : "#409EFF";
-    }), t = z("getFormConfig"), o = z("annotated"), n = z("refList"), m = _(() => t()), s = _(() => !(n && n[e.field.options.name])), f = _(() => e.field.options.labelHidden ? "" : e.field.options.label), p = _(() => e.field.options.size != null ? e.field.options.size : e.builder.formConfig.size), g = _(() => e.field.options.labelHidden ? 0 : e.field.options.labelWidth ? e.field.options.labelWidth : e.builder ? e.builder.formConfig.labelWidth : m.value.labelWidth), w = _(() => e.field.options.labelAlign ? e.field.options.labelAlign : e.builder ? e.builder.formConfig.labelAlign || "label-left-align" : m.value.labelAlign || "label-left-align"), L = _(() => e.parentField ? e.parentField.options.name : ""), r = _(() => e.parentField ? e.parentField.component === "sub-form" : !1);
+    }), t = z("getFormConfig"), o = z("annotated"), n = z("refList"), m = x(() => t()), s = x(() => !(n && n[e.field.options.name])), u = x(() => e.field.options.labelHidden ? "" : e.field.options.label), p = x(() => e.field.options.size != null ? e.field.options.size : e.builder.formConfig.size), g = x(() => e.field.options.labelHidden ? 0 : e.field.options.labelWidth ? e.field.options.labelWidth : e.builder ? e.builder.formConfig.labelWidth : m.value.labelWidth), w = x(() => e.field.options.labelAlign ? e.field.options.labelAlign : e.builder ? e.builder.formConfig.labelAlign || "label-left-align" : m.value.labelAlign || "label-left-align"), L = x(() => e.parentField ? e.parentField.options.name : ""), r = x(() => e.parentField ? e.parentField.component === "sub-form" : !1);
     return {
       formConfig: m,
-      label: f,
+      label: u,
       labelWidth: g,
       labelAlign: w,
       subFormName: L,
@@ -3408,21 +3409,21 @@ const tn = /* @__PURE__ */ I(xl, [["render", en], ["__scopeId", "data-v-16c4873c
       return this.subFormItemFlag && !this.builderStatus ? this.subFormName + "." + this.subFormRowIndex + "." + this.field.options.name : this.field.options.name;
     }
   }
-}), We = () => {
-  Ye((e) => ({
+}), Ke = () => {
+  ei((e) => ({
     v44e8eb22: e.fieldColor
   }));
-}, qe = Ue.setup;
-Ue.setup = qe ? (e, i) => (We(), qe(e, i)) : We;
-const ln = ["data-id"], nn = {
+}, Ze = Ne.setup;
+Ne.setup = Ze ? (e, i) => (Ke(), Ze(e, i)) : Ke;
+const an = ["data-id"], dn = {
   key: 0,
   class: "field-action"
-}, sn = {
+}, fn = {
   key: 1,
   class: "drag-handler background-opacity"
-}, rn = { title: "Drag" }, an = { key: 0 }, dn = { key: 1 };
-function un(e, i, t, o, n, m) {
-  const s = V, f = de, p = ae, g = bi;
+}, un = { title: "Drag" }, pn = { key: 0 }, mn = { key: 1 };
+function hn(e, i, t, o, n, m) {
+  const s = V, u = de, p = ae, g = vi;
   return l(), c("div", {
     class: S(["field-wrapper", { "builder-time-bottom-margin": !!e.builder }]),
     "data-id": e.field.options.name
@@ -3438,7 +3439,7 @@ function un(e, i, t, o, n, m) {
       class: S([e.selected ? "selected" : "", e.labelAlign, e.customClass, e.field.options.required ? "required" : "", e.field.options.labelHidden ? "label-hide" : ""]),
       onClick: i[0] || (i[0] = U((w) => e.selectField(e.field), ["stop"]))
     }, {
-      label: u(() => [
+      label: f(() => [
         e.field.options.labelHidden ? b("", !0) : (l(), c(v, { key: 0 }, [
           e.field.options.labelIconClass ? (l(), c("span", {
             key: 0,
@@ -3447,10 +3448,10 @@ function un(e, i, t, o, n, m) {
           }, [
             e.field.options.labelIconPosition === "front" ? (l(), c(v, { key: 0 }, [
               e.field.options.labelTooltip ? (l(), c(v, { key: 0 }, [
-                h(f, {
+                h(u, {
                   content: e.field.options.labelTooltip
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(s, {
                       "icon-name": e.field.options.labelIconClass,
                       class: "mr-1",
@@ -3471,10 +3472,10 @@ function un(e, i, t, o, n, m) {
             ], 64)) : e.field.options.labelIconPosition === "rear" ? (l(), c(v, { key: 1 }, [
               e.field.options.labelTooltip ? (l(), c(v, { key: 0 }, [
                 O(y(e.label) + " ", 1),
-                h(f, {
+                h(u, {
                   content: e.field.options.labelTooltip
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(s, {
                       "icon-name": e.field.options.labelIconClass,
                       class: "ml-1",
@@ -3499,8 +3500,8 @@ function un(e, i, t, o, n, m) {
           }, y(e.label), 5)) : b("", !0)
         ], 64))
       ]),
-      default: u(() => [
-        Le(e.$slots, "default", {}, void 0, !0),
+      default: f(() => [
+        Ve(e.$slots, "default", {}, void 0, !0),
         e.annotated() ? (l(), a(p, {
           key: 0,
           type: "warning",
@@ -3508,7 +3509,7 @@ function un(e, i, t, o, n, m) {
           size: "small",
           style: { position: "absolute", top: "0", right: "0", "z-index": "999" }
         }, {
-          default: u(() => [
+          default: f(() => [
             O(y(e.field.options.name), 1)
           ]),
           _: 1
@@ -3517,7 +3518,7 @@ function un(e, i, t, o, n, m) {
       _: 3
     }, 8, ["label", "label-width", "title", "size", "rules", "prop", "class"])) : b("", !0),
     e.builder ? (l(), c(v, { key: 1 }, [
-      e.builder.selectedId === e.field.id ? (l(), c("div", nn, [
+      e.builder.selectedId === e.field.id ? (l(), c("div", dn, [
         F("i", {
           title: "Select Parent",
           onClick: i[1] || (i[1] = U((w) => e.selectParentField(), ["stop"]))
@@ -3557,24 +3558,24 @@ function un(e, i, t, o, n, m) {
           h(s, { "icon-name": "el-delete" })
         ])
       ])) : b("", !0),
-      e.builder.selectedId === e.field.id ? (l(), c("div", sn, [
-        F("i", rn, [
+      e.builder.selectedId === e.field.id ? (l(), c("div", fn, [
+        F("i", un, [
           h(s, {
             "icon-name": "el-rank",
             size: "14px"
           })
         ]),
         F("i", null, y(e.field.name ? e.field.name : e.field.component), 1),
-        e.field.options.hidden === !0 ? (l(), c("i", an, [
+        e.field.options.hidden === !0 ? (l(), c("i", pn, [
           h(s, {
             "icon-name": "el-hide",
             size: "14px",
             style: { color: "var(--el-color-warning)" }
           })
         ])) : b("", !0),
-        e.registerRefError ? (l(), c("i", dn, [
-          h(f, { content: "Can't register RefInput, Create a new one or refresh the screen." }, {
-            default: u(() => [
+        e.registerRefError ? (l(), c("i", mn, [
+          h(u, { content: "Can't register RefInput, Create a new one or refresh the screen." }, {
+            default: f(() => [
               h(s, {
                 "icon-name": "el-warn-triangle-filled",
                 size: "14px",
@@ -3586,9 +3587,9 @@ function un(e, i, t, o, n, m) {
         ])) : b("", !0)
       ])) : b("", !0)
     ], 64)) : b("", !0)
-  ], 10, ln);
+  ], 10, an);
 }
-const M = /* @__PURE__ */ I(Ue, [["render", un], ["__scopeId", "data-v-0cb4e76b"]]), fn = C({
+const M = /* @__PURE__ */ I(Ne, [["render", hn], ["__scopeId", "data-v-0cb4e76b"]]), cn = C({
   name: "autonumber-input",
   typeName: "FormField",
   components: {
@@ -3626,8 +3627,8 @@ const M = /* @__PURE__ */ I(Ue, [["render", un], ["__scopeId", "data-v-0cb4e76b"
     this.unregisterFromRefList();
   }
 });
-function pn(e, i, t, o, n, m) {
-  const s = V, f = ye, p = M;
+function bn(e, i, t, o, n, m) {
+  const s = V, u = ye, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -3640,8 +3641,8 @@ function pn(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -3659,8 +3660,8 @@ function pn(e, i, t, o, n, m) {
         onBlur: e.handleBlurCustomEvent,
         onInput: e.handleInputCustomEvent,
         onChange: e.handleChangeEvent
-      }, Y({
-        suffix: u(() => [
+      }, X({
+        suffix: f(() => [
           h(s, {
             "icon-name": e.field.options.suffixIcon
           }, null, 8, ["icon-name"])
@@ -3669,21 +3670,21 @@ function pn(e, i, t, o, n, m) {
       }, [
         e.field.options.prefixText ? {
           name: "prepend",
-          fn: u(() => [
+          fn: f(() => [
             O(y(e.field.options.prefixText), 1)
           ]),
           key: "0"
         } : void 0,
         e.field.options.suffixText ? {
           name: "append",
-          fn: u(() => [
+          fn: f(() => [
             O(y(e.field.options.suffixText), 1)
           ]),
           key: "1"
         } : void 0,
         e.field.options.prefixIcon ? {
           name: "prefix",
-          fn: u(() => [
+          fn: f(() => [
             h(s, {
               "icon-name": e.field.options.prefixIcon
             }, null, 8, ["icon-name"])
@@ -3695,10 +3696,10 @@ function pn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const mn = /* @__PURE__ */ I(fn, [["render", pn]]), hn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const gn = /* @__PURE__ */ I(cn, [["render", bn]]), Fn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: mn
-}, Symbol.toStringTag, { value: "Module" })), cn = C({
+  default: gn
+}, Symbol.toStringTag, { value: "Module" })), yn = C({
   name: "avatar-ui",
   typeName: "FormField",
   components: {
@@ -3735,9 +3736,9 @@ const mn = /* @__PURE__ */ I(fn, [["render", pn]]), hn = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function bn(e, i, t, o, n, m) {
-  const s = Vt, f = $;
-  return l(), a(f, {
+function vn(e, i, t, o, n, m) {
+  const s = At, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -3750,7 +3751,7 @@ function bn(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -3767,10 +3768,10 @@ function bn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const gn = /* @__PURE__ */ I(cn, [["render", bn], ["__scopeId", "data-v-9b381b55"]]), Fn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const wn = /* @__PURE__ */ I(yn, [["render", vn], ["__scopeId", "data-v-9b381b55"]]), Cn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: gn
-}, Symbol.toStringTag, { value: "Module" })), yn = C({
+  default: wn
+}, Symbol.toStringTag, { value: "Module" })), Sn = C({
   name: "btn-editor-input",
   typeName: "FormField",
   components: {
@@ -3785,9 +3786,9 @@ const gn = /* @__PURE__ */ I(cn, [["render", bn], ["__scopeId", "data-v-9b381b55
     this.initFieldModel(), this.initEventHandler(), this.buildFieldRules(), this.handleOnCreated();
   },
   mounted() {
-    this.registerToRefList(), this.handleOnMounted(), this.resizeCleanup = Xe(async () => {
-      await Ei(() => {
-        this.popupWidth = Ji("80%");
+    this.registerToRefList(), this.handleOnMounted(), this.resizeCleanup = ii(async () => {
+      await Di(() => {
+        this.popupWidth = Yi("80%");
       });
     });
   },
@@ -3832,12 +3833,12 @@ const gn = /* @__PURE__ */ I(cn, [["render", bn], ["__scopeId", "data-v-9b381b55
   beforeUnmount() {
     this.resizeCleanup?.(), this.unregisterFromRefList();
   }
-}), vn = { key: 0 }, wn = {
+}), In = { key: 0 }, Rn = {
   role: "heading",
   class: "el-dialog__title"
-}, Cn = { class: "dialog-footer" };
-function Sn(e, i, t, o, n, m) {
-  const s = V, f = W, p = xe, g = Me, w = M;
+}, Mn = { class: "dialog-footer" };
+function kn(e, i, t, o, n, m) {
+  const s = V, u = W, p = oi, g = Ee, w = M;
   return l(), a(w, {
     "build-rules": e.rules,
     field: e.field,
@@ -3850,15 +3851,15 @@ function Sn(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         plain: "",
         type: e.checkInputValue ? "primary" : "",
         onClick: e.handleOpen,
         size: e.widgetSize,
         disabled: !!e.field.options.disabled
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.options.inputTypeBtn && (e.field.options.inputTypeBtn === "html-editor" || e.field.options.inputTypeBtn === "html-mini-editor") ? (l(), a(s, {
             key: 0,
             "icon-name": "addon-html5",
@@ -3884,7 +3885,7 @@ function Sn(e, i, t, o, n, m) {
         ]),
         _: 1
       }, 8, ["type", "onClick", "size", "disabled"]),
-      e.showPopupFlag ? (l(), c("div", vn, [
+      e.showPopupFlag ? (l(), c("div", In, [
         h(g, {
           title: "Crop Picture",
           modelValue: e.showPopupFlag,
@@ -3897,23 +3898,23 @@ function Sn(e, i, t, o, n, m) {
           "close-on-press-escape": !1,
           "destroy-on-close": !0
         }, {
-          header: u(({ close: L, titleId: r, titleClass: d }) => [
-            F("span", wn, y(e.field.options.label ? e.field.options.label : "Editor"), 1)
+          header: f(({ close: L, titleId: r, titleClass: d }) => [
+            F("span", Rn, y(e.field.options.label ? e.field.options.label : "Editor"), 1)
           ]),
-          footer: u(() => [
-            F("div", Cn, [
-              h(f, {
+          footer: f(() => [
+            F("div", Mn, [
+              h(u, {
                 plain: "",
                 onClick: e.handleClose
               }, {
-                default: u(() => [...i[2] || (i[2] = [
+                default: f(() => [...i[2] || (i[2] = [
                   O("Close", -1)
                 ])]),
                 _: 1
               }, 8, ["onClick"])
             ])
           ]),
-          default: u(() => [
+          default: f(() => [
             h(p, {
               ref: "fieldEditor",
               modelValue: e.fieldValue,
@@ -3936,10 +3937,10 @@ function Sn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const In = /* @__PURE__ */ I(yn, [["render", Sn]]), Rn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Pn = /* @__PURE__ */ I(Sn, [["render", kn]]), On = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: In
-}, Symbol.toStringTag, { value: "Module" })), Mn = C({
+  default: Pn
+}, Symbol.toStringTag, { value: "Module" })), En = C({
   name: "button-ui",
   typeName: "FormField",
   components: {
@@ -3987,8 +3988,8 @@ const In = /* @__PURE__ */ I(yn, [["render", Sn]]), Rn = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function kn(e, i, t, o, n, m) {
-  const s = V, f = W, p = he, g = Ut, w = zt, L = $;
+function $n(e, i, t, o, n, m) {
+  const s = V, u = W, p = he, g = Nt, w = Ht, L = $;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -4002,21 +4003,21 @@ function kn(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left", marginBottom: e.field.options.marginBottom + "px" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id
       }, [
         e.field.options.buttonGroup ? (l(), a(g, { key: 0 }, {
-          default: u(() => [
+          default: f(() => [
             e.field.options.buttons && Object.keys(e.field.options.buttons).length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.options.buttons, (r, d) => (l(), c(v, null, [
               r.confirm ? (l(), a(p, {
                 key: 0,
                 title: r.confirmTitle,
                 onConfirm: (P) => e.emitButtonClick(r, Number(d))
               }, {
-                reference: u(() => [
-                  h(f, {
+                reference: f(() => [
+                  h(u, {
                     type: r.type ? r.type : "",
                     size: e.widgetSize,
                     plain: !!r.plain,
@@ -4028,7 +4029,7 @@ function kn(e, i, t, o, n, m) {
                     loading: r.loading,
                     color: r.color
                   }, {
-                    default: u(() => [
+                    default: f(() => [
                       r.prefixIcon ? (l(), a(s, {
                         key: 0,
                         "icon-name": r.prefixIcon
@@ -4044,7 +4045,7 @@ function kn(e, i, t, o, n, m) {
                   }, 1032, ["type", "size", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
                 ]),
                 _: 2
-              }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+              }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
                 key: 1,
                 type: r.type ? r.type : "",
                 size: e.widgetSize,
@@ -4061,7 +4062,7 @@ function kn(e, i, t, o, n, m) {
                 target: r.blank ? "_blank" : "_self",
                 onClick: U((P) => e.emitButtonClick(r, Number(d)), ["prevent"])
               }, {
-                default: u(() => [
+                default: f(() => [
                   r.prefixIcon ? (l(), a(s, {
                     key: 0,
                     "icon-name": r.prefixIcon
@@ -4086,8 +4087,8 @@ function kn(e, i, t, o, n, m) {
               max: r.badgeMax,
               class: "ml-1 mr-1"
             }, {
-              default: u(() => [
-                h(f, {
+              default: f(() => [
+                h(u, {
                   type: r.type ? r.type : "",
                   size: e.widgetSize,
                   plain: !!r.plain,
@@ -4103,7 +4104,7 @@ function kn(e, i, t, o, n, m) {
                   target: r.blank ? "_blank" : "_self",
                   onClick: U((P) => e.emitButtonClick(r, Number(d)), ["prevent"])
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     r.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": r.prefixIcon
@@ -4124,8 +4125,8 @@ function kn(e, i, t, o, n, m) {
               title: r.confirmTitle,
               onConfirm: (P) => e.emitButtonClick(r, Number(d))
             }, {
-              reference: u(() => [
-                h(f, {
+              reference: f(() => [
+                h(u, {
                   type: r.type ? r.type : "",
                   size: e.widgetSize,
                   plain: !!r.plain,
@@ -4137,7 +4138,7 @@ function kn(e, i, t, o, n, m) {
                   loading: r.loading,
                   color: r.color
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     r.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": r.prefixIcon
@@ -4153,7 +4154,7 @@ function kn(e, i, t, o, n, m) {
                 }, 1032, ["type", "size", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
               ]),
               _: 2
-            }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+            }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
               key: 2,
               type: r.type ? r.type : "",
               size: e.widgetSize,
@@ -4170,7 +4171,7 @@ function kn(e, i, t, o, n, m) {
               target: r.blank ? "_blank" : "_self",
               onClick: U((P) => e.emitButtonClick(r, Number(d)), ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 r.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": r.prefixIcon
@@ -4191,15 +4192,15 @@ function kn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const Pn = /* @__PURE__ */ I(Mn, [["render", kn], ["__scopeId", "data-v-d398f809"]]), On = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ln = /* @__PURE__ */ I(En, [["render", $n], ["__scopeId", "data-v-d398f809"]]), jn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Pn
-}, Symbol.toStringTag, { value: "Module" })), En = C({
+  default: Ln
+}, Symbol.toStringTag, { value: "Module" })), Dn = C({
   name: "calendar-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdCalendar: ei
+    SdCalendar: li
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState"],
@@ -4252,9 +4253,9 @@ const Pn = /* @__PURE__ */ I(Mn, [["render", kn], ["__scopeId", "data-v-d398f809
     }
   }
 });
-function $n(e, i, t, o, n, m) {
-  const s = ei, f = $;
-  return l(), a(f, {
+function Tn(e, i, t, o, n, m) {
+  const s = li, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -4266,7 +4267,7 @@ function $n(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -4298,10 +4299,10 @@ function $n(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ln = /* @__PURE__ */ I(En, [["render", $n]]), jn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Vn = /* @__PURE__ */ I(Dn, [["render", Tn]]), Un = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ln
-}, Symbol.toStringTag, { value: "Module" })), Dn = C({
+  default: Vn
+}, Symbol.toStringTag, { value: "Module" })), zn = C({
   name: "carousel-ui",
   typeName: "FormField",
   components: {
@@ -4363,9 +4364,9 @@ const Ln = /* @__PURE__ */ I(En, [["render", $n]]), jn = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Tn(e, i, t, o, n, m) {
-  const s = Ki, f = $;
-  return e.showWhenParent ? (l(), a(f, {
+function Bn(e, i, t, o, n, m) {
+  const s = Xi, u = $;
+  return e.showWhenParent ? (l(), a(u, {
     key: 0,
     "build-rules": e.rules,
     field: e.field,
@@ -4380,7 +4381,7 @@ function Tn(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -4418,10 +4419,10 @@ function Tn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"])) : b("", !0);
 }
-const Vn = /* @__PURE__ */ I(Dn, [["render", Tn], ["__scopeId", "data-v-85ae3993"]]), Un = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const An = /* @__PURE__ */ I(zn, [["render", Bn], ["__scopeId", "data-v-85ae3993"]]), Nn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Vn
-}, Symbol.toStringTag, { value: "Module" })), zn = C({
+  default: An
+}, Symbol.toStringTag, { value: "Module" })), Hn = C({
   name: "cascader-form-input",
   typeName: "FormField",
   components: { FormItemWrapper: M },
@@ -4457,9 +4458,9 @@ const Vn = /* @__PURE__ */ I(Dn, [["render", Tn], ["__scopeId", "data-v-85ae3993
     this.unregisterFromRefList();
   }
 });
-function Bn(e, i, t, o, n, m) {
-  const s = Zi, f = M;
-  return l(), a(f, {
+function Wn(e, i, t, o, n, m) {
+  const s = _i, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -4471,7 +4472,7 @@ function Bn(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -4500,10 +4501,10 @@ function Bn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const An = /* @__PURE__ */ I(zn, [["render", Bn]]), Nn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const qn = /* @__PURE__ */ I(Hn, [["render", Wn]]), Gn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: An
-}, Symbol.toStringTag, { value: "Module" })), Hn = C({
+  default: qn
+}, Symbol.toStringTag, { value: "Module" })), Jn = C({
   name: "chart-ui",
   typeName: "FormField",
   components: {
@@ -4550,9 +4551,9 @@ const An = /* @__PURE__ */ I(zn, [["render", Bn]]), Nn = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Wn(e, i, t, o, n, m) {
-  const s = Qi, f = $;
-  return l(), a(f, {
+function Kn(e, i, t, o, n, m) {
+  const s = xi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -4566,7 +4567,7 @@ function Wn(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.builderStatus ? (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -4608,10 +4609,10 @@ function Wn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const qn = /* @__PURE__ */ I(Hn, [["render", Wn], ["__scopeId", "data-v-72d3c90a"]]), Gn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Zn = /* @__PURE__ */ I(Jn, [["render", Kn], ["__scopeId", "data-v-72d3c90a"]]), Qn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: qn
-}, Symbol.toStringTag, { value: "Module" })), Jn = C({
+  default: Zn
+}, Symbol.toStringTag, { value: "Module" })), Yn = C({
   name: "checkbox-input",
   typeName: "FormField",
   components: {
@@ -4647,8 +4648,8 @@ const qn = /* @__PURE__ */ I(Hn, [["render", Wn], ["__scopeId", "data-v-72d3c90a
     this.unregisterFromRefList();
   }
 });
-function Kn(e, i, t, o, n, m) {
-  const s = At, f = Nt, p = ge, g = Fe, w = Bt, L = M;
+function Xn(e, i, t, o, n, m) {
+  const s = qt, u = Gt, p = ge, g = Fe, w = Wt, L = M;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -4661,7 +4662,7 @@ function Kn(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(w, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -4674,7 +4675,7 @@ function Kn(e, i, t, o, n, m) {
         onChange: e.handleChangeEvent,
         style: { width: "100%" }
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.options.buttonStyle ? (l(!0), c(v, { key: 0 }, T(e.field.options.optionItems, (r, d) => (l(), a(s, {
             key: d,
             value: r.value,
@@ -4682,25 +4683,25 @@ function Kn(e, i, t, o, n, m) {
             border: e.field.options.border,
             style: j({ display: e.field.options.displayStyle })
           }, {
-            default: u(() => [
+            default: f(() => [
               O(y(r.label), 1)
             ]),
             _: 2
           }, 1032, ["value", "disabled", "border", "style"]))), 128)) : (l(), c(v, { key: 1 }, [
             e.field.options.showCol && e.field.options.showCol > 0 ? (l(), a(g, { key: 0 }, {
-              default: u(() => [
+              default: f(() => [
                 (l(!0), c(v, null, T(e.field.options.optionItems, (r, d) => (l(), a(p, {
                   span: e.field.options.showCol
                 }, {
-                  default: u(() => [
-                    (l(), a(f, {
+                  default: f(() => [
+                    (l(), a(u, {
                       key: d,
                       value: r.value,
                       disabled: r.disabled,
                       border: e.field.options.border,
                       style: j({ display: e.field.options.displayStyle })
                     }, {
-                      default: u(() => [
+                      default: f(() => [
                         O(y(r.label), 1)
                       ]),
                       _: 2
@@ -4710,14 +4711,14 @@ function Kn(e, i, t, o, n, m) {
                 }, 1032, ["span"]))), 256))
               ]),
               _: 1
-            })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(f, {
+            })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(u, {
               key: d,
               value: r.value,
               disabled: r.disabled,
               border: e.field.options.border,
               style: j({ display: e.field.options.displayStyle })
             }, {
-              default: u(() => [
+              default: f(() => [
                 O(y(r.label), 1)
               ]),
               _: 2
@@ -4730,10 +4731,10 @@ function Kn(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Zn = /* @__PURE__ */ I(Jn, [["render", Kn], ["__scopeId", "data-v-41c9d41a"]]), Qn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const _n = /* @__PURE__ */ I(Yn, [["render", Xn], ["__scopeId", "data-v-41c9d41a"]]), xn = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Zn
-}, Symbol.toStringTag, { value: "Module" })), Yn = C({
+  default: _n
+}, Symbol.toStringTag, { value: "Module" })), es = C({
   name: "code-input",
   typeName: "FormField",
   components: {
@@ -4781,7 +4782,7 @@ const Zn = /* @__PURE__ */ I(Jn, [["render", Kn], ["__scopeId", "data-v-41c9d41a
     async validateTemplate() {
       const e = this.$refs.fieldEditor, i = this.getFormRef()?.formData?._id;
       if (!i) {
-        x.warning("Save the report before validating.");
+        ie.warning("Save the report before validating.");
         return;
       }
       const t = this.globalUserState?.host, o = this.globalUserState?.user?.token;
@@ -4792,18 +4793,18 @@ const Zn = /* @__PURE__ */ I(Jn, [["render", Kn], ["__scopeId", "data-v-41c9d41a
           `${t}/v1/files/${this.isTypst ? "create-typst" : "create-latex"}`,
           n,
           { headers: { Authorization: `Bearer ${o}` }, responseType: "blob" }
-        ), e?.setDiagnostics?.([]), x.success(`${this.isTypst ? "Typst" : "LaTeX"} compiled successfully.`);
+        ), e?.setDiagnostics?.([]), ie.success(`${this.isTypst ? "Typst" : "LaTeX"} compiled successfully.`);
       } catch (n) {
         let m = "Compile failed.", s = [];
         try {
-          const f = await n.response?.data?.text?.();
-          if (f) {
-            const p = JSON.parse(f);
+          const u = await n.response?.data?.text?.();
+          if (u) {
+            const p = JSON.parse(u);
             p.message && (m = p.message), Array.isArray(p.errors) && (s = p.errors.map((g) => ({ line: g.line || 1, message: g.message })));
           }
         } catch {
         }
-        e?.setDiagnostics?.(s), x.error(m);
+        e?.setDiagnostics?.(s), ie.error(m);
       } finally {
         this.validating = !1;
       }
@@ -4817,12 +4818,12 @@ const Zn = /* @__PURE__ */ I(Jn, [["render", Kn], ["__scopeId", "data-v-41c9d41a
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Xn = {
+}), is = {
   key: 0,
   class: "latex-toolbar"
 };
-function _n(e, i, t, o, n, m) {
-  const s = W, f = Yi, p = M;
+function ts(e, i, t, o, n, m) {
+  const s = W, u = et, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -4835,21 +4836,21 @@ function _n(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      (e.isLatex || e.isTypst) && !e.builderStatus ? (l(), c("div", Xn, [
+    default: f(() => [
+      (e.isLatex || e.isTypst) && !e.builderStatus ? (l(), c("div", is, [
         h(s, {
           size: e.widgetSize,
           loading: e.validating,
           plain: "",
           onClick: e.validateTemplate
         }, {
-          default: u(() => [...i[1] || (i[1] = [
+          default: f(() => [...i[1] || (i[1] = [
             O("Validate", -1)
           ])]),
           _: 1
         }, 8, ["size", "loading", "onClick"])
       ])) : b("", !0),
-      h(f, {
+      h(u, {
         ref: "fieldEditor",
         value: e.fieldValue,
         "onUpdate:value": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -4870,10 +4871,10 @@ function _n(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const xn = /* @__PURE__ */ I(Yn, [["render", _n], ["__scopeId", "data-v-89eb3648"]]), es = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const os = /* @__PURE__ */ I(es, [["render", ts], ["__scopeId", "data-v-89eb3648"]]), ls = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: xn
-}, Symbol.toStringTag, { value: "Module" })), is = C({
+  default: os
+}, Symbol.toStringTag, { value: "Module" })), ns = C({
   name: "color-input",
   typeName: "FormField",
   components: {
@@ -4911,9 +4912,9 @@ const xn = /* @__PURE__ */ I(Yn, [["render", _n], ["__scopeId", "data-v-89eb3648
     this.unregisterFromRefList();
   }
 });
-function ts(e, i, t, o, n, m) {
-  const s = Ht, f = M;
-  return l(), a(f, {
+function ss(e, i, t, o, n, m) {
+  const s = Jt, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -4925,7 +4926,7 @@ function ts(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -4940,10 +4941,10 @@ function ts(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const os = /* @__PURE__ */ I(is, [["render", ts], ["__scopeId", "data-v-a95a64b8"]]), ls = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const rs = /* @__PURE__ */ I(ns, [["render", ss], ["__scopeId", "data-v-a95a64b8"]]), as = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: os
-}, Symbol.toStringTag, { value: "Module" })), ns = C({
+  default: rs
+}, Symbol.toStringTag, { value: "Module" })), ds = C({
   name: "crop-upload-input",
   typeName: "FormField",
   components: {
@@ -5002,24 +5003,24 @@ const os = /* @__PURE__ */ I(is, [["render", ts], ["__scopeId", "data-v-a95a64b8
               name: n.fileName,
               status: "success",
               url: n.filePath,
-              uid: Ce(),
+              uid: Ie(),
               response: n
             }, s = [m];
-            let f = null;
+            let u = null;
             if (this.field.options.onUploadSuccess)
               try {
-                f = new Function("result", "file", "fileList", ...A, this.field.options.onUploadSuccess).call(this, n, m, s);
+                u = new Function("result", "file", "fileList", ...A, this.field.options.onUploadSuccess).call(this, n, m, s);
               } catch (p) {
                 this.alert(p.message, "warning");
               }
-            this.updateFieldModelAndEmitDataChangeForUpload(s, f, n), this.fileList = D(s), this.alert("File uploaded successfully", "success");
+            this.updateFieldModelAndEmitDataChangeForUpload(s, u, n), this.fileList = D(s), this.alert("File uploaded successfully", "success");
           } else
             this.alert("File uploaded failed", "warning");
         }).catch((o) => {
           const n = {
             name: "crop-file.png",
             status: "fail",
-            uid: Ce()
+            uid: Ie()
           };
           this.handleUploadError(o, n, [n]), this.alert(o.message, "warning");
         });
@@ -5079,9 +5080,9 @@ const os = /* @__PURE__ */ I(is, [["render", ts], ["__scopeId", "data-v-a95a64b8
     }
   }
 });
-function ss(e, i, t, o, n, m) {
-  const s = Xi, f = M;
-  return l(), a(f, {
+function fs(e, i, t, o, n, m) {
+  const s = it, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -5093,7 +5094,7 @@ function ss(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         disabled: e.field.options.disabled || !!e.builderStatus,
@@ -5112,10 +5113,10 @@ function ss(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const rs = /* @__PURE__ */ I(ns, [["render", ss], ["__scopeId", "data-v-5bfdb1e5"]]), as = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const us = /* @__PURE__ */ I(ds, [["render", fs], ["__scopeId", "data-v-5bfdb1e5"]]), ps = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: rs
-}, Symbol.toStringTag, { value: "Module" })), ds = C({
+  default: us
+}, Symbol.toStringTag, { value: "Module" })), ms = C({
   name: "datagrid-form-ui",
   typeName: "FormField",
   components: {
@@ -5283,8 +5284,8 @@ const rs = /* @__PURE__ */ I(ns, [["render", ss], ["__scopeId", "data-v-5bfdb1e5
     this.unregisterFromRefList();
   }
 });
-function us(e, i, t, o, n, m) {
-  const s = V, f = W, p = he, g = re, w = ii, L = $;
+function hs(e, i, t, o, n, m) {
+  const s = V, u = W, p = he, g = re, w = ni, L = $;
   return e.showWhenParent ? (l(), a(L, {
     key: 0,
     "build-rules": e.rules,
@@ -5300,7 +5301,7 @@ function us(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(w, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -5362,15 +5363,15 @@ function us(e, i, t, o, n, m) {
         "user-state": e.globalUserState,
         "build-state": e.builderStatus
       }, {
-        actions: u(() => [
+        actions: f(() => [
           e.field.options.buttonsBar && Object.keys(e.field.options.buttonsBar).length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.options.buttonsBar, (r, d) => (l(), c(v, null, [
             r.confirm ? (l(), a(p, {
               key: 0,
               title: r.confirmTitle,
               onConfirm: (P) => e.emitButtonBarClick(r, Number(d))
             }, {
-              reference: u(() => [
-                h(f, {
+              reference: f(() => [
+                h(u, {
                   type: r.type ? r.type : "",
                   plain: !!r.plain,
                   circle: !!r.circle,
@@ -5381,7 +5382,7 @@ function us(e, i, t, o, n, m) {
                   loading: r.loading,
                   color: r.color
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     r.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": r.prefixIcon,
@@ -5398,7 +5399,7 @@ function us(e, i, t, o, n, m) {
                 }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
               ]),
               _: 2
-            }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+            }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
               key: 1,
               type: r.type ? r.type : "",
               plain: !!r.plain,
@@ -5414,7 +5415,7 @@ function us(e, i, t, o, n, m) {
               target: r.blank ? "_blank" : "_self",
               onClick: U((P) => e.emitButtonBarClick(r, Number(d)), ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 r.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": r.prefixIcon,
@@ -5431,7 +5432,7 @@ function us(e, i, t, o, n, m) {
             }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color", "tag", "href", "target", "onClick"]))
           ], 64))), 256)) : b("", !0)
         ]),
-        actionBtnRow: u((r) => [
+        actionBtnRow: f((r) => [
           h(g, {
             "report-list": e.field.options.reportList || [],
             size: "small",
@@ -5445,8 +5446,8 @@ function us(e, i, t, o, n, m) {
               title: d.confirmTitle,
               onConfirm: (B) => e.emitButtonRowClick(d, Number(P), r.row, r.index)
             }, {
-              reference: u(() => [
-                h(f, {
+              reference: f(() => [
+                h(u, {
                   size: "small",
                   type: d.type ? d.type : "",
                   plain: !!d.plain,
@@ -5458,7 +5459,7 @@ function us(e, i, t, o, n, m) {
                   loading: d.loading,
                   color: d.color
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     d.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": d.prefixIcon,
@@ -5475,7 +5476,7 @@ function us(e, i, t, o, n, m) {
                 }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
               ]),
               _: 2
-            }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+            }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
               key: 1,
               size: "small",
               type: d.type ? d.type : "",
@@ -5492,7 +5493,7 @@ function us(e, i, t, o, n, m) {
               target: d.blank ? "_blank" : "_self",
               onClick: U((B) => e.emitButtonRowClick(d, Number(P), r.row, r.index), ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 d.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": d.prefixIcon,
@@ -5515,10 +5516,10 @@ function us(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"])) : b("", !0);
 }
-const fs = /* @__PURE__ */ I(ds, [["render", us], ["__scopeId", "data-v-1ad6ef84"]]), ps = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const cs = /* @__PURE__ */ I(ms, [["render", hs], ["__scopeId", "data-v-1ad6ef84"]]), bs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: fs
-}, Symbol.toStringTag, { value: "Module" })), ms = C({
+  default: cs
+}, Symbol.toStringTag, { value: "Module" })), gs = C({
   name: "datagrid-sql-ui",
   typeName: "FormField",
   components: {
@@ -5682,8 +5683,8 @@ const fs = /* @__PURE__ */ I(ds, [["render", us], ["__scopeId", "data-v-1ad6ef84
     this.unregisterFromRefList();
   }
 });
-function hs(e, i, t, o, n, m) {
-  const s = V, f = W, p = he, g = re, w = ii, L = $;
+function Fs(e, i, t, o, n, m) {
+  const s = V, u = W, p = he, g = re, w = ni, L = $;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -5698,7 +5699,7 @@ function hs(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(w, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -5731,15 +5732,15 @@ function hs(e, i, t, o, n, m) {
         "user-state": e.globalUserState,
         "build-state": e.builderStatus
       }, {
-        actions: u(() => [
+        actions: f(() => [
           e.field.options.buttonsBar && Object.keys(e.field.options.buttonsBar).length > 0 ? (l(!0), c(v, { key: 0 }, T(e.field.options.buttonsBar, (r, d) => (l(), c(v, null, [
             r.confirm ? (l(), a(p, {
               key: 0,
               title: r.confirmTitle,
               onConfirm: (P) => e.emitButtonBarClick(r, Number(d))
             }, {
-              reference: u(() => [
-                h(f, {
+              reference: f(() => [
+                h(u, {
                   type: r.type ? r.type : "",
                   plain: !!r.plain,
                   circle: !!r.circle,
@@ -5750,7 +5751,7 @@ function hs(e, i, t, o, n, m) {
                   loading: r.loading,
                   color: r.color
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     r.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": r.prefixIcon,
@@ -5767,7 +5768,7 @@ function hs(e, i, t, o, n, m) {
                 }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
               ]),
               _: 2
-            }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+            }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
               key: 1,
               type: r.type ? r.type : "",
               plain: !!r.plain,
@@ -5783,7 +5784,7 @@ function hs(e, i, t, o, n, m) {
               target: r.blank ? "_blank" : "_self",
               onClick: U((P) => e.emitButtonBarClick(r, Number(d)), ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 r.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": r.prefixIcon,
@@ -5800,7 +5801,7 @@ function hs(e, i, t, o, n, m) {
             }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color", "tag", "href", "target", "onClick"]))
           ], 64))), 256)) : b("", !0)
         ]),
-        actionBtnRow: u((r) => [
+        actionBtnRow: f((r) => [
           h(g, {
             "report-list": e.field.options.reportList || [],
             size: "small",
@@ -5814,8 +5815,8 @@ function hs(e, i, t, o, n, m) {
               title: d.confirmTitle,
               onConfirm: (B) => e.emitButtonRowClick(d, Number(P), r.row, r.index)
             }, {
-              reference: u(() => [
-                h(f, {
+              reference: f(() => [
+                h(u, {
                   size: "small",
                   type: d.type ? d.type : "",
                   plain: !!d.plain,
@@ -5827,7 +5828,7 @@ function hs(e, i, t, o, n, m) {
                   loading: d.loading,
                   color: d.color
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     d.prefixIcon ? (l(), a(s, {
                       key: 0,
                       "icon-name": d.prefixIcon,
@@ -5844,7 +5845,7 @@ function hs(e, i, t, o, n, m) {
                 }, 1032, ["type", "plain", "circle", "round", "dark", "disabled", "loading", "color"])
               ]),
               _: 2
-            }, 1032, ["title", "onConfirm"])) : (l(), a(f, {
+            }, 1032, ["title", "onConfirm"])) : (l(), a(u, {
               key: 1,
               size: "small",
               type: d.type ? d.type : "",
@@ -5861,7 +5862,7 @@ function hs(e, i, t, o, n, m) {
               target: d.blank ? "_blank" : "_self",
               onClick: U((B) => e.emitButtonRowClick(d, Number(P), r.row, r.index), ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 d.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": d.prefixIcon,
@@ -5884,10 +5885,10 @@ function hs(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const cs = /* @__PURE__ */ I(ms, [["render", hs], ["__scopeId", "data-v-b63a98e1"]]), bs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ys = /* @__PURE__ */ I(gs, [["render", Fs], ["__scopeId", "data-v-b63a98e1"]]), vs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: cs
-}, Symbol.toStringTag, { value: "Module" })), gs = C({
+  default: ys
+}, Symbol.toStringTag, { value: "Module" })), ws = C({
   name: "date-input",
   typeName: "FormField",
   components: {
@@ -5928,9 +5929,9 @@ const cs = /* @__PURE__ */ I(ms, [["render", hs], ["__scopeId", "data-v-b63a98e1
     this.unregisterFromRefList();
   }
 });
-function Fs(e, i, t, o, n, m) {
-  const s = le, f = M;
-  return l(), a(f, {
+function Cs(e, i, t, o, n, m) {
+  const s = le, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -5942,7 +5943,7 @@ function Fs(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S([e.field.options.autoFullWidth ? "auto-full-width" : ""])
       }, [
@@ -5970,15 +5971,15 @@ function Fs(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ys = /* @__PURE__ */ I(gs, [["render", Fs], ["__scopeId", "data-v-0ae45f53"]]), vs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ss = /* @__PURE__ */ I(ws, [["render", Cs], ["__scopeId", "data-v-0ae45f53"]]), Is = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ys
-}, Symbol.toStringTag, { value: "Module" })), ws = C({
+  default: Ss
+}, Symbol.toStringTag, { value: "Module" })), Rs = C({
   name: "date-panel-input",
   typeName: "FormField",
   components: {
     FormItemWrapper: M,
-    SdDatePickerPanelBE: ti
+    SdDatePickerPanelBE: si
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -6012,9 +6013,9 @@ const ys = /* @__PURE__ */ I(gs, [["render", Fs], ["__scopeId", "data-v-0ae45f53
     this.unregisterFromRefList();
   }
 });
-function Cs(e, i, t, o, n, m) {
-  const s = ti, f = M;
-  return l(), a(f, {
+function Ms(e, i, t, o, n, m) {
+  const s = si, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -6026,7 +6027,7 @@ function Cs(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         type: e.field.options.dateType,
@@ -6043,10 +6044,10 @@ function Cs(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ss = /* @__PURE__ */ I(ws, [["render", Cs]]), Is = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ks = /* @__PURE__ */ I(Rs, [["render", Ms]]), Ps = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ss
-}, Symbol.toStringTag, { value: "Module" })), Rs = C({
+  default: ks
+}, Symbol.toStringTag, { value: "Module" })), Os = C({
   name: "date-range-input",
   typeName: "FormField",
   components: {
@@ -6086,9 +6087,9 @@ const Ss = /* @__PURE__ */ I(ws, [["render", Cs]]), Is = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Ms(e, i, t, o, n, m) {
-  const s = le, f = M;
-  return l(), a(f, {
+function Es(e, i, t, o, n, m) {
+  const s = le, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -6100,7 +6101,7 @@ function Ms(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         type: e.field.options.dateType,
@@ -6126,10 +6127,10 @@ function Ms(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ks = /* @__PURE__ */ I(Rs, [["render", Ms], ["__scopeId", "data-v-b67a42e2"]]), Ps = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const $s = /* @__PURE__ */ I(Os, [["render", Es], ["__scopeId", "data-v-b67a42e2"]]), Ls = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ks
-}, Symbol.toStringTag, { value: "Module" })), Os = C({
+  default: $s
+}, Symbol.toStringTag, { value: "Module" })), js = C({
   name: "divider-ui",
   typeName: "FormField",
   components: {
@@ -6154,9 +6155,9 @@ const ks = /* @__PURE__ */ I(Rs, [["render", Ms], ["__scopeId", "data-v-b67a42e2
     this.unregisterFromRefList();
   }
 });
-function Es(e, i, t, o, n, m) {
-  const s = gi, f = $;
-  return l(), a(f, {
+function Ds(e, i, t, o, n, m) {
+  const s = wi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -6168,14 +6169,14 @@ function Es(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
         direction: "horizontal",
         "content-position": e.field.options.contentPosition
       }, {
-        default: u(() => [
+        default: f(() => [
           O(y(e.field.options.label), 1)
         ]),
         _: 1
@@ -6184,13 +6185,13 @@ function Es(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const $s = /* @__PURE__ */ I(Os, [["render", Es]]), Ls = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ts = /* @__PURE__ */ I(js, [["render", Ds]]), Vs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: $s
-}, Symbol.toStringTag, { value: "Module" })), js = C({
+  default: Ts
+}, Symbol.toStringTag, { value: "Module" })), Us = C({
   name: "drawing-input",
   typeName: "FormField",
-  components: { FormItemWrapper: M, SdDrawingPad: oi, SdDrawingView: Se },
+  components: { FormItemWrapper: M, SdDrawingPad: ri, SdDrawingView: Re },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState", "globalAuthToken", "globalSdForm"],
   setup() {
@@ -6232,7 +6233,7 @@ const $s = /* @__PURE__ */ I(Os, [["render", Es]]), Ls = /* @__PURE__ */ Object.
     },
     ratioNumber() {
       const e = this.drawingValue;
-      return e && e.width > 0 && e.height > 0 ? e.width / e.height : _i(this.field.options.ratio || "4/3");
+      return e && e.width > 0 && e.height > 0 ? e.width / e.height : tt(this.field.options.ratio || "4/3");
     },
     emptyStyle() {
       return { height: `${this.thumbHeight}px`, width: `${Math.round(this.thumbHeight * this.ratioNumber)}px` };
@@ -6298,7 +6299,7 @@ const $s = /* @__PURE__ */ I(Os, [["render", Es]]), Ls = /* @__PURE__ */ Object.
         headers: { Authorization: `Bearer ${this.globalAuthToken}`, "Content-Type": "multipart/form-data" }
       })).data;
       if (!n || !n.filePath) throw new Error("Upload failed");
-      return { name: n.fileName, url: n.filePath, uid: Ce(), status: "success", response: n };
+      return { name: n.fileName, url: n.filePath, uid: Ie(), status: "success", response: n };
     },
     onPadSave(e) {
       const i = e.drawing || e.bg?.type === "template" ? e : null;
@@ -6325,18 +6326,18 @@ const $s = /* @__PURE__ */ I(Os, [["render", Es]]), Ls = /* @__PURE__ */ Object.
       }, "warning");
     }
   }
-}), Ds = {
+}), zs = {
   key: 2,
   class: "drawing-input__thumb-row"
-}, Ts = {
+}, Bs = {
   key: 2,
   class: "drawing-input__none"
-}, Vs = {
+}, As = {
   key: 3,
   class: "drawing-input__actions"
 };
-function Us(e, i, t, o, n, m) {
-  const s = V, f = oi, p = Se, g = W, w = Me, L = M;
+function Ns(e, i, t, o, n, m) {
+  const s = V, u = ri, p = Re, g = W, w = Ee, L = M;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -6349,7 +6350,7 @@ function Us(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.builderStatus ? (l(), c("div", {
         key: 0,
         class: "drawing-input__placeholder",
@@ -6357,7 +6358,7 @@ function Us(e, i, t, o, n, m) {
       }, [
         h(s, { "icon-name": "drawing-input" }),
         F("span", null, "Drawing Pad · " + y(e.isInline ? "inline" : "dialog"), 1)
-      ], 4)) : e.isInline && !e.isReadonly ? (l(), a(f, te({
+      ], 4)) : e.isInline && !e.isReadonly ? (l(), a(u, oe({
         key: 1,
         ref: "padRef"
       }, e.padProps, {
@@ -6365,7 +6366,7 @@ function Us(e, i, t, o, n, m) {
         onSave: e.onPadSave,
         onDirtyChange: e.onDirtyChange,
         onError: e.onPadError
-      }), null, 16, ["onSave", "onDirtyChange", "onError"])) : (l(), c("div", Ds, [
+      }), null, 16, ["onSave", "onDirtyChange", "onError"])) : (l(), c("div", zs, [
         e.hasValue ? (l(), a(p, {
           key: 0,
           value: e.drawingValue,
@@ -6374,7 +6375,7 @@ function Us(e, i, t, o, n, m) {
           title: e.isReadonly ? "" : "Tap to edit",
           class: S({ "is-editable": !e.isReadonly }),
           onClick: e.openDialog
-        }, null, 8, ["value", "height", "previewable", "title", "class", "onClick"])) : e.isReadonly ? (l(), c("span", Ts, "—")) : (l(), c("button", {
+        }, null, 8, ["value", "height", "previewable", "title", "class", "onClick"])) : e.isReadonly ? (l(), c("span", Bs, "—")) : (l(), c("button", {
           key: 1,
           type: "button",
           class: "drawing-input__empty",
@@ -6387,12 +6388,12 @@ function Us(e, i, t, o, n, m) {
           ], -1),
           O(" Tap to draw ", -1)
         ])], 4)),
-        e.hasValue && !e.isReadonly ? (l(), c("div", Vs, [
+        e.hasValue && !e.isReadonly ? (l(), c("div", As, [
           h(g, {
             size: "small",
             onClick: e.openDialog
           }, {
-            default: u(() => [...i[3] || (i[3] = [
+            default: f(() => [...i[3] || (i[3] = [
               O("Edit", -1)
             ])]),
             _: 1
@@ -6401,7 +6402,7 @@ function Us(e, i, t, o, n, m) {
             size: "small",
             onClick: e.clearDrawing
           }, {
-            default: u(() => [...i[4] || (i[4] = [
+            default: f(() => [...i[4] || (i[4] = [
               O("Clear", -1)
             ])]),
             _: 1
@@ -6422,11 +6423,11 @@ function Us(e, i, t, o, n, m) {
         "destroy-on-close": "",
         class: "drawing-input__dialog"
       }, {
-        default: u(() => [
+        default: f(() => [
           F("div", {
             style: j(e.dialogPadStyle)
           }, [
-            h(f, te({ ref: "padRef" }, e.padProps, {
+            h(u, oe({ ref: "padRef" }, e.padProps, {
               "save-text": "Done",
               downloadable: !1,
               onSave: e.onPadSave,
@@ -6441,10 +6442,10 @@ function Us(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const zs = /* @__PURE__ */ I(js, [["render", Us], ["__scopeId", "data-v-d36e865c"]]), Bs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Hs = /* @__PURE__ */ I(Us, [["render", Ns], ["__scopeId", "data-v-d36e865c"]]), Ws = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: zs
-}, Symbol.toStringTag, { value: "Module" })), As = C({
+  default: Hs
+}, Symbol.toStringTag, { value: "Module" })), qs = C({
   name: "dropdown-ui",
   typeName: "FormField",
   components: {
@@ -6486,8 +6487,8 @@ const zs = /* @__PURE__ */ I(js, [["render", Us], ["__scopeId", "data-v-d36e865c
     this.unregisterFromRefList();
   }
 });
-function Ns(e, i, t, o, n, m) {
-  const s = V, f = Z("arrow-down"), p = be, g = W, w = Gt, L = qt, r = Wt, d = $;
+function Gs(e, i, t, o, n, m) {
+  const s = V, u = Z("arrow-down"), p = be, g = W, w = Qt, L = Zt, r = Kt, d = $;
   return l(), a(d, {
     "build-rules": e.rules,
     field: e.field,
@@ -6500,7 +6501,7 @@ function Ns(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S({ paragraph: !!e.field.options.paragraph }),
         style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left", marginBottom: e.field.options.marginBottom + "px" })
@@ -6514,15 +6515,15 @@ function Ns(e, i, t, o, n, m) {
           trigger: e.field.options.triggerMenu ? e.field.options.triggerMenu : "hover",
           disabled: !!e.field.options.disabled
         }, {
-          dropdown: u(() => [
+          dropdown: f(() => [
             e.field.options.menuList && Object.keys(e.field.options.menuList).length > 0 ? (l(), a(L, { key: 0 }, {
-              default: u(() => [
+              default: f(() => [
                 (l(!0), c(v, null, T(e.field.options.menuList, (P, B) => (l(), a(w, {
                   command: P.command,
                   divided: P.divided,
                   disabled: P.disabled
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     P.icon ? (l(), a(s, {
                       key: 0,
                       "icon-name": P.icon
@@ -6535,14 +6536,14 @@ function Ns(e, i, t, o, n, m) {
               _: 1
             })) : b("", !0)
           ]),
-          default: u(() => [
+          default: f(() => [
             e.field.options.menuType && e.field.options.menuType === "button" ? (l(), a(g, {
               key: 0,
               size: e.widgetSize,
               type: e.field.options.tagType && e.field.options.tagType !== "error" ? e.field.options.tagType : "info",
               plain: ""
             }, {
-              default: u(() => [
+              default: f(() => [
                 e.field.options.prefixIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": e.field.options.prefixIcon,
@@ -6550,8 +6551,8 @@ function Ns(e, i, t, o, n, m) {
                 }, null, 8, ["icon-name"])) : b("", !0),
                 O(" " + y(e.field.options.label || "Menu") + " ", 1),
                 h(p, { class: "el-icon--right" }, {
-                  default: u(() => [
-                    h(f)
+                  default: f(() => [
+                    h(u)
                   ]),
                   _: 1
                 })
@@ -6568,8 +6569,8 @@ function Ns(e, i, t, o, n, m) {
               }, null, 8, ["icon-name"])) : b("", !0),
               O(" " + y(e.field.options.label || "Menu") + " ", 1),
               h(p, { class: "el-icon--right" }, {
-                default: u(() => [
-                  h(f)
+                default: f(() => [
+                  h(u)
                 ]),
                 _: 1
               })
@@ -6582,10 +6583,10 @@ function Ns(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Hs = /* @__PURE__ */ I(As, [["render", Ns], ["__scopeId", "data-v-331ecc16"]]), Ws = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Js = /* @__PURE__ */ I(qs, [["render", Gs], ["__scopeId", "data-v-331ecc16"]]), Ks = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Hs
-}, Symbol.toStringTag, { value: "Module" })), qs = C({
+  default: Js
+}, Symbol.toStringTag, { value: "Module" })), Zs = C({
   name: "dynamic-input",
   typeName: "FormField",
   components: {
@@ -6629,9 +6630,9 @@ const Hs = /* @__PURE__ */ I(As, [["render", Ns], ["__scopeId", "data-v-331ecc16
     this.unregisterFromRefList();
   }
 });
-function Gs(e, i, t, o, n, m) {
-  const s = xe, f = M;
-  return l(), a(f, {
+function Qs(e, i, t, o, n, m) {
+  const s = oi, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -6643,7 +6644,7 @@ function Gs(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -6662,10 +6663,10 @@ function Gs(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Js = /* @__PURE__ */ I(qs, [["render", Gs]]), Ks = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ys = /* @__PURE__ */ I(Zs, [["render", Qs]]), Xs = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Js
-}, Symbol.toStringTag, { value: "Module" })), Zs = C({
+  default: Ys
+}, Symbol.toStringTag, { value: "Module" })), _s = C({
   name: "file-upload-input",
   typeName: "FormField",
   components: {
@@ -6809,15 +6810,15 @@ const Js = /* @__PURE__ */ I(qs, [["render", Gs]]), Ks = /* @__PURE__ */ Object.
       }
     }
   }
-}), Qs = { class: "upload-file-list" }, Ys = ["title"], Xs = ["href"], _s = {
+}), xs = { class: "upload-file-list" }, er = ["title"], ir = ["href"], tr = {
   class: "el-icon-download file-action",
   title: "Download"
-}, xs = ["onClick"], er = {
+}, or = ["onClick"], lr = {
   key: 0,
   class: "el-upload__tip"
 };
-function ir(e, i, t, o, n, m) {
-  const s = W, f = Z("Document"), p = be, g = gi, w = V, L = Z("Delete"), r = De, d = M;
+function nr(e, i, t, o, n, m) {
+  const s = W, u = Z("Document"), p = be, g = wi, w = V, L = Z("Delete"), r = ze, d = M;
   return l(), a(d, {
     "build-rules": e.rules,
     field: e.field,
@@ -6830,7 +6831,7 @@ function ir(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(r, {
         style: { width: "100%" },
         class: S(["fileUploadInput", { hideUploadDiv: e.uploadBtnHidden }]),
@@ -6850,30 +6851,30 @@ function ir(e, i, t, o, n, m) {
         "on-success": e.handleFileUpload,
         "on-error": e.handleUploadError
       }, {
-        file: u(({ file: P }) => [
-          F("div", Qs, [
+        file: f(({ file: P }) => [
+          F("div", xs, [
             F("span", {
               class: "upload-file-name",
               title: P.name
             }, [
               h(p, null, {
-                default: u(() => [
-                  h(f)
+                default: f(() => [
+                  h(u)
                 ]),
                 _: 1
               }),
               O(" " + y(P.name), 1)
-            ], 8, Ys),
+            ], 8, er),
             h(g, { direction: "vertical" }),
             F("a", {
               href: P.url,
               download: "",
               target: "_blank"
             }, [
-              F("span", _s, [
+              F("span", tr, [
                 h(w, { "icon-name": "addon-download" })
               ])
-            ], 8, Xs),
+            ], 8, ir),
             e.field.options.disabled ? b("", !0) : (l(), c(v, { key: 0 }, [
               h(g, { direction: "vertical" }),
               F("span", {
@@ -6882,25 +6883,25 @@ function ir(e, i, t, o, n, m) {
                 onClick: (B) => e.removeUploadFile(P)
               }, [
                 h(p, null, {
-                  default: u(() => [
+                  default: f(() => [
                     h(L)
                   ]),
                   _: 1
                 })
-              ], 8, xs)
+              ], 8, or)
             ], 64))
           ])
         ]),
-        tip: u(() => [
-          e.field.options.uploadTip ? (l(), c("div", er, y(e.field.options.uploadTip), 1)) : b("", !0)
+        tip: f(() => [
+          e.field.options.uploadTip ? (l(), c("div", lr, y(e.field.options.uploadTip), 1)) : b("", !0)
         ]),
-        default: u(() => [
+        default: f(() => [
           h(s, {
             type: "success",
             plain: "",
             icon: "Plus"
           }, {
-            default: u(() => [...i[1] || (i[1] = [
+            default: f(() => [...i[1] || (i[1] = [
               O("Click to upload", -1)
             ])]),
             _: 1
@@ -6912,10 +6913,203 @@ function ir(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const tr = /* @__PURE__ */ I(Zs, [["render", ir], ["__scopeId", "data-v-d7e0942e"]]), or = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const sr = /* @__PURE__ */ I(_s, [["render", nr], ["__scopeId", "data-v-d7e0942e"]]), rr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: tr
-}, Symbol.toStringTag, { value: "Module" })), lr = C({
+  default: sr
+}, Symbol.toStringTag, { value: "Module" }));
+function we(e) {
+  if (!e) return {};
+  if (typeof e == "object" && !Array.isArray(e)) return e;
+  if (typeof e == "string")
+    try {
+      const i = JSON.parse(e);
+      return i && typeof i == "object" && !Array.isArray(i) ? i : {};
+    } catch {
+      return {};
+    }
+  return {};
+}
+function Ce(e) {
+  return e ? typeof e == "string" ? e : typeof e == "number" ? String(e) : typeof e == "object" && e.value ? String(e.value) : "" : "";
+}
+function ar(e) {
+  const i = {};
+  for (const [t, o] of Object.entries(e || {}))
+    t === "_id" || t === "dataid" || /^x[a-z]+x$/.test(t) || (i[t] = o);
+  return i;
+}
+const dr = /^\{\{\s*([^{}]+?)\s*\}\}$/, fr = /\{\{\s*([^{}]+?)\s*\}\}/g;
+function ke(e, i) {
+  if (typeof e == "string") {
+    const t = e.match(dr);
+    if (t) {
+      const o = i(t[1]);
+      return o === "" || o === null ? void 0 : o;
+    }
+    return e.replace(fr, (o, n) => {
+      const m = i(n);
+      return m == null ? "" : typeof m == "object" ? JSON.stringify(m) : String(m);
+    });
+  }
+  if (Array.isArray(e)) return e.map((t) => ke(t, i)).filter((t) => t !== void 0);
+  if (e && typeof e == "object") {
+    const t = {};
+    for (const [o, n] of Object.entries(e)) {
+      const m = ke(n, i);
+      m !== void 0 && (t[o] = m);
+    }
+    return t;
+  }
+  return e;
+}
+const ur = C({
+  name: "form-embed-ui",
+  typeName: "FormField",
+  components: {
+    StaticContentWrapper: $,
+    SdEmbedForm: Me
+  },
+  mixins: [k],
+  inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
+  // ทุกค่าที่ส่งเข้าฟอร์มที่ฝัง: ค่าที่ designer ตั้งในแผง → ค่าเริ่มต้นจากฟอร์มแม่ → ว่าง (1 computed ต่อ 1 ค่า)
+  computed: {
+    hostForm() {
+      return this.getFormRef() || null;
+    },
+    // formParams ของฟอร์มแม่ (computed `params` ของ CoreFieldMixin — แบบเดียวกับ datagrid-form-ui) — ค่าเริ่มต้นของ Params
+    hostParams() {
+      return we(this.params);
+    },
+    // Params ที่ตั้งในแผง (แทน template แล้ว) — SdEmbedForm เอาไปทับ hostParams รายคีย์
+    embedParams() {
+      return ke(we(this.field.options.params), this.lookupTemplate);
+    },
+    // initData ที่ฟอร์มแม่ถูกเปิดมา (ตัด _id/ฟิลด์ระบบ) แล้วค่าที่ตั้งในแผงทับรายคีย์
+    embedInitData() {
+      return { ...ar(we(this.hostOpenedWith("initData"))), ...ke(we(this.field.options.initData), this.lookupTemplate) };
+    },
+    // Data Id = ช่องของฟอร์มแม่ที่เก็บ id (key dataId แบบ record-ui) · ไม่ได้เลือกช่อง = '' (ให้ embedInheritDataId ทำงาน)
+    embedDataId() {
+      const e = this.field.options.dataId;
+      return e ? Ce(this.readHostField(e)) : "";
+    },
+    // ค่าเริ่มต้นของ Data Id = record ของฟอร์มแม่ · SdEmbedForm ใช้เฉพาะเมื่อ form_table ตรงกัน
+    // เลือกช่อง Data Id ไว้แล้ว (แม้ค่ายังว่าง) = designer ตั้งเอง ไม่รับ record แม่
+    embedInheritDataId() {
+      return this.field.options.dataId ? "" : this.hostRecordId;
+    },
+    // record ของฟอร์มแม่เสมอ (ไม่ขึ้นกับช่อง Data Id) — SdEmbedForm ใช้เทียบว่าฟอร์มที่ฝังจะเปิด record เดียวกับแม่ไหม
+    hostRecordId() {
+      return Ce(this.hostForm?.formDataId);
+    },
+    // ฟอร์มแม่ยังเป็นร่าง (ใบใหม่ที่ยังไม่กดบันทึก) — อ่าน prop formData ของ SdFormRender แม่ = formData ของ SdCrudForm แม่
+    // ไม่ใช้ formParams.xrstatx: SdFormRender ตั้ง formDataModel.xrstatx ครั้งเดียวตอน build (และ 0 กลายเป็น null) ไม่ตามหลัง Submit
+    // SdCrudForm.onSubmit แทน formData ทั้งก้อนหลังบันทึก → prop เปลี่ยน → ค่านี้เปลี่ยนเป็น false เอง · บิลเดอร์ไม่มี hostForm = false
+    hostDraft() {
+      const e = this.hostForm?.formData;
+      return !!e?._id && e.xrstatx === 0;
+    },
+    // Default Parent เปิด = record ของฟอร์มแม่ · ปิด = อ่านจาก Parent Path ใน formParams แม่ (แบบ parentId ของ CoreFieldMixin)
+    // ไม่ใช้ computed parentId ของ mixin — ตัวนั้นเช็ค getParentFormId ของ grid และสั่ง show()/hide() field
+    embedParentId() {
+      return this.field.options.defaultFilterParent ? Ce(this.hostForm?.formDataId) : this.field.options.parentPath ? Ce(ee(this.hostParams, this.field.options.parentPath)) : "";
+    },
+    // บนบิลเดอร์ prop `builder` = builderState (BuilderWidget ส่ง :builder="builderState") → ฟอร์มที่กำลังออกแบบ
+    // อ่านสดจาก store เพราะ globalSdForm ที่บิลเดอร์ provide ค้างก้อนเก่าได้ · ตอนรันจริงไม่มี builder → ''
+    designingFormId() {
+      const e = this.builder?.sdform;
+      return e?.dataid || e?._id || "";
+    }
+  },
+  methods: {
+    /** ค่าช่องของฟอร์มแม่ — แบบ record-ui.dataId: refField(name) ก่อน ไม่เจอและอยู่ใน sub-form → name@row<rowId> */
+    readHostField(e) {
+      const i = this, t = this.refField(e) || (i.subFormItemFlag ? i.refList?.[`${e}@row${i.subFormRowId}`] : null);
+      return t ? t.getValue() : void 0;
+    },
+    lookupTemplate(e) {
+      return e === "$params" ? this.hostParams : e.startsWith("$params.") ? ee(this.hostParams, e.slice(8)) : this.readHostField(e);
+    },
+    /**
+     * prop ที่ฟอร์มแม่ถูกเปิดมา (initData ...) — อ่านจาก SdCrudForm ที่ครอบ SdFormRender ของฟอร์มแม่
+     * SdFormRender ไม่เก็บ initData ไว้ (SdCrudForm รวมลง formData แล้วทิ้ง) · ตอนรันจริง SdFormRender มีแต่ SdCrudForm เป็นคน render
+     * บิลเดอร์/ไม่เจอ = undefined
+     */
+    hostOpenedWith(e) {
+      let i = this.hostForm?.$parent;
+      for (; i && i.$options?.name !== "SdCrudForm"; ) i = i.$parent;
+      return i?.$props?.[e];
+    },
+    // onAfterSave(data, autoSave) — key เดียวกับ calendar-ui / map-view · fire-and-forget await ได้
+    onEmbedAfterSave(e, i) {
+      const t = this.field.options.onAfterSave;
+      if (t)
+        try {
+          const o = E(t, ["data", "autoSave"]).call(this, e, i);
+          o && typeof o.then == "function" && o.catch((n) => this.alert(n?.message || String(n), "warning"));
+        } catch (o) {
+          this.alert(o.message, "warning");
+        }
+    }
+  },
+  created() {
+    this.initEventHandler(), this.handleOnCreated();
+  },
+  mounted() {
+    this.registerToRefList(), this.handleOnMounted();
+  },
+  beforeUnmount() {
+    this.unregisterFromRefList();
+  },
+  setup() {
+    const e = R(null), i = z("formParams", {});
+    return { fieldEditor: e, formParams: i };
+  }
+});
+function pr(e, i, t, o, n, m) {
+  const s = Me, u = $;
+  return l(), a(u, {
+    "build-rules": e.rules,
+    field: e.field,
+    builder: e.builder,
+    "builder-status": e.builderStatus,
+    "parent-field": e.parentField,
+    "parent-list": e.parentList,
+    "index-of-parent-list": e.indexOfParentList,
+    "sub-form-row-index": e.subFormRowIndex,
+    "sub-form-col-index": e.subFormColIndex,
+    "sub-form-row-id": e.subFormRowId
+  }, {
+    default: f(() => [
+      (l(), c("div", {
+        ref: "fieldEditor",
+        key: e.field.id
+      }, [
+        h(s, {
+          "form-id": e.field.options.formId || "",
+          "data-id": e.embedDataId,
+          "inherit-data-id": e.embedInheritDataId,
+          "parent-id": e.embedParentId,
+          params: e.embedParams,
+          "inherit-params": e.hostParams,
+          "host-record-id": e.hostRecordId,
+          "host-draft": e.hostDraft,
+          "init-data": e.embedInitData,
+          readonly: !!e.field.options.readonly || !!e.field.options.disabled,
+          "host-form-id": e.designingFormId,
+          lazy: !!e.field.options.lazy,
+          display: e.field.options.embedDisplay || "full",
+          onAfterSave: e.onEmbedAfterSave
+        }, null, 8, ["form-id", "data-id", "inherit-data-id", "parent-id", "params", "inherit-params", "host-record-id", "host-draft", "init-data", "readonly", "host-form-id", "lazy", "display", "onAfterSave"])
+      ]))
+    ]),
+    _: 1
+  }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
+}
+const mr = /* @__PURE__ */ I(ur, [["render", pr]]), hr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: mr
+}, Symbol.toStringTag, { value: "Module" })), cr = C({
   name: "group-list-input",
   typeName: "FormField",
   components: {
@@ -6963,8 +7157,8 @@ const tr = /* @__PURE__ */ I(Zs, [["render", ir], ["__scopeId", "data-v-d7e0942e
       for (; n !== null; ) {
         const m = (n[1] || "").split(".");
         if (m[0]) {
-          const f = m.reduce((p, g) => p?.[g], i);
-          if (f == null) {
+          const u = m.reduce((p, g) => p?.[g], i);
+          if (u == null) {
             let p = i;
             for (let g = 0; g < m.length - 1; g++) {
               const w = m[g];
@@ -6985,7 +7179,7 @@ const tr = /* @__PURE__ */ I(Zs, [["render", ir], ["__scopeId", "data-v-d7e0942e
       const i = /:([\w.]+)/g, t = [];
       let o = i.exec(e);
       for (; o !== null; ) {
-        const m = (o[1] || "").split(".").reduce((s, f) => s?.[f], this.params);
+        const m = (o[1] || "").split(".").reduce((s, u) => s?.[u], this.params);
         t.push(String(m)), o = i.exec(e);
       }
       return t.join("|");
@@ -7015,15 +7209,15 @@ const tr = /* @__PURE__ */ I(Zs, [["render", ir], ["__scopeId", "data-v-d7e0942e
         }, s = this.field.options.groupField ? this.field.options.groupField : "_id";
         await this.globalUserState.crudGetAll(
           { sdProvider: m, totalEnable: !1 },
-          (f) => {
-            this.categoryItems = f.data.map((p) => ({ value: p[s], label: p[s] })), this.loading = !1, this.loadedKey = t;
+          (u) => {
+            this.categoryItems = u.data.map((p) => ({ value: p[s], label: p[s] })), this.loading = !1, this.loadedKey = t;
           },
           () => {
             this.loading = !1, this.loadedKey = t, this.categoryItems = [];
           }
         );
       }
-      const o = new bo(this.categoryItems, {
+      const o = new vo(this.categoryItems, {
         keys: [
           {
             name: "label",
@@ -7044,9 +7238,9 @@ const tr = /* @__PURE__ */ I(Zs, [["render", ir], ["__scopeId", "data-v-d7e0942e
     this.unregisterFromRefList();
   }
 });
-function nr(e, i, t, o, n, m) {
-  const s = Jt, f = M;
-  return l(), a(f, {
+function br(e, i, t, o, n, m) {
+  const s = Yt, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -7058,7 +7252,7 @@ function nr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -7075,7 +7269,7 @@ function nr(e, i, t, o, n, m) {
         onSelect: e.handleChangeEvent,
         onChange: e.handleChangeEvent
       }, {
-        loading: u(() => [...i[1] || (i[1] = [
+        loading: f(() => [...i[1] || (i[1] = [
           F("svg", {
             class: "circular",
             viewBox: "0 0 50 50"
@@ -7095,16 +7289,16 @@ function nr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const sr = /* @__PURE__ */ I(lr, [["render", nr], ["__scopeId", "data-v-fc626291"]]), rr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const gr = /* @__PURE__ */ I(cr, [["render", br], ["__scopeId", "data-v-fc626291"]]), Fr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: sr
-}, Symbol.toStringTag, { value: "Module" })), ar = C({
+  default: gr
+}, Symbol.toStringTag, { value: "Module" })), yr = C({
   name: "html-input",
   typeName: "FormField",
   components: {
     FormItemWrapper: M,
     // SdHtmlEditor,
-    SdPhraseSuggest: Ie
+    SdPhraseSuggest: Pe
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -7161,8 +7355,8 @@ const sr = /* @__PURE__ */ I(lr, [["render", nr], ["__scopeId", "data-v-fc626291
     this.unregisterFromRefList();
   }
 });
-function dr(e, i, t, o, n, m) {
-  const s = Re, f = Ie, p = M;
+function vr(e, i, t, o, n, m) {
+  const s = Oe, u = Pe, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -7175,7 +7369,7 @@ function dr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -7193,7 +7387,7 @@ function dr(e, i, t, o, n, m) {
         onEditorReady: e.handleEditorReady,
         "user-state": e.globalUserState
       }, null, 8, ["modelValue", "mode", "size", "height", "readonly", "placeholder", "tooltip", "char-count-max", "onChange", "onFocus", "onBlur", "onEditorReady", "user-state"]),
-      e.phraseEnabled ? (l(), a(f, {
+      e.phraseEnabled ? (l(), a(u, {
         key: 0,
         ref: "phraseSuggest",
         "form-id": e.field.options.templateFormId,
@@ -7206,10 +7400,10 @@ function dr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ur = /* @__PURE__ */ I(ar, [["render", dr]]), fr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const wr = /* @__PURE__ */ I(yr, [["render", vr]]), Cr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ur
-}, Symbol.toStringTag, { value: "Module" })), pr = C({
+  default: wr
+}, Symbol.toStringTag, { value: "Module" })), Sr = C({
   name: "html-ui",
   typeName: "FormField",
   components: {
@@ -7235,9 +7429,9 @@ const ur = /* @__PURE__ */ I(ar, [["render", dr]]), fr = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function mr(e, i, t, o, n, m) {
-  const s = Re, f = $;
-  return l(), a(f, {
+function Ir(e, i, t, o, n, m) {
+  const s = Oe, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -7249,7 +7443,7 @@ function mr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -7263,10 +7457,10 @@ function mr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const hr = /* @__PURE__ */ I(pr, [["render", mr]]), cr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Rr = /* @__PURE__ */ I(Sr, [["render", Ir]]), Mr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: hr
-}, Symbol.toStringTag, { value: "Module" })), br = C({
+  default: Rr
+}, Symbol.toStringTag, { value: "Module" })), kr = C({
   name: "icon-input",
   typeName: "FormField",
   components: {
@@ -7316,7 +7510,7 @@ const hr = /* @__PURE__ */ I(pr, [["render", mr]]), cr = /* @__PURE__ */ Object.
         let i = [];
         if (this.field.options.sourcePath)
           for (const t in e) {
-            const o = e[t], n = oe(o, this.field.options.sourcePath);
+            const o = e[t], n = ee(o, this.field.options.sourcePath);
             if (n && typeof n == "object")
               for (const m in n) {
                 let s = n[m];
@@ -7369,9 +7563,9 @@ const hr = /* @__PURE__ */ I(pr, [["render", mr]]), cr = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function gr(e, i, t, o, n, m) {
-  const s = xi, f = M;
-  return l(), a(f, {
+function Pr(e, i, t, o, n, m) {
+  const s = ot, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -7383,7 +7577,7 @@ function gr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -7403,10 +7597,10 @@ function gr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Fr = /* @__PURE__ */ I(br, [["render", gr], ["__scopeId", "data-v-8e741c15"]]), yr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Or = /* @__PURE__ */ I(kr, [["render", Pr], ["__scopeId", "data-v-8e741c15"]]), Er = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Fr
-}, Symbol.toStringTag, { value: "Module" })), vr = C({
+  default: Or
+}, Symbol.toStringTag, { value: "Module" })), $r = C({
   name: "image-ui",
   typeName: "FormField",
   components: {
@@ -7431,9 +7625,9 @@ const Fr = /* @__PURE__ */ I(br, [["render", gr], ["__scopeId", "data-v-8e741c15
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), wr = { class: "image-slot" };
-function Cr(e, i, t, o, n, m) {
-  const s = V, f = Fi, p = $;
+}), Lr = { class: "image-slot" };
+function jr(e, i, t, o, n, m) {
+  const s = V, u = Ci, p = $;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -7447,8 +7641,8 @@ function Cr(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      (l(), a(f, {
+    default: f(() => [
+      (l(), a(u, {
         ref: "fieldEditor",
         key: e.field.id,
         alt: e.field.options.alt ? e.field.options.alt : void 0,
@@ -7467,14 +7661,14 @@ function Cr(e, i, t, o, n, m) {
         "zoom-rate": e.field.options.zoomRate,
         style: j(`width: ${e.field.options.width || 100}px; height: ${e.field.options.heightImg || 100}px;`)
       }, {
-        placeholder: u(() => [...i[0] || (i[0] = [
+        placeholder: f(() => [...i[0] || (i[0] = [
           F("div", { class: "image-slot image-load" }, [
             O("Loading"),
             F("span", { class: "dot" }, "...")
           ], -1)
         ])]),
-        error: u(() => [
-          F("div", wr, [
+        error: f(() => [
+          F("div", Lr, [
             h(s, { "icon-name": "image-ui" })
           ])
         ]),
@@ -7484,15 +7678,15 @@ function Cr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const Sr = /* @__PURE__ */ I(vr, [["render", Cr], ["__scopeId", "data-v-836345dd"]]), Ir = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Dr = /* @__PURE__ */ I($r, [["render", jr], ["__scopeId", "data-v-836345dd"]]), Tr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Sr
-}, Symbol.toStringTag, { value: "Module" })), Rr = C({
+  default: Dr
+}, Symbol.toStringTag, { value: "Module" })), Vr = C({
   name: "json-input",
   typeName: "FormField",
   components: {
     FormItemWrapper: M,
-    JsonEditorVue: Fo
+    JsonEditorVue: Co
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -7506,7 +7700,7 @@ const Sr = /* @__PURE__ */ I(vr, [["render", Cr], ["__scopeId", "data-v-836345dd
       }
     },
     mode() {
-      return go.tree;
+      return wo.tree;
     }
   },
   beforeCreate() {
@@ -7536,9 +7730,9 @@ const Sr = /* @__PURE__ */ I(vr, [["render", Cr], ["__scopeId", "data-v-836345dd
     this.unregisterFromRefList();
   }
 });
-function Mr(e, i, t, o, n, m) {
-  const s = Z("JsonEditorVue"), f = M;
-  return l(), a(f, {
+function Ur(e, i, t, o, n, m) {
+  const s = Z("JsonEditorVue"), u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -7550,7 +7744,7 @@ function Mr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -7568,15 +7762,15 @@ function Mr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const kr = /* @__PURE__ */ I(Rr, [["render", Mr]]), Pr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const zr = /* @__PURE__ */ I(Vr, [["render", Ur]]), Br = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: kr
-}, Symbol.toStringTag, { value: "Module" })), Or = C({
+  default: zr
+}, Symbol.toStringTag, { value: "Module" })), Ar = C({
   name: "liff-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdLiff: li
+    SdLiff: ai
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -7638,8 +7832,8 @@ const kr = /* @__PURE__ */ I(Rr, [["render", Mr]]), Pr = /* @__PURE__ */ Object.
     }
   }
 });
-function Er(e, i, t, o, n, m) {
-  const s = V, f = ae, p = li, g = $;
+function Nr(e, i, t, o, n, m) {
+  const s = V, u = ae, p = ai, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -7652,18 +7846,18 @@ function Er(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id
       }, [
-        e.builderStatus ? (l(), a(f, {
+        e.builderStatus ? (l(), a(u, {
           key: 0,
           type: "info",
           effect: "plain",
           "disable-transitions": ""
         }, {
-          default: u(() => [
+          default: f(() => [
             h(s, {
               "icon-name": "liff-ui",
               class: "mr-1"
@@ -7688,10 +7882,10 @@ function Er(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const $r = /* @__PURE__ */ I(Or, [["render", Er]]), Lr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Hr = /* @__PURE__ */ I(Ar, [["render", Nr]]), Wr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: $r
-}, Symbol.toStringTag, { value: "Module" })), jr = C({
+  default: Hr
+}, Symbol.toStringTag, { value: "Module" })), qr = C({
   name: "link-ui",
   typeName: "FormField",
   components: {
@@ -7716,8 +7910,8 @@ const $r = /* @__PURE__ */ I(Or, [["render", Er]]), Lr = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Dr(e, i, t, o, n, m) {
-  const s = V, f = de, p = Kt, g = $;
+function Gr(e, i, t, o, n, m) {
+  const s = V, u = de, p = Xt, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -7730,7 +7924,7 @@ function Dr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id,
@@ -7745,14 +7939,14 @@ function Dr(e, i, t, o, n, m) {
           style: j({ fontSize: e.field.options.fontSize + "px" }),
           class: S({ bold: !!e.field.options.bold, italic: !!e.field.options.italic })
         }, {
-          default: u(() => [
+          default: f(() => [
             e.field.options.labelIconClass && e.field.options.labelIconPosition === "front" ? (l(), c(v, { key: 0 }, [
-              e.field.options.labelTooltip ? (l(), a(f, {
+              e.field.options.labelTooltip ? (l(), a(u, {
                 key: 0,
                 content: e.field.options.labelTooltip,
                 effect: "dark"
               }, {
-                default: u(() => [
+                default: f(() => [
                   h(s, {
                     "icon-name": e.field.options.labelIconClass
                   }, null, 8, ["icon-name"])
@@ -7765,12 +7959,12 @@ function Dr(e, i, t, o, n, m) {
             ], 64)) : b("", !0),
             O(" " + y(e.field.options.content) + " ", 1),
             e.field.options.labelIconClass && e.field.options.labelIconPosition === "rear" ? (l(), c(v, { key: 1 }, [
-              e.field.options.labelTooltip ? (l(), a(f, {
+              e.field.options.labelTooltip ? (l(), a(u, {
                 key: 0,
                 content: e.field.options.labelTooltip,
                 effect: "dark"
               }, {
-                default: u(() => [
+                default: f(() => [
                   h(s, {
                     "icon-name": e.field.options.labelIconClass
                   }, null, 8, ["icon-name"])
@@ -7789,10 +7983,10 @@ function Dr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Tr = /* @__PURE__ */ I(jr, [["render", Dr], ["__scopeId", "data-v-f3464b8f"]]), Vr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Jr = /* @__PURE__ */ I(qr, [["render", Gr], ["__scopeId", "data-v-f3464b8f"]]), Kr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Tr
-}, Symbol.toStringTag, { value: "Module" })), Ge = /* @__PURE__ */ new Map(), Ur = C({
+  default: Jr
+}, Symbol.toStringTag, { value: "Module" })), Qe = /* @__PURE__ */ new Map(), Zr = C({
   name: "list-ui",
   typeName: "FormField",
   components: {
@@ -7931,8 +8125,8 @@ const Tr = /* @__PURE__ */ I(jr, [["render", Dr], ["__scopeId", "data-v-f3464b8f
       const n = e && e.showFunc;
       if (!n) return !0;
       try {
-        let m = Ge.get(n);
-        return m || (m = E(n, ["btnRow", "btnIndex", "dataRow", "dataIndex"], !1), Ge.set(n, m)), !!m.call(this, e, i, t, o);
+        let m = Qe.get(n);
+        return m || (m = E(n, ["btnRow", "btnIndex", "dataRow", "dataIndex"], !1), Qe.set(n, m)), !!m.call(this, e, i, t, o);
       } catch (m) {
         return console.warn(`[list-ui] ${this.field.options.name}.buttonsRow[${i}].showFunc: ${m.message}`), !0;
       }
@@ -7957,8 +8151,8 @@ const Tr = /* @__PURE__ */ I(jr, [["render", Dr], ["__scopeId", "data-v-f3464b8f
     this.unregisterFromRefList();
   }
 });
-function zr(e, i, t, o, n, m) {
-  const s = re, f = V, p = W, g = he, w = et, L = $;
+function Qr(e, i, t, o, n, m) {
+  const s = re, u = V, p = W, g = he, w = lt, L = $;
   return e.showWhenParent ? (l(), a(L, {
     key: 0,
     "build-rules": e.rules,
@@ -7974,7 +8168,7 @@ function zr(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(w, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -8030,7 +8224,7 @@ function zr(e, i, t, o, n, m) {
         "user-state": e.globalUserState,
         "build-state": e.builderStatus
       }, {
-        actionBtnRow: u((r) => [
+        actionBtnRow: f((r) => [
           h(s, {
             "report-list": e.field.options.reportList || [],
             size: "small",
@@ -8045,7 +8239,7 @@ function zr(e, i, t, o, n, m) {
                 title: d.confirmTitle,
                 onConfirm: (B) => e.emitButtonRowClick(d, +P, r.row, r.index)
               }, {
-                reference: u(() => [
+                reference: f(() => [
                   h(p, {
                     size: "small",
                     type: d.type ? d.type : "",
@@ -8058,14 +8252,14 @@ function zr(e, i, t, o, n, m) {
                     loading: d.loading,
                     color: d.color
                   }, {
-                    default: u(() => [
-                      d.prefixIcon ? (l(), a(f, {
+                    default: f(() => [
+                      d.prefixIcon ? (l(), a(u, {
                         key: 0,
                         "icon-name": d.prefixIcon,
                         class: S(d.label ? "" : "ml-1")
                       }, null, 8, ["icon-name", "class"])) : b("", !0),
                       F("span", null, y(d.label), 1),
-                      d.suffixIcon ? (l(), a(f, {
+                      d.suffixIcon ? (l(), a(u, {
                         key: 1,
                         "icon-name": d.suffixIcon,
                         class: S(d.label ? "ml-1" : "")
@@ -8092,14 +8286,14 @@ function zr(e, i, t, o, n, m) {
                 target: d.blank ? "_blank" : "_self",
                 onClick: U((B) => e.emitButtonRowClick(d, +P, r.row, r.index), ["prevent"])
               }, {
-                default: u(() => [
-                  d.prefixIcon ? (l(), a(f, {
+                default: f(() => [
+                  d.prefixIcon ? (l(), a(u, {
                     key: 0,
                     "icon-name": d.prefixIcon,
                     class: S(d.label ? "" : "ml-1")
                   }, null, 8, ["icon-name", "class"])) : b("", !0),
                   F("span", null, y(d.label), 1),
-                  d.suffixIcon ? (l(), a(f, {
+                  d.suffixIcon ? (l(), a(u, {
                     key: 1,
                     "icon-name": d.suffixIcon,
                     class: S(d.label ? "ml-1" : "")
@@ -8116,15 +8310,15 @@ function zr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"])) : b("", !0);
 }
-const Br = /* @__PURE__ */ I(Ur, [["render", zr], ["__scopeId", "data-v-880cb17c"]]), Ar = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Yr = /* @__PURE__ */ I(Zr, [["render", Qr], ["__scopeId", "data-v-880cb17c"]]), Xr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Br
-}, Symbol.toStringTag, { value: "Module" })), Nr = C({
+  default: Yr
+}, Symbol.toStringTag, { value: "Module" })), _r = C({
   name: "local-agent-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdLocalAgent: ni
+    SdLocalAgent: di
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState"],
@@ -8149,7 +8343,7 @@ const Br = /* @__PURE__ */ I(Ur, [["render", zr], ["__scopeId", "data-v-880cb17c
     "field.options.agentKind"(e) {
       if (!this.builderStatus || !e) return;
       const i = Number(this.field.options.port);
-      (!i || it().some((o) => o.defaultPort === i)) && (this.field.options.port = tt(e)?.defaultPort || i);
+      (!i || nt().some((o) => o.defaultPort === i)) && (this.field.options.port = st(e)?.defaultPort || i);
     }
   },
   computed: {
@@ -8189,9 +8383,9 @@ const Br = /* @__PURE__ */ I(Ur, [["render", zr], ["__scopeId", "data-v-880cb17c
       this.runUserEvent(this.field.options.onAgentError, ["agent", "error"], [e, i]);
     }
   }
-}), Hr = { style: { display: "none" } };
-function Wr(e, i, t, o, n, m) {
-  const s = V, f = ae, p = W, g = ni, w = re, L = $;
+}), xr = { style: { display: "none" } };
+function ea(e, i, t, o, n, m) {
+  const s = V, u = ae, p = W, g = di, w = re, L = $;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -8204,14 +8398,14 @@ function Wr(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      e.builderStatus ? (l(), a(f, {
+    default: f(() => [
+      e.builderStatus ? (l(), a(u, {
         key: 0,
         type: "info",
         effect: "plain",
         "disable-transitions": ""
       }, {
-        default: u(() => [
+        default: f(() => [
           h(s, {
             "icon-name": "el-connection",
             class: "mr-1"
@@ -8227,7 +8421,7 @@ function Wr(e, i, t, o, n, m) {
           icon: "Setting",
           onClick: e.openSettings
         }, {
-          default: u(() => [
+          default: f(() => [
             O(y(e.field.options.settingsLabel || "Agents"), 1)
           ]),
           _: 1
@@ -8253,7 +8447,7 @@ function Wr(e, i, t, o, n, m) {
           onAgentDisconnected: e.handleAgentDisconnected,
           onAgentError: e.handleAgentError
         }, null, 8, ["disabled", "agent-kind", "agent-name", "host", "port", "token", "secure", "auto-connect", "indicator", "indicator-position", "indicator-timeout", "field-name", "report-provider", "onAgentEvent", "onAgentConnected", "onAgentDisconnected", "onAgentError"])),
-        F("div", Hr, [
+        F("div", xr, [
           h(w, {
             ref: "reportRef",
             "report-list": [],
@@ -8266,13 +8460,13 @@ function Wr(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ia = /* @__PURE__ */ I(_r, [["render", ea]]), ta = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: qr
-}, Symbol.toStringTag, { value: "Module" })), Jr = C({
+  default: ia
+}, Symbol.toStringTag, { value: "Module" })), oa = C({
   name: "map-input",
   typeName: "FormField",
-  components: { FormItemWrapper: M, SdMapPicker: ri, SdMapView: si },
+  components: { FormItemWrapper: M, SdMapPicker: ui, SdMapView: fi },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState", "globalAuthToken"],
   setup() {
@@ -8301,14 +8495,14 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
     },
     /** ค่าใน model อาจเป็น JSON string (record เก่า/นำเข้า) → GeoPoint เสมอ */
     geoValue() {
-      return Be(ve(this.fieldModel));
+      return We(ve(this.fieldModel));
     },
     geoText() {
-      return rt(ve(this.geoValue), this.precision);
+      return ut(ve(this.geoValue), this.precision);
     },
     gmapUrl() {
       const e = ve(this.geoValue);
-      return e ? st(e) : "";
+      return e ? ft(e) : "";
     },
     precision() {
       const e = Number(this.field.options.precision);
@@ -8324,16 +8518,16 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
       return Math.max(260, Math.min(560, window.innerHeight - 260));
     },
     bounds() {
-      return this.field.options.maxBounds === "thailand" ? nt : null;
+      return this.field.options.maxBounds === "thailand" ? dt : null;
     },
     tile() {
-      return lt(this.field.options);
+      return at(this.field.options);
     },
     pickerProps() {
       const e = this.field.options;
       return {
         height: this.mapHeight,
-        center: ot(e.center),
+        center: rt(e.center),
         zoom: Number(e.zoom) || 15,
         minZoom: Number(e.minZoom) || 5,
         maxZoom: Number(e.maxZoom) || 19,
@@ -8369,7 +8563,7 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
       k.methods.buildFieldRules.call(this), !(!this.field || this.builderStatus) && this.rules.push({
         validator: (e, i, t) => {
           const o = ve(i);
-          if (o && this.bounds && !ze(o.lat, o.lng, this.bounds))
+          if (o && this.bounds && !He(o.lat, o.lng, this.bounds))
             return t(new Error("Location is outside the allowed area — are latitude and longitude swapped?"));
           t();
         },
@@ -8432,7 +8626,7 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
       );
     },
     commitGps(e, i, t) {
-      this.commitValue(Be({ lat: Ae(e, this.precision), lng: Ae(i, this.precision), accuracy: t, source: "gps" }));
+      this.commitValue(We({ lat: qe(e, this.precision), lng: qe(i, this.precision), accuracy: t, source: "gps" }));
     },
     acceptPendingFix() {
       const e = this.pendingFix;
@@ -8459,15 +8653,15 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
     async fillAddress(e) {
       if (this.suggestAddress = "", !this.hasGeocoder || !this.addressTarget()) return;
       const [i, t] = e.coordinates;
-      if (this.bounds && !ze(t, i, this.bounds)) return;
+      if (this.bounds && !He(t, i, this.bounds)) return;
       const o = ++this.reverseSeq;
       try {
-        const [n, m] = e.coordinates, f = (await se.get(`${this.apiHost}/v1/geo/reverse`, { params: { lat: m, lng: n }, headers: this.geoHeaders() })).data?.label || "";
-        if (!f || o !== this.reverseSeq) return;
+        const [n, m] = e.coordinates, u = (await se.get(`${this.apiHost}/v1/geo/reverse`, { params: { lat: m, lng: n }, headers: this.geoHeaders() })).data?.label || "";
+        if (!u || o !== this.reverseSeq) return;
         const p = this.addressTarget();
         if (!p) return;
         const g = p.getValue();
-        g == null || String(g).trim() === "" ? p.setValue(f) : String(g) !== f && (this.suggestAddress = f);
+        g == null || String(g).trim() === "" ? p.setValue(u) : String(g) !== u && (this.suggestAddress = u);
       } catch {
       }
     },
@@ -8476,18 +8670,18 @@ const qr = /* @__PURE__ */ I(Nr, [["render", Wr]]), Gr = /* @__PURE__ */ Object.
       e && e.setValue(this.suggestAddress), this.suggestAddress = "";
     }
   }
-}), Kr = {
+}), la = {
   key: 3,
   class: "map-input__thumb-row"
-}, Zr = { class: "map-input__meta" }, Qr = { class: "map-input__coord" }, Yr = { class: "map-input__actions" }, Xr = ["href"], _r = {
+}, na = { class: "map-input__meta" }, sa = { class: "map-input__coord" }, ra = { class: "map-input__actions" }, aa = ["href"], da = {
   key: 4,
   class: "map-input__notice"
-}, xr = {
+}, fa = {
   key: 5,
   class: "map-input__notice"
-}, ea = { class: "map-input__notice-text" };
-function ia(e, i, t, o, n, m) {
-  const s = V, f = si, p = ri, g = W, w = Me, L = M;
+}, ua = { class: "map-input__notice-text" };
+function pa(e, i, t, o, n, m) {
+  const s = V, u = fi, p = ui, g = W, w = Ee, L = M;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -8500,7 +8694,7 @@ function ia(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.builderStatus ? (l(), c("div", {
         key: 0,
         class: "map-input__placeholder",
@@ -8508,23 +8702,23 @@ function ia(e, i, t, o, n, m) {
       }, [
         h(s, { "icon-name": "map-input" }),
         F("span", null, "Map Input · " + y(e.isInline ? "inline" : "dialog"), 1)
-      ], 4)) : e.isReadonly ? (l(), a(f, {
+      ], 4)) : e.isReadonly ? (l(), a(u, {
         key: 1,
         "model-value": e.geoValue,
         height: e.mapHeight,
         precision: e.precision,
         tile: e.tile
-      }, null, 8, ["model-value", "height", "precision", "tile"])) : e.isInline ? (l(), a(p, te({ key: 2 }, e.pickerProps, {
+      }, null, 8, ["model-value", "height", "precision", "tile"])) : e.isInline ? (l(), a(p, oe({ key: 2 }, e.pickerProps, {
         tile: e.tile,
         "model-value": e.geoValue,
         onChange: e.onPick,
         onError: e.onPickerError
-      }), null, 16, ["tile", "model-value", "onChange", "onError"])) : (l(), c("div", Kr, [
+      }), null, 16, ["tile", "model-value", "onChange", "onError"])) : (l(), c("div", la, [
         F("div", {
           class: "map-input__thumb",
           style: j({ height: e.thumbHeight + "px", width: Math.round(e.thumbHeight * 1.5) + "px" })
         }, [
-          h(f, {
+          h(u, {
             "model-value": e.geoValue,
             height: e.thumbHeight,
             precision: e.precision,
@@ -8533,15 +8727,15 @@ function ia(e, i, t, o, n, m) {
             bare: ""
           }, null, 8, ["model-value", "height", "precision", "tile"])
         ], 4),
-        F("div", Zr, [
-          F("span", Qr, y(e.geoText || "No location"), 1),
-          F("div", Yr, [
+        F("div", na, [
+          F("span", sa, y(e.geoText || "No location"), 1),
+          F("div", ra, [
             h(g, {
               size: "small",
               type: "primary",
               onClick: e.openDialog
             }, {
-              default: u(() => [
+              default: f(() => [
                 O(y(e.geoValue ? "Change location" : "Pick location"), 1)
               ]),
               _: 1
@@ -8551,7 +8745,7 @@ function ia(e, i, t, o, n, m) {
               size: "small",
               onClick: e.clearValue
             }, {
-              default: u(() => [...i[5] || (i[5] = [
+              default: f(() => [...i[5] || (i[5] = [
                 O("Clear", -1)
               ])]),
               _: 1
@@ -8563,10 +8757,10 @@ function ia(e, i, t, o, n, m) {
             href: e.gmapUrl,
             target: "_blank",
             rel: "noopener"
-          }, "Open in Google Maps ↗", 8, Xr)) : b("", !0)
+          }, "Open in Google Maps ↗", 8, aa)) : b("", !0)
         ])
       ])),
-      e.pendingFix && !e.builderStatus ? (l(), c("div", _r, [
+      e.pendingFix && !e.builderStatus ? (l(), c("div", da, [
         F("span", null, "Location is approximate (±" + y(e.pendingFix.accuracy) + " m). Use it?", 1),
         h(g, {
           size: "small",
@@ -8574,7 +8768,7 @@ function ia(e, i, t, o, n, m) {
           type: "primary",
           onClick: e.acceptPendingFix
         }, {
-          default: u(() => [...i[6] || (i[6] = [
+          default: f(() => [...i[6] || (i[6] = [
             O("Use it", -1)
           ])]),
           _: 1
@@ -8584,21 +8778,21 @@ function ia(e, i, t, o, n, m) {
           text: "",
           onClick: i[0] || (i[0] = (r) => e.pendingFix = null)
         }, {
-          default: u(() => [...i[7] || (i[7] = [
+          default: f(() => [...i[7] || (i[7] = [
             O("Dismiss", -1)
           ])]),
           _: 1
         })
       ])) : b("", !0),
-      e.suggestAddress && !e.builderStatus ? (l(), c("div", xr, [
-        F("span", ea, "Address from map: " + y(e.suggestAddress), 1),
+      e.suggestAddress && !e.builderStatus ? (l(), c("div", fa, [
+        F("span", ua, "Address from map: " + y(e.suggestAddress), 1),
         h(g, {
           size: "small",
           text: "",
           type: "primary",
           onClick: e.useSuggestedAddress
         }, {
-          default: u(() => [...i[8] || (i[8] = [
+          default: f(() => [...i[8] || (i[8] = [
             O("Use this address", -1)
           ])]),
           _: 1
@@ -8608,7 +8802,7 @@ function ia(e, i, t, o, n, m) {
           text: "",
           onClick: i[1] || (i[1] = (r) => e.suggestAddress = "")
         }, {
-          default: u(() => [...i[9] || (i[9] = [
+          default: f(() => [...i[9] || (i[9] = [
             O("Dismiss", -1)
           ])]),
           _: 1
@@ -8626,11 +8820,11 @@ function ia(e, i, t, o, n, m) {
         "destroy-on-close": "",
         onOpened: e.onDialogOpened
       }, {
-        footer: u(() => [
+        footer: f(() => [
           h(g, {
             onClick: i[3] || (i[3] = (r) => e.dialogOpen = !1)
           }, {
-            default: u(() => [...i[10] || (i[10] = [
+            default: f(() => [...i[10] || (i[10] = [
               O("Cancel", -1)
             ])]),
             _: 1
@@ -8639,14 +8833,14 @@ function ia(e, i, t, o, n, m) {
             type: "primary",
             onClick: e.confirmDialog
           }, {
-            default: u(() => [...i[11] || (i[11] = [
+            default: f(() => [...i[11] || (i[11] = [
               O("OK", -1)
             ])]),
             _: 1
           }, 8, ["onClick"])
         ]),
-        default: u(() => [
-          h(p, te({
+        default: f(() => [
+          h(p, oe({
             ref: "dialogPicker",
             modelValue: e.dialogValue,
             "onUpdate:modelValue": i[2] || (i[2] = (r) => e.dialogValue = r)
@@ -8662,15 +8856,15 @@ function ia(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ta = /* @__PURE__ */ I(Jr, [["render", ia], ["__scopeId", "data-v-1e2ba6fe"]]), oa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ma = /* @__PURE__ */ I(oa, [["render", pa], ["__scopeId", "data-v-1e2ba6fe"]]), ha = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ta
-}, Symbol.toStringTag, { value: "Module" })), la = C({
+  default: ma
+}, Symbol.toStringTag, { value: "Module" })), ca = C({
   name: "map-view",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdMapExplorer: ai
+    SdMapExplorer: pi
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState"],
@@ -8691,7 +8885,7 @@ const ta = /* @__PURE__ */ I(Jr, [["render", ia], ["__scopeId", "data-v-1e2ba6fe
     /** สวิตช์ที่ตั้งไว้ใน options — ตัวที่ไม่มี key (ฟอร์มเก่า) ปล่อยให้ preset เติม */
     switches() {
       const e = {};
-      for (const i of at) this.field.options[i] !== void 0 && this.field.options[i] !== null && (e[i] = this.field.options[i]);
+      for (const i of pt) this.field.options[i] !== void 0 && this.field.options[i] !== null && (e[i] = this.field.options[i]);
       return e;
     }
   },
@@ -8726,9 +8920,9 @@ const ta = /* @__PURE__ */ I(Jr, [["render", ia], ["__scopeId", "data-v-1e2ba6fe
     }
   }
 });
-function na(e, i, t, o, n, m) {
-  const s = ai, f = $;
-  return l(), a(f, {
+function ba(e, i, t, o, n, m) {
+  const s = pi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -8740,7 +8934,7 @@ function na(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -8770,10 +8964,10 @@ function na(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const sa = /* @__PURE__ */ I(la, [["render", na]]), ra = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ga = /* @__PURE__ */ I(ca, [["render", ba]]), Fa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: sa
-}, Symbol.toStringTag, { value: "Module" })), aa = C({
+  default: ga
+}, Symbol.toStringTag, { value: "Module" })), ya = C({
   name: "masked-input",
   typeName: "FormField",
   components: {
@@ -8814,10 +9008,10 @@ const sa = /* @__PURE__ */ I(la, [["render", na]]), ra = /* @__PURE__ */ Object.
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), da = { class: "el-input__wrapper el-input__wrapper" };
-function ua(e, i, t, o, n, m) {
-  const s = dt, f = M;
-  return l(), a(f, {
+}), va = { class: "el-input__wrapper el-input__wrapper" };
+function wa(e, i, t, o, n, m) {
+  const s = mt, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -8829,11 +9023,11 @@ function ua(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S(["el-input el-input", { "el-input--small": e.smallSize, "el-input--large": e.largeSize, "is-disabled": e.field.options.disabled }])
       }, [
-        F("div", da, [
+        F("div", va, [
           h(s, {
             class: "el-input__inner el-input__inner",
             ref: "fieldEditor",
@@ -8859,10 +9053,10 @@ function ua(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const fa = /* @__PURE__ */ I(aa, [["render", ua]]), pa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ca = /* @__PURE__ */ I(ya, [["render", wa]]), Sa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: fa
-}, Symbol.toStringTag, { value: "Module" })), ma = C({
+  default: Ca
+}, Symbol.toStringTag, { value: "Module" })), Ia = C({
   name: "multiple-date",
   typeName: "FormField",
   components: {
@@ -8902,9 +9096,9 @@ const fa = /* @__PURE__ */ I(aa, [["render", ua]]), pa = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function ha(e, i, t, o, n, m) {
-  const s = le, f = M;
-  return l(), a(f, {
+function Ra(e, i, t, o, n, m) {
+  const s = le, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -8916,7 +9110,7 @@ function ha(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S([e.field.options.autoFullWidth ? "auto-full-width" : ""])
       }, [
@@ -8944,10 +9138,10 @@ function ha(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ca = /* @__PURE__ */ I(ma, [["render", ha], ["__scopeId", "data-v-315f06a2"]]), ba = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ma = /* @__PURE__ */ I(Ia, [["render", Ra], ["__scopeId", "data-v-315f06a2"]]), ka = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ca
-}, Symbol.toStringTag, { value: "Module" })), ga = C({
+  default: Ma
+}, Symbol.toStringTag, { value: "Module" })), Pa = C({
   name: "number-input",
   typeName: "FormField",
   components: {
@@ -8989,12 +9183,12 @@ const ca = /* @__PURE__ */ I(ma, [["render", ha], ["__scopeId", "data-v-315f06a2
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Fa = {
+}), Oa = {
   key: 1,
   class: "mr-1"
-}, ya = { key: 1 };
-function va(e, i, t, o, n, m) {
-  const s = V, f = Zt, p = M;
+}, Ea = { key: 1 };
+function $a(e, i, t, o, n, m) {
+  const s = V, u = _t, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -9007,8 +9201,8 @@ function va(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -9024,29 +9218,29 @@ function va(e, i, t, o, n, m) {
         onFocus: e.handleFocusCustomEvent,
         onBlur: e.handleBlurCustomEvent,
         onChange: e.handleChangeEvent
-      }, Y({ _: 2 }, [
+      }, X({ _: 2 }, [
         e.field.options.prefixIcon || e.field.options.prefixText ? {
           name: "prefix",
-          fn: u(() => [
+          fn: f(() => [
             e.field.options.prefixIcon ? (l(), a(s, {
               key: 0,
               "icon-name": e.field.options.prefixIcon,
               class: "mr-1"
             }, null, 8, ["icon-name"])) : b("", !0),
-            e.field.options.prefixText ? (l(), c("span", Fa, y(e.field.options.prefixText), 1)) : b("", !0)
+            e.field.options.prefixText ? (l(), c("span", Oa, y(e.field.options.prefixText), 1)) : b("", !0)
           ]),
           key: "0"
         } : void 0,
         e.field.options.suffixIcon || e.field.options.suffixText ? {
           name: "suffix",
-          fn: u(() => [
+          fn: f(() => [
             e.field.options.suffixIcon ? (l(), a(s, {
               key: 0,
               "icon-name": e.field.options.suffixIcon,
               class: "mr-1"
             }, null, 8, ["icon-name"])) : b("", !0),
             i[1] || (i[1] = O()),
-            e.field.options.suffixText ? (l(), c("span", ya, y(e.field.options.suffixText), 1)) : b("", !0)
+            e.field.options.suffixText ? (l(), c("span", Ea, y(e.field.options.suffixText), 1)) : b("", !0)
           ]),
           key: "1"
         } : void 0
@@ -9055,10 +9249,10 @@ function va(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const wa = /* @__PURE__ */ I(ga, [["render", va], ["__scopeId", "data-v-fb135eaa"]]), Ca = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const La = /* @__PURE__ */ I(Pa, [["render", $a], ["__scopeId", "data-v-fb135eaa"]]), ja = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: wa
-}, Symbol.toStringTag, { value: "Module" })), Sa = C({
+  default: La
+}, Symbol.toStringTag, { value: "Module" })), Da = C({
   name: "objectid-input",
   typeName: "FormField",
   components: {
@@ -9096,8 +9290,8 @@ const wa = /* @__PURE__ */ I(ga, [["render", va], ["__scopeId", "data-v-fb135eaa
     this.unregisterFromRefList();
   }
 });
-function Ia(e, i, t, o, n, m) {
-  const s = V, f = ye, p = M;
+function Ta(e, i, t, o, n, m) {
+  const s = V, u = ye, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -9110,8 +9304,8 @@ function Ia(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -9129,8 +9323,8 @@ function Ia(e, i, t, o, n, m) {
         onBlur: e.handleBlurCustomEvent,
         onInput: e.handleInputCustomEvent,
         onChange: e.handleChangeEvent
-      }, Y({
-        suffix: u(() => [
+      }, X({
+        suffix: f(() => [
           h(s, {
             "icon-name": e.field.options.suffixIcon
           }, null, 8, ["icon-name"])
@@ -9139,21 +9333,21 @@ function Ia(e, i, t, o, n, m) {
       }, [
         e.field.options.prefixText ? {
           name: "prepend",
-          fn: u(() => [
+          fn: f(() => [
             O(y(e.field.options.prefixText), 1)
           ]),
           key: "0"
         } : void 0,
         e.field.options.suffixText ? {
           name: "append",
-          fn: u(() => [
+          fn: f(() => [
             O(y(e.field.options.suffixText), 1)
           ]),
           key: "1"
         } : void 0,
         e.field.options.prefixIcon ? {
           name: "prefix",
-          fn: u(() => [
+          fn: f(() => [
             h(s, {
               "icon-name": e.field.options.prefixIcon
             }, null, 8, ["icon-name"])
@@ -9165,10 +9359,10 @@ function Ia(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ra = /* @__PURE__ */ I(Sa, [["render", Ia]]), Ma = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Va = /* @__PURE__ */ I(Da, [["render", Ta]]), Ua = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ra
-}, Symbol.toStringTag, { value: "Module" })), ka = C({
+  default: Va
+}, Symbol.toStringTag, { value: "Module" })), za = C({
   name: "otp-input",
   typeName: "FormField",
   components: {
@@ -9214,9 +9408,9 @@ const Ra = /* @__PURE__ */ I(Sa, [["render", Ia]]), Ma = /* @__PURE__ */ Object.
     }
   }
 });
-function Pa(e, i, t, o, n, m) {
-  const s = Qt, f = M;
-  return l(), a(f, {
+function Ba(e, i, t, o, n, m) {
+  const s = xt, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -9228,7 +9422,7 @@ function Pa(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -9249,10 +9443,10 @@ function Pa(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Oa = /* @__PURE__ */ I(ka, [["render", Pa]]), Ea = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Aa = /* @__PURE__ */ I(za, [["render", Ba]]), Na = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Oa
-}, Symbol.toStringTag, { value: "Module" })), $a = C({
+  default: Aa
+}, Symbol.toStringTag, { value: "Module" })), Ha = C({
   name: "picture-upload-input",
   typeName: "FormField",
   components: {
@@ -9308,7 +9502,7 @@ const Oa = /* @__PURE__ */ I(ka, [["render", Pa]]), Ea = /* @__PURE__ */ Object.
     },
     beforePictureUpload(e) {
       let i = [];
-      if (this.field.options && this.field.options.fileTypes && (i = this.field.options.fileTypes), i.length === 0 || !di(e, i, i.map((n) => "image/" + n)))
+      if (this.field.options && this.field.options.fileTypes && (i = this.field.options.fileTypes), i.length === 0 || !mi(e, i, i.map((n) => "image/" + n)))
         return this.alert(`Picture must be ${i.join(", ")} format!`, "warning"), !1;
       let t = !1, o = 5;
       return this.field.options && this.field.options.fileMaxSize && (o = this.field.options.fileMaxSize), t = e.size / 1024 / 1024 <= o, t ? (this.uploadData.key = e.name, this.handleOnBeforeUpload(e)) : (this.alert(`Picture size can not exceed ${o}MB`, "warning"), !1);
@@ -9413,12 +9607,12 @@ const Oa = /* @__PURE__ */ I(ka, [["render", Pa]]), Ea = /* @__PURE__ */ Object.
       e.url && (this.previewIndex = this.previewList.indexOf(e.url), this.imageRef.$el.children[0].click());
     }
   }
-}), La = { class: "el-upload-list__item-status-label" }, ja = { class: "el-upload-list__item-actions" }, Da = ["onClick"], Ta = ["onClick"], Va = {
+}), Wa = { class: "el-upload-list__item-status-label" }, qa = { class: "el-upload-list__item-actions" }, Ga = ["onClick"], Ja = ["onClick"], Ka = {
   key: 0,
   class: "el-upload__tip"
 };
-function Ua(e, i, t, o, n, m) {
-  const s = Fi, f = Z("Check"), p = be, g = Z("ZoomIn"), w = Z("Delete"), L = Z("Plus"), r = De, d = M;
+function Za(e, i, t, o, n, m) {
+  const s = Ci, u = Z("Check"), p = be, g = Z("ZoomIn"), w = Z("Delete"), L = Z("Plus"), r = ze, d = M;
   return l(), a(d, {
     "build-rules": e.rules,
     field: e.field,
@@ -9431,7 +9625,7 @@ function Ua(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(r, {
         class: S({ hideUploadDiv: e.uploadBtnHidden }),
         ref: "fieldEditor",
@@ -9452,7 +9646,7 @@ function Ua(e, i, t, o, n, m) {
         "on-success": e.handlePictureUpload,
         "on-error": e.handleUploadError
       }, {
-        file: u(({ file: P }) => [
+        file: f(({ file: P }) => [
           h(s, {
             ref: "imageRef",
             style: { width: "100%", height: "100%" },
@@ -9462,46 +9656,46 @@ function Ua(e, i, t, o, n, m) {
             fit: "cover",
             "preview-teleported": ""
           }, null, 8, ["src", "preview-src-list", "initial-index"]),
-          F("label", La, [
+          F("label", Wa, [
             h(p, null, {
-              default: u(() => [
-                h(f)
+              default: f(() => [
+                h(u)
               ]),
               _: 1
             })
           ]),
-          F("span", ja, [
+          F("span", qa, [
             F("span", {
               class: "el-upload-list__item-preview",
               onClick: (B) => e.handlePictureCardPreview(P)
             }, [
               h(p, null, {
-                default: u(() => [
+                default: f(() => [
                   h(g)
                 ]),
                 _: 1
               })
-            ], 8, Da),
+            ], 8, Ga),
             e.field.options.disabled ? b("", !0) : (l(), c("span", {
               key: 0,
               class: "el-upload-list__item-delete",
               onClick: (B) => e.handlePictureRemove(P)
             }, [
               h(p, null, {
-                default: u(() => [
+                default: f(() => [
                   h(w)
                 ]),
                 _: 1
               })
-            ], 8, Ta))
+            ], 8, Ja))
           ])
         ]),
-        tip: u(() => [
-          e.field.options.uploadTip ? (l(), c("div", Va, y(e.field.options.uploadTip), 1)) : b("", !0)
+        tip: f(() => [
+          e.field.options.uploadTip ? (l(), c("div", Ka, y(e.field.options.uploadTip), 1)) : b("", !0)
         ]),
-        default: u(() => [
+        default: f(() => [
           h(p, null, {
-            default: u(() => [
+            default: f(() => [
               h(L)
             ]),
             _: 1
@@ -9513,10 +9707,10 @@ function Ua(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const za = /* @__PURE__ */ I($a, [["render", Ua], ["__scopeId", "data-v-00f00d85"]]), Ba = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Qa = /* @__PURE__ */ I(Ha, [["render", Za], ["__scopeId", "data-v-00f00d85"]]), Ya = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: za
-}, Symbol.toStringTag, { value: "Module" })), Aa = C({
+  default: Qa
+}, Symbol.toStringTag, { value: "Module" })), Xa = C({
   name: "progress-ui",
   typeName: "FormField",
   components: {
@@ -9554,9 +9748,9 @@ const za = /* @__PURE__ */ I($a, [["render", Ua], ["__scopeId", "data-v-00f00d85
     this.unregisterFromRefList();
   }
 });
-function Na(e, i, t, o, n, m) {
-  const s = Yt, f = $;
-  return l(), a(f, {
+function _a(e, i, t, o, n, m) {
+  const s = eo, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -9569,7 +9763,7 @@ function Na(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -9592,15 +9786,15 @@ function Na(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const Ha = /* @__PURE__ */ I(Aa, [["render", Na], ["__scopeId", "data-v-89a839e4"]]), Wa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const xa = /* @__PURE__ */ I(Xa, [["render", _a], ["__scopeId", "data-v-89a839e4"]]), ed = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ha
-}, Symbol.toStringTag, { value: "Module" })), qa = C({
+  default: xa
+}, Symbol.toStringTag, { value: "Module" })), id = C({
   name: "qrcode-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    VueQrcode: yo
+    VueQrcode: So
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -9621,9 +9815,9 @@ const Ha = /* @__PURE__ */ I(Aa, [["render", Na], ["__scopeId", "data-v-89a839e4
     this.unregisterFromRefList();
   }
 });
-function Ga(e, i, t, o, n, m) {
-  const s = Z("VueQrcode"), f = $;
-  return l(), a(f, {
+function td(e, i, t, o, n, m) {
+  const s = Z("VueQrcode"), u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -9635,7 +9829,7 @@ function Ga(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id,
@@ -9657,10 +9851,10 @@ function Ga(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ja = /* @__PURE__ */ I(qa, [["render", Ga], ["__scopeId", "data-v-14161622"]]), Ka = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const od = /* @__PURE__ */ I(id, [["render", td], ["__scopeId", "data-v-14161622"]]), ld = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ja
-}, Symbol.toStringTag, { value: "Module" })), Za = C({
+  default: od
+}, Symbol.toStringTag, { value: "Module" })), nd = C({
   name: "radio-input",
   typeName: "FormField",
   components: {
@@ -9695,8 +9889,8 @@ const Ja = /* @__PURE__ */ I(qa, [["render", Ga], ["__scopeId", "data-v-14161622
     this.unregisterFromRefList();
   }
 });
-function Qa(e, i, t, o, n, m) {
-  const s = Xt, f = vi, p = ge, g = Fe, w = yi, L = M;
+function sd(e, i, t, o, n, m) {
+  const s = io, u = Ii, p = ge, g = Fe, w = Si, L = M;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -9709,7 +9903,7 @@ function Qa(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(w, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -9720,7 +9914,7 @@ function Qa(e, i, t, o, n, m) {
         style: { width: "100%" },
         onChange: e.handleChangeEvent
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.options.buttonStyle ? (l(!0), c(v, { key: 0 }, T(e.field.options.optionItems, (r, d) => (l(), a(s, {
             key: d,
             value: r.value,
@@ -9728,25 +9922,25 @@ function Qa(e, i, t, o, n, m) {
             border: e.field.options.border,
             style: j({ display: e.field.options.displayStyle })
           }, {
-            default: u(() => [
+            default: f(() => [
               O(y(r.label), 1)
             ]),
             _: 2
           }, 1032, ["value", "disabled", "border", "style"]))), 128)) : (l(), c(v, { key: 1 }, [
             e.field.options.showCol && e.field.options.showCol > 0 ? (l(), a(g, { key: 0 }, {
-              default: u(() => [
+              default: f(() => [
                 (l(!0), c(v, null, T(e.field.options.optionItems, (r, d) => (l(), a(p, {
                   span: e.field.options.showCol
                 }, {
-                  default: u(() => [
-                    (l(), a(f, {
+                  default: f(() => [
+                    (l(), a(u, {
                       key: d,
                       value: r.value,
                       disabled: r.disabled,
                       border: e.field.options.border,
                       style: j({ display: e.field.options.displayStyle })
                     }, {
-                      default: u(() => [
+                      default: f(() => [
                         O(y(r.label), 1)
                       ]),
                       _: 2
@@ -9756,14 +9950,14 @@ function Qa(e, i, t, o, n, m) {
                 }, 1032, ["span"]))), 256))
               ]),
               _: 1
-            })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(f, {
+            })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(u, {
               key: d,
               value: r.value,
               disabled: r.disabled,
               border: e.field.options.border,
               style: j({ display: e.field.options.displayStyle })
             }, {
-              default: u(() => [
+              default: f(() => [
                 O(y(r.label), 1)
               ]),
               _: 2
@@ -9776,10 +9970,10 @@ function Qa(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ya = /* @__PURE__ */ I(Za, [["render", Qa], ["__scopeId", "data-v-9ae0dedd"]]), Xa = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const rd = /* @__PURE__ */ I(nd, [["render", sd], ["__scopeId", "data-v-9ae0dedd"]]), ad = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ya
-}, Symbol.toStringTag, { value: "Module" })), _a = C({
+  default: rd
+}, Symbol.toStringTag, { value: "Module" })), dd = C({
   name: "radio-text-input",
   typeName: "FormField",
   components: {
@@ -9844,8 +10038,8 @@ const Ya = /* @__PURE__ */ I(Za, [["render", Qa], ["__scopeId", "data-v-9ae0dedd
     this.unregisterFromRefList();
   }
 });
-function xa(e, i, t, o, n, m) {
-  const s = ye, f = vi, p = ge, g = Fe, w = yi, L = M;
+function fd(e, i, t, o, n, m) {
+  const s = ye, u = Ii, p = ge, g = Fe, w = Si, L = M;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -9858,7 +10052,7 @@ function xa(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(w, {
         ref: "fieldEditor",
         modelValue: e.valueState,
@@ -9869,21 +10063,21 @@ function xa(e, i, t, o, n, m) {
         style: { width: "100%" },
         onChange: e.customChange
       }, {
-        default: u(() => [
+        default: f(() => [
           e.field.options.showCol && e.field.options.showCol > 0 ? (l(), a(g, { key: 0 }, {
-            default: u(() => [
+            default: f(() => [
               (l(!0), c(v, null, T(e.field.options.optionItems, (r, d) => (l(), a(p, {
                 span: e.field.options.showCol
               }, {
-                default: u(() => [
-                  (l(), a(f, {
+                default: f(() => [
+                  (l(), a(u, {
                     key: d,
                     value: r.value,
                     disabled: r.disabled,
                     border: !1,
                     style: { display: "flex" }
                   }, {
-                    default: u(() => [
+                    default: f(() => [
                       O(y(r.label) + " ", 1),
                       r.text ? (l(), a(s, {
                         key: 0,
@@ -9893,10 +10087,10 @@ function xa(e, i, t, o, n, m) {
                         "onUpdate:modelValue": (P) => e.textValue[r.value] = P,
                         style: j(`width: ${r.width}px`),
                         onChange: (P) => e.customChange(r.value)
-                      }, Y({ _: 2 }, [
+                      }, X({ _: 2 }, [
                         r.suffix ? {
                           name: "append",
-                          fn: u(() => [
+                          fn: f(() => [
                             O(y(r.suffix), 1)
                           ]),
                           key: "0"
@@ -9910,14 +10104,14 @@ function xa(e, i, t, o, n, m) {
               }, 1032, ["span"]))), 256))
             ]),
             _: 1
-          })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(f, {
+          })) : (l(!0), c(v, { key: 1 }, T(e.field.options.optionItems, (r, d) => (l(), a(u, {
             key: d,
             value: r.value,
             disabled: r.disabled,
             border: !1,
             style: { display: "flex" }
           }, {
-            default: u(() => [
+            default: f(() => [
               O(y(r.label) + " ", 1),
               r.text ? (l(), a(s, {
                 key: 0,
@@ -9927,10 +10121,10 @@ function xa(e, i, t, o, n, m) {
                 "onUpdate:modelValue": (P) => e.textValue[r.value] = P,
                 style: j(`width: ${r.width}px`),
                 onChange: (P) => e.customChange(r.value)
-              }, Y({ _: 2 }, [
+              }, X({ _: 2 }, [
                 r.suffix ? {
                   name: "append",
-                  fn: u(() => [
+                  fn: f(() => [
                     O(y(r.suffix), 1)
                   ]),
                   key: "0"
@@ -9946,10 +10140,10 @@ function xa(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ed = /* @__PURE__ */ I(_a, [["render", xa], ["__scopeId", "data-v-10f388a2"]]), id = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ud = /* @__PURE__ */ I(dd, [["render", fd], ["__scopeId", "data-v-10f388a2"]]), pd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ed
-}, Symbol.toStringTag, { value: "Module" })), td = C({
+  default: ud
+}, Symbol.toStringTag, { value: "Module" })), md = C({
   name: "rate-input",
   typeName: "FormField",
   components: {
@@ -9992,9 +10186,9 @@ const ed = /* @__PURE__ */ I(_a, [["render", xa], ["__scopeId", "data-v-10f388a2
     this.unregisterFromRefList();
   }
 });
-function od(e, i, t, o, n, m) {
-  const s = _t, f = M;
-  return l(), a(f, {
+function hd(e, i, t, o, n, m) {
+  const s = to, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -10006,7 +10200,7 @@ function od(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -10027,10 +10221,10 @@ function od(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ld = /* @__PURE__ */ I(td, [["render", od], ["__scopeId", "data-v-a4f7a549"]]), nd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const cd = /* @__PURE__ */ I(md, [["render", hd], ["__scopeId", "data-v-a4f7a549"]]), bd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ld
-}, Symbol.toStringTag, { value: "Module" })), sd = C({
+  default: cd
+}, Symbol.toStringTag, { value: "Module" })), gd = C({
   name: "record-ui",
   typeName: "FormField",
   components: {
@@ -10182,12 +10376,12 @@ const ld = /* @__PURE__ */ I(td, [["render", od], ["__scopeId", "data-v-a4f7a549
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), rd = {
+}), Fd = {
   key: 0,
   class: "record-empty-text"
 };
-function ad(e, i, t, o, n, m) {
-  const s = re, f = V, p = W, g = he, w = ut, L = $;
+function yd(e, i, t, o, n, m) {
+  const s = re, u = V, p = W, g = he, w = ht, L = $;
   return e.showWhenParent && (e.recordReady || e.emptyText) ? (l(), a(L, {
     key: 0,
     "build-rules": e.rules,
@@ -10202,7 +10396,7 @@ function ad(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.recordReady ? (l(), a(w, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -10248,7 +10442,7 @@ function ad(e, i, t, o, n, m) {
         "user-state": e.globalUserState,
         "build-state": e.builderStatus
       }, {
-        actions: u((r) => [
+        actions: f((r) => [
           h(s, {
             "report-list": e.field.options.reportList || [],
             size: "small",
@@ -10262,7 +10456,7 @@ function ad(e, i, t, o, n, m) {
               title: d.confirmTitle,
               onConfirm: (B) => e.emitButtonRowClick(d, +P, r.row)
             }, {
-              reference: u(() => [
+              reference: f(() => [
                 h(p, {
                   type: d.type ? d.type : "",
                   plain: !!d.plain,
@@ -10275,14 +10469,14 @@ function ad(e, i, t, o, n, m) {
                   size: "small",
                   color: d.color
                 }, {
-                  default: u(() => [
-                    d.prefixIcon ? (l(), a(f, {
+                  default: f(() => [
+                    d.prefixIcon ? (l(), a(u, {
                       key: 0,
                       "icon-name": d.prefixIcon,
                       class: S(d.label ? "" : "ml-1")
                     }, null, 8, ["icon-name", "class"])) : b("", !0),
                     F("span", null, y(d.label), 1),
-                    d.suffixIcon ? (l(), a(f, {
+                    d.suffixIcon ? (l(), a(u, {
                       key: 1,
                       "icon-name": d.suffixIcon,
                       class: S(d.label ? "ml-1" : "")
@@ -10309,14 +10503,14 @@ function ad(e, i, t, o, n, m) {
               target: d.blank ? "_blank" : "_self",
               onClick: U((B) => e.emitButtonRowClick(d, +P, r.row), ["prevent"])
             }, {
-              default: u(() => [
-                d.prefixIcon ? (l(), a(f, {
+              default: f(() => [
+                d.prefixIcon ? (l(), a(u, {
                   key: 0,
                   "icon-name": d.prefixIcon,
                   class: S(d.label ? "" : "ml-1")
                 }, null, 8, ["icon-name", "class"])) : b("", !0),
                 F("span", null, y(d.label), 1),
-                d.suffixIcon ? (l(), a(f, {
+                d.suffixIcon ? (l(), a(u, {
                   key: 1,
                   "icon-name": d.suffixIcon,
                   class: S(d.label ? "ml-1" : "")
@@ -10327,15 +10521,15 @@ function ad(e, i, t, o, n, m) {
           ], 64))), 256)) : b("", !0)
         ]),
         _: 1
-      }, 8, ["form-id", "provider-type", "data-provider", "parent-id", "data-id", "params", "block-ui-fields", "init-data", "title-enable", "icon-name", "subform-width", "title-name", "label-width", "column", "action-enable", "add-btn-enable", "block-enable", "border-enable", "vertical-enable", "last-record", "list-view-btn-enable", "list-view-read-only", "update-btn-enable", "del-btn-enable", "reload-btn-enable", "view-btn-enable", "allow-delete-func", "enable-ws", "custom-content-enable", "custom-content", "auto-action-footer", "meta-by-field", "meta-time-field", "parent-path", "insert-before", "update-before", "view-before", "before-save", "after-delete", "user-state", "build-state"])) : (l(), c("div", rd, y(e.emptyText), 1))
+      }, 8, ["form-id", "provider-type", "data-provider", "parent-id", "data-id", "params", "block-ui-fields", "init-data", "title-enable", "icon-name", "subform-width", "title-name", "label-width", "column", "action-enable", "add-btn-enable", "block-enable", "border-enable", "vertical-enable", "last-record", "list-view-btn-enable", "list-view-read-only", "update-btn-enable", "del-btn-enable", "reload-btn-enable", "view-btn-enable", "allow-delete-func", "enable-ws", "custom-content-enable", "custom-content", "auto-action-footer", "meta-by-field", "meta-time-field", "parent-path", "insert-before", "update-before", "view-before", "before-save", "after-delete", "user-state", "build-state"])) : (l(), c("div", Fd, y(e.emptyText), 1))
     ]),
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"])) : b("", !0);
 }
-const dd = /* @__PURE__ */ I(sd, [["render", ad], ["__scopeId", "data-v-74b75e5d"]]), ud = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const vd = /* @__PURE__ */ I(gd, [["render", yd], ["__scopeId", "data-v-74b75e5d"]]), wd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: dd
-}, Symbol.toStringTag, { value: "Module" })), fd = C({
+  default: vd
+}, Symbol.toStringTag, { value: "Module" })), Cd = C({
   name: "report-ui",
   typeName: "FormField",
   components: {
@@ -10382,8 +10576,8 @@ const dd = /* @__PURE__ */ I(sd, [["render", ad], ["__scopeId", "data-v-74b75e5d
     this.unregisterFromRefList();
   }
 });
-function pd(e, i, t, o, n, m) {
-  const s = re, f = V, p = W, g = $;
+function Sd(e, i, t, o, n, m) {
+  const s = re, u = V, p = W, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -10398,7 +10592,7 @@ function pd(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       e.field.options.reportList && Object.keys(e.field.options.reportList).length > 0 ? (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -10414,8 +10608,8 @@ function pd(e, i, t, o, n, m) {
         size: e.widgetSize,
         disabled: !0
       }, {
-        default: u(() => [
-          h(f, { "icon-name": "report-ui" }),
+        default: f(() => [
+          h(u, { "icon-name": "report-ui" }),
           i[0] || (i[0] = O()),
           F("span", null, y(e.field.options.providerType || "Report"), 1)
         ]),
@@ -10425,15 +10619,15 @@ function pd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const md = /* @__PURE__ */ I(fd, [["render", pd], ["__scopeId", "data-v-3e0254b5"]]), hd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Id = /* @__PURE__ */ I(Cd, [["render", Sd], ["__scopeId", "data-v-3e0254b5"]]), Rd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: md
-}, Symbol.toStringTag, { value: "Module" })), cd = C({
+  default: Id
+}, Symbol.toStringTag, { value: "Module" })), Md = C({
   name: "scan-code-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdScan: ui
+    SdScan: hi
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -10468,8 +10662,8 @@ const md = /* @__PURE__ */ I(fd, [["render", pd], ["__scopeId", "data-v-3e0254b5
     }
   }
 });
-function bd(e, i, t, o, n, m) {
-  const s = V, f = ae, p = ui, g = $;
+function kd(e, i, t, o, n, m) {
+  const s = V, u = ae, p = hi, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -10482,18 +10676,18 @@ function bd(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id
       }, [
-        e.builderStatus ? (l(), a(f, {
+        e.builderStatus ? (l(), a(u, {
           key: 0,
           type: "info",
           effect: "plain",
           "disable-transitions": ""
         }, {
-          default: u(() => [
+          default: f(() => [
             h(s, {
               "icon-name": "scan-ui",
               class: "mr-1"
@@ -10523,10 +10717,10 @@ function bd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const gd = /* @__PURE__ */ I(cd, [["render", bd]]), Fd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Pd = /* @__PURE__ */ I(Md, [["render", kd]]), Od = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: gd
-}, Symbol.toStringTag, { value: "Module" })), yd = C({
+  default: Pd
+}, Symbol.toStringTag, { value: "Module" })), Ed = C({
   name: "segmented-ui",
   typeName: "FormField",
   components: {
@@ -10589,8 +10783,8 @@ const gd = /* @__PURE__ */ I(cd, [["render", bd]]), Fd = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function vd(e, i, t, o, n, m) {
-  const s = V, f = xt, p = $;
+function $d(e, i, t, o, n, m) {
+  const s = V, u = oo, p = $;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -10603,12 +10797,12 @@ function vd(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S({ paragraph: !!e.field.options.paragraph }),
         style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left", marginBottom: e.field.options.marginBottom + "px" })
       }, [
-        (l(), a(f, {
+        (l(), a(u, {
           ref: "fieldEditor",
           key: e.field.id,
           modelValue: e.defaultValue,
@@ -10619,7 +10813,7 @@ function vd(e, i, t, o, n, m) {
           size: e.widgetSize,
           onChange: e.onUiChange
         }, {
-          default: u((g) => [
+          default: f((g) => [
             F("div", {
               class: S(["flex", "items-center", "gap-2", "flex-col", e.direction === "horizontal" && "p-2"])
             }, [
@@ -10638,10 +10832,10 @@ function vd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const wd = /* @__PURE__ */ I(yd, [["render", vd], ["__scopeId", "data-v-df2d6bff"]]), Cd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ld = /* @__PURE__ */ I(Ed, [["render", $d], ["__scopeId", "data-v-df2d6bff"]]), jd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: wd
-}, Symbol.toStringTag, { value: "Module" })), Sd = C({
+  default: Ld
+}, Symbol.toStringTag, { value: "Module" })), Dd = C({
   name: "select-data-input",
   typeName: "FormField",
   components: {
@@ -10749,9 +10943,9 @@ const wd = /* @__PURE__ */ I(yd, [["render", vd], ["__scopeId", "data-v-df2d6bff
     this.unregisterFromRefList();
   }
 });
-function Id(e, i, t, o, n, m) {
-  const s = je, f = M;
-  return l(), a(f, {
+function Td(e, i, t, o, n, m) {
+  const s = Ue, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -10763,7 +10957,7 @@ function Id(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -10798,10 +10992,10 @@ function Id(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Rd = /* @__PURE__ */ I(Sd, [["render", Id]]), Md = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Vd = /* @__PURE__ */ I(Dd, [["render", Td]]), Ud = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Rd
-}, Symbol.toStringTag, { value: "Module" })), kd = C({
+  default: Vd
+}, Symbol.toStringTag, { value: "Module" })), zd = C({
   name: "select-form-input",
   typeName: "FormField",
   components: {
@@ -10889,9 +11083,9 @@ const Rd = /* @__PURE__ */ I(Sd, [["render", Id]]), Md = /* @__PURE__ */ Object.
     }
   }
 });
-function Pd(e, i, t, o, n, m) {
-  const s = je, f = M;
-  return e.showWhenParent ? (l(), a(f, {
+function Bd(e, i, t, o, n, m) {
+  const s = Ue, u = M;
+  return e.showWhenParent ? (l(), a(u, {
     key: 0,
     "build-rules": e.rules,
     field: e.field,
@@ -10904,7 +11098,7 @@ function Pd(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -10949,10 +11143,10 @@ function Pd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"])) : b("", !0);
 }
-const Od = /* @__PURE__ */ I(kd, [["render", Pd]]), Ed = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Ad = /* @__PURE__ */ I(zd, [["render", Bd]]), Nd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Od
-}, Symbol.toStringTag, { value: "Module" })), $d = C({
+  default: Ad
+}, Symbol.toStringTag, { value: "Module" })), Hd = C({
   name: "select-input",
   typeName: "FormField",
   components: {
@@ -10990,8 +11184,8 @@ const Od = /* @__PURE__ */ I(kd, [["render", Pd]]), Ed = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Ld(e, i, t, o, n, m) {
-  const s = io, f = eo, p = M;
+function Wd(e, i, t, o, n, m) {
+  const s = no, u = lo, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -11004,8 +11198,8 @@ function Ld(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -11028,7 +11222,7 @@ function Ld(e, i, t, o, n, m) {
         onBlur: e.handleBlurCustomEvent,
         onChange: e.handleChangeEvent
       }, {
-        default: u(() => [
+        default: f(() => [
           (l(!0), c(v, null, T(e.field.options.optionItems, (g) => (l(), a(s, {
             key: g.value,
             label: g.label,
@@ -11042,10 +11236,10 @@ function Ld(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const jd = /* @__PURE__ */ I($d, [["render", Ld], ["__scopeId", "data-v-3ecd75e0"]]), Dd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const qd = /* @__PURE__ */ I(Hd, [["render", Wd], ["__scopeId", "data-v-3ecd75e0"]]), Gd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: jd
-}, Symbol.toStringTag, { value: "Module" })), Td = C({
+  default: qd
+}, Symbol.toStringTag, { value: "Module" })), Jd = C({
   name: "select-path-input",
   typeName: "FormField",
   components: {
@@ -11095,11 +11289,11 @@ const jd = /* @__PURE__ */ I($d, [["render", Ld], ["__scopeId", "data-v-3ecd75e0
         let i = [];
         if (this.field.options.sourcePath)
           for (const t in e) {
-            const o = e[t], n = oe(o, this.field.options.sourcePath);
+            const o = e[t], n = ee(o, this.field.options.sourcePath);
             if (n && typeof n == "object")
               for (const m in n) {
                 let s = n[m];
-                this.field.options.prefixProp && (s.prefixProp = oe(o, this.field.options.prefixProp)), this.field.options.groupProp && (s.groupProp = oe(o, this.field.options.groupProp)), i.push(s);
+                this.field.options.prefixProp && (s.prefixProp = ee(o, this.field.options.prefixProp)), this.field.options.groupProp && (s.groupProp = ee(o, this.field.options.groupProp)), i.push(s);
               }
           }
         this.onItemListChange(i), e && Object.keys(e).length > 0 || this.onItemListChange([]);
@@ -11159,7 +11353,7 @@ const jd = /* @__PURE__ */ I($d, [["render", Ld], ["__scopeId", "data-v-3ecd75e0
     /** ค่าที่บันทึกไว้ของช่องต้นทาง ใช้แทน itemSelected ได้เฉพาะเมื่อเป็น object ที่มี sourcePath อยู่จริง (ไม่งั้นคงพฤติกรรมเดิม = disable) */
     storedSourceItem(e) {
       if (!e || typeof e != "object" || Array.isArray(e) || !this.field.options.sourcePath) return null;
-      const i = oe(e, this.field.options.sourcePath);
+      const i = ee(e, this.field.options.sourcePath);
       return i != null ? e : null;
     },
     getValueSelect(e) {
@@ -11170,9 +11364,9 @@ const jd = /* @__PURE__ */ I($d, [["render", Ld], ["__scopeId", "data-v-3ecd75e0
     this.unregisterFromRefList();
   }
 });
-function Vd(e, i, t, o, n, m) {
-  const s = ft, f = M;
-  return l(), a(f, {
+function Kd(e, i, t, o, n, m) {
+  const s = ct, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -11184,7 +11378,7 @@ function Vd(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -11219,10 +11413,10 @@ function Vd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Ud = /* @__PURE__ */ I(Td, [["render", Vd], ["__scopeId", "data-v-538aad56"]]), zd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Zd = /* @__PURE__ */ I(Jd, [["render", Kd], ["__scopeId", "data-v-538aad56"]]), Qd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Ud
-}, Symbol.toStringTag, { value: "Module" })), Bd = C({
+  default: Zd
+}, Symbol.toStringTag, { value: "Module" })), Yd = C({
   name: "select-sql-input",
   typeName: "FormField",
   components: {
@@ -11272,9 +11466,9 @@ const Ud = /* @__PURE__ */ I(Td, [["render", Vd], ["__scopeId", "data-v-538aad56
     this.unregisterFromRefList();
   }
 });
-function Ad(e, i, t, o, n, m) {
-  const s = je, f = M;
-  return l(), a(f, {
+function Xd(e, i, t, o, n, m) {
+  const s = Ue, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -11286,7 +11480,7 @@ function Ad(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -11324,10 +11518,10 @@ function Ad(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Nd = /* @__PURE__ */ I(Bd, [["render", Ad]]), Hd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const _d = /* @__PURE__ */ I(Yd, [["render", Xd]]), xd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Nd
-}, Symbol.toStringTag, { value: "Module" })), Wd = C({
+  default: _d
+}, Symbol.toStringTag, { value: "Module" })), ef = C({
   name: "side-menu-ui",
   typeName: "FormField",
   components: {
@@ -11389,9 +11583,9 @@ const Nd = /* @__PURE__ */ I(Bd, [["render", Ad]]), Hd = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function qd(e, i, t, o, n, m) {
-  const s = pt, f = $;
-  return e.showWhenParent ? (l(), a(f, {
+function tf(e, i, t, o, n, m) {
+  const s = bt, u = $;
+  return e.showWhenParent ? (l(), a(u, {
     key: 0,
     "build-rules": e.rules,
     field: e.field,
@@ -11406,7 +11600,7 @@ function qd(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -11448,10 +11642,10 @@ function qd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"])) : b("", !0);
 }
-const Gd = /* @__PURE__ */ I(Wd, [["render", qd], ["__scopeId", "data-v-df4d0029"]]), Jd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const of = /* @__PURE__ */ I(ef, [["render", tf], ["__scopeId", "data-v-df4d0029"]]), lf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Gd
-}, Symbol.toStringTag, { value: "Module" })), Kd = C({
+  default: of
+}, Symbol.toStringTag, { value: "Module" })), nf = C({
   name: "slider-input",
   typeName: "FormField",
   components: {
@@ -11494,9 +11688,9 @@ const Gd = /* @__PURE__ */ I(Wd, [["render", qd], ["__scopeId", "data-v-df4d0029
     this.unregisterFromRefList();
   }
 });
-function Zd(e, i, t, o, n, m) {
-  const s = to, f = M;
-  return l(), a(f, {
+function sf(e, i, t, o, n, m) {
+  const s = so, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -11508,7 +11702,7 @@ function Zd(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -11526,15 +11720,15 @@ function Zd(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Qd = /* @__PURE__ */ I(Kd, [["render", Zd], ["__scopeId", "data-v-01943245"]]), Yd = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const rf = /* @__PURE__ */ I(nf, [["render", sf], ["__scopeId", "data-v-01943245"]]), af = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Qd
-}, Symbol.toStringTag, { value: "Module" })), Xd = C({
+  default: rf
+}, Symbol.toStringTag, { value: "Module" })), df = C({
   name: "smart-card-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdSmartCard: fi
+    SdSmartCard: ci
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -11581,8 +11775,8 @@ const Qd = /* @__PURE__ */ I(Kd, [["render", Zd], ["__scopeId", "data-v-01943245
     }
   }
 });
-function _d(e, i, t, o, n, m) {
-  const s = V, f = ae, p = fi, g = $;
+function ff(e, i, t, o, n, m) {
+  const s = V, u = ae, p = ci, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -11595,18 +11789,18 @@ function _d(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id
       }, [
-        e.builderStatus ? (l(), a(f, {
+        e.builderStatus ? (l(), a(u, {
           key: 0,
           type: "info",
           effect: "plain",
           "disable-transitions": ""
         }, {
-          default: u(() => [
+          default: f(() => [
             h(s, {
               "icon-name": "card-pos",
               class: "mr-1"
@@ -11637,10 +11831,10 @@ function _d(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const xd = /* @__PURE__ */ I(Xd, [["render", _d]]), eu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const uf = /* @__PURE__ */ I(df, [["render", ff]]), pf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: xd
-}, Symbol.toStringTag, { value: "Module" })), iu = C({
+  default: uf
+}, Symbol.toStringTag, { value: "Module" })), mf = C({
   name: "statistic-ui",
   typeName: "FormField",
   components: {
@@ -11667,12 +11861,12 @@ const xd = /* @__PURE__ */ I(Xd, [["render", _d]]), eu = /* @__PURE__ */ Object.
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), tu = { style: { display: "inline-flex", "align-items": "center" } }, ou = { key: 1 }, lu = { key: 1 }, nu = {
+}), hf = { style: { display: "inline-flex", "align-items": "center" } }, cf = { key: 1 }, bf = { key: 1 }, gf = {
   key: 0,
   class: "statistic-footer"
-}, su = { class: "footer-item" };
-function ru(e, i, t, o, n, m) {
-  const s = V, f = de, p = oo, g = Re, w = $;
+}, Ff = { class: "footer-item" };
+function yf(e, i, t, o, n, m) {
+  const s = V, u = de, p = ro, g = Oe, w = $;
   return l(), a(w, {
     "build-rules": e.rules,
     field: e.field,
@@ -11686,7 +11880,7 @@ function ru(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         class: S(["statistic-card", [e.field.options.displayType, e.field.options.headerType || "", "paragraph"]]),
         ref: "fieldEditor",
@@ -11699,15 +11893,15 @@ function ru(e, i, t, o, n, m) {
           "group-separator": e.field.options.groupSeparator,
           precision: e.field.options.precision,
           style: j(`width: ${e.field.options.width || 100}px;`)
-        }, Y({
-          title: u(() => [
-            F("div", tu, [
+        }, X({
+          title: f(() => [
+            F("div", hf, [
               O(y(e.field.options.title) + " ", 1),
-              e.field.options.labelTooltip ? (l(), a(f, {
+              e.field.options.labelTooltip ? (l(), a(u, {
                 key: 0,
                 content: e.field.options.labelTooltip
               }, {
-                default: u(() => [
+                default: f(() => [
                   h(s, {
                     "icon-name": e.field.options.labelIconClass ? e.field.options.labelIconClass : "el-info-filled",
                     class: "ml-1"
@@ -11726,32 +11920,32 @@ function ru(e, i, t, o, n, m) {
         }, [
           e.field.options.prefixIcon || e.field.options.prefixText ? {
             name: "prefix",
-            fn: u(() => [
+            fn: f(() => [
               e.field.options.prefixIcon ? (l(), a(s, {
                 key: 0,
                 "icon-name": e.field.options.prefixIcon,
                 class: "mr-2"
               }, null, 8, ["icon-name"])) : b("", !0),
-              e.field.options.prefixText ? (l(), c("span", ou, y(e.field.options.prefixText), 1)) : b("", !0)
+              e.field.options.prefixText ? (l(), c("span", cf, y(e.field.options.prefixText), 1)) : b("", !0)
             ]),
             key: "0"
           } : void 0,
           e.field.options.suffixIcon || e.field.options.suffixText ? {
             name: "suffix",
-            fn: u(() => [
+            fn: f(() => [
               e.field.options.suffixIcon ? (l(), a(s, {
                 key: 0,
                 "icon-name": e.field.options.suffixIcon,
                 class: "ml-1"
               }, null, 8, ["icon-name"])) : b("", !0),
               i[1] || (i[1] = O()),
-              e.field.options.suffixText ? (l(), c("span", lu, y(e.field.options.suffixText), 1)) : b("", !0)
+              e.field.options.suffixText ? (l(), c("span", bf, y(e.field.options.suffixText), 1)) : b("", !0)
             ]),
             key: "1"
           } : void 0
         ]), 1032, ["value", "formatter", "decimal-separator", "group-separator", "precision", "style"]),
-        e.field.options.footer ? (l(), c("div", nu, [
-          F("div", su, [
+        e.field.options.footer ? (l(), c("div", gf, [
+          F("div", Ff, [
             h(g, {
               modelValue: e.field.options.footer,
               "onUpdate:modelValue": i[0] || (i[0] = (L) => e.field.options.footer = L),
@@ -11766,10 +11960,10 @@ function ru(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const au = /* @__PURE__ */ I(iu, [["render", ru], ["__scopeId", "data-v-a66186a8"]]), du = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const vf = /* @__PURE__ */ I(mf, [["render", yf], ["__scopeId", "data-v-a66186a8"]]), wf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: au
-}, Symbol.toStringTag, { value: "Module" })), uu = C({
+  default: vf
+}, Symbol.toStringTag, { value: "Module" })), Cf = C({
   name: "step-ui",
   typeName: "FormField",
   components: {
@@ -11827,8 +12021,8 @@ const au = /* @__PURE__ */ I(iu, [["render", ru], ["__scopeId", "data-v-a66186a8
     this.unregisterFromRefList();
   }
 });
-function fu(e, i, t, o, n, m) {
-  const s = no, f = lo, p = $;
+function Sf(e, i, t, o, n, m) {
+  const s = fo, u = ao, p = $;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -11841,8 +12035,8 @@ function fu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      (l(), a(f, {
+    default: f(() => [
+      (l(), a(u, {
         ref: "fieldEditor",
         key: e.field.id,
         active: Number(e.defaultValue) ? Number(e.defaultValue) : 0,
@@ -11853,7 +12047,7 @@ function fu(e, i, t, o, n, m) {
         "process-status": e.field.options.processStatus ? e.field.options.processStatus : "process",
         "finish-status": e.field.options.finishStatus ? e.field.options.finishStatus : "success"
       }, {
-        default: u(() => [
+        default: f(() => [
           (l(!0), c(v, null, T(e.field.options.stepList, (g, w) => (l(), a(s, {
             title: g.label,
             description: g.desc,
@@ -11866,10 +12060,10 @@ function fu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const pu = /* @__PURE__ */ I(uu, [["render", fu], ["__scopeId", "data-v-36741146"]]), mu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const If = /* @__PURE__ */ I(Cf, [["render", Sf], ["__scopeId", "data-v-36741146"]]), Rf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: pu
-}, Symbol.toStringTag, { value: "Module" })), hu = C({
+  default: If
+}, Symbol.toStringTag, { value: "Module" })), Mf = C({
   name: "svg-input",
   typeName: "FormField",
   components: {
@@ -11919,7 +12113,7 @@ const pu = /* @__PURE__ */ I(uu, [["render", fu], ["__scopeId", "data-v-36741146
     commitFile(e) {
       if (e) {
         this.uploadBtnHidden = !0;
-        const i = _e(e);
+        const i = ti(e);
         this.fileList = [
           {
             name: "svg-icon.svg",
@@ -11930,7 +12124,7 @@ const pu = /* @__PURE__ */ I(uu, [["render", fu], ["__scopeId", "data-v-36741146
         this.fileList = [], this.uploadBtnHidden = !1;
     },
     beforeUpload(e) {
-      return di(e, ht, mt) ? e.size / 1024 / 1024 > 1 ? (x.error("Picture size can not exceed 1MB!"), !1) : !0 : (x.error("Picture must be SVG format!"), !1);
+      return mi(e, Ft, gt) ? e.size / 1024 / 1024 > 1 ? (ie.error("Picture size can not exceed 1MB!"), !1) : !0 : (ie.error("Picture must be SVG format!"), !1);
     },
     async handleCardPreview(e) {
       this.dialogImageUrl = e.url, this.dialogVisible = !0;
@@ -11949,9 +12143,9 @@ const pu = /* @__PURE__ */ I(uu, [["render", fu], ["__scopeId", "data-v-36741146
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), cu = ["src"];
-function bu(e, i, t, o, n, m) {
-  const s = Z("Plus"), f = be, p = De, g = Me, w = M;
+}), kf = ["src"];
+function Pf(e, i, t, o, n, m) {
+  const s = Z("Plus"), u = be, p = ze, g = Ee, w = M;
   return l(), a(w, {
     "build-rules": e.rules,
     field: e.field,
@@ -11964,7 +12158,7 @@ function bu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(p, {
         ref: "fieldEditor",
         action: "#",
@@ -11980,12 +12174,12 @@ function bu(e, i, t, o, n, m) {
         "on-remove": e.handleRemove,
         "before-upload": e.beforeUpload
       }, {
-        tip: u(() => [...i[2] || (i[2] = [
+        tip: f(() => [...i[2] || (i[2] = [
           F("div", { class: "el-upload__tip" }, "SVG files with a size less than 1MB", -1)
         ])]),
-        default: u(() => [
-          h(f, null, {
-            default: u(() => [
+        default: f(() => [
+          h(u, null, {
+            default: f(() => [
               h(s)
             ]),
             _: 1
@@ -11997,12 +12191,12 @@ function bu(e, i, t, o, n, m) {
         modelValue: e.dialogVisible,
         "onUpdate:modelValue": i[1] || (i[1] = (L) => e.dialogVisible = L)
       }, {
-        default: u(() => [
+        default: f(() => [
           F("img", {
             "w-full": "",
             src: e.dialogImageUrl,
             alt: "Preview Icon"
-          }, null, 8, cu)
+          }, null, 8, kf)
         ]),
         _: 1
       }, 8, ["modelValue"])
@@ -12010,10 +12204,10 @@ function bu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const gu = /* @__PURE__ */ I(hu, [["render", bu], ["__scopeId", "data-v-077ba947"]]), Fu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Of = /* @__PURE__ */ I(Mf, [["render", Pf], ["__scopeId", "data-v-077ba947"]]), Ef = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: gu
-}, Symbol.toStringTag, { value: "Module" })), yu = C({
+  default: Of
+}, Symbol.toStringTag, { value: "Module" })), $f = C({
   name: "svg-ui",
   typeName: "FormField",
   components: {
@@ -12038,8 +12232,8 @@ const gu = /* @__PURE__ */ I(hu, [["render", bu], ["__scopeId", "data-v-077ba947
     this.unregisterFromRefList();
   }
 });
-function vu(e, i, t, o, n, m) {
-  const s = ct, f = V, p = $;
+function Lf(e, i, t, o, n, m) {
+  const s = yt, u = V, p = $;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -12052,7 +12246,7 @@ function vu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id,
@@ -12068,7 +12262,7 @@ function vu(e, i, t, o, n, m) {
               "svg-data": e.field.options.svgValue
             }, null, 8, ["svg-data"])) : b("", !0)
           ], 64)) : (l(), c(v, { key: 1 }, [
-            e.field.options.svgValue ? (l(), a(f, {
+            e.field.options.svgValue ? (l(), a(u, {
               key: 0,
               "icon-name": e.field.options.svgValue
             }, null, 8, ["icon-name"])) : b("", !0)
@@ -12079,10 +12273,10 @@ function vu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const wu = /* @__PURE__ */ I(yu, [["render", vu], ["__scopeId", "data-v-f8779646"]]), Cu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const jf = /* @__PURE__ */ I($f, [["render", Lf], ["__scopeId", "data-v-f8779646"]]), Df = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: wu
-}, Symbol.toStringTag, { value: "Module" })), Su = C({
+  default: jf
+}, Symbol.toStringTag, { value: "Module" })), Tf = C({
   name: "switch-input",
   typeName: "FormField",
   components: {
@@ -12116,9 +12310,9 @@ const wu = /* @__PURE__ */ I(yu, [["render", vu], ["__scopeId", "data-v-f8779646
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Iu = { class: "custom-active-action" }, Ru = { class: "custom-active-action" };
-function Mu(e, i, t, o, n, m) {
-  const s = V, f = so, p = M;
+}), Vf = { class: "custom-active-action" }, Uf = { class: "custom-active-action" };
+function zf(e, i, t, o, n, m) {
+  const s = V, u = uo, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -12131,8 +12325,8 @@ function Mu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -12146,15 +12340,15 @@ function Mu(e, i, t, o, n, m) {
         style: j({ "--el-switch-on-color": e.field.options.activeColor, "--el-switch-off-color": e.field.options.inactiveColor }),
         onChange: e.handleChangeEvent
       }, {
-        "active-action": u(() => [
-          F("span", Iu, [
+        "active-action": f(() => [
+          F("span", Vf, [
             h(s, {
               "icon-name": e.field.options.activeIcon
             }, null, 8, ["icon-name"])
           ])
         ]),
-        "inactive-action": u(() => [
-          F("span", Ru, [
+        "inactive-action": f(() => [
+          F("span", Uf, [
             h(s, {
               "icon-name": e.field.options.inactiveIcon
             }, null, 8, ["icon-name"])
@@ -12166,10 +12360,10 @@ function Mu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ku = /* @__PURE__ */ I(Su, [["render", Mu], ["__scopeId", "data-v-60c683b8"]]), Pu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Bf = /* @__PURE__ */ I(Tf, [["render", zf], ["__scopeId", "data-v-60c683b8"]]), Af = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ku
-}, Symbol.toStringTag, { value: "Module" })), Ou = C({
+  default: Bf
+}, Symbol.toStringTag, { value: "Module" })), Nf = C({
   name: "tags-input",
   typeName: "FormField",
   components: {
@@ -12209,9 +12403,9 @@ const ku = /* @__PURE__ */ I(Su, [["render", Mu], ["__scopeId", "data-v-60c683b8
   beforeUnmount() {
     this.unregisterFromRefList();
   }
-}), Eu = { key: 1 }, $u = { key: 1 };
-function Lu(e, i, t, o, n, m) {
-  const s = V, f = ro, p = M;
+}), Hf = { key: 1 }, Wf = { key: 1 };
+function qf(e, i, t, o, n, m) {
+  const s = V, u = po, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -12224,8 +12418,8 @@ function Lu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
-      h(f, {
+    default: f(() => [
+      h(u, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
         "onUpdate:modelValue": i[0] || (i[0] = (g) => e.fieldValue = g),
@@ -12246,28 +12440,28 @@ function Lu(e, i, t, o, n, m) {
         onBlur: e.handleBlurCustomEvent,
         onInput: e.handleInputCustomEvent,
         onChange: e.handleChangeEvent
-      }, Y({ _: 2 }, [
+      }, X({ _: 2 }, [
         e.field.options.prefixIcon || e.field.options.prefixText ? {
           name: "prefix",
-          fn: u(() => [
+          fn: f(() => [
             e.field.options.prefixIcon ? (l(), a(s, {
               key: 0,
               "icon-name": e.field.options.prefixIcon,
               class: "mr-1"
             }, null, 8, ["icon-name"])) : b("", !0),
-            e.field.options.prefixText ? (l(), c("span", Eu, y(e.field.options.prefixText), 1)) : b("", !0)
+            e.field.options.prefixText ? (l(), c("span", Hf, y(e.field.options.prefixText), 1)) : b("", !0)
           ]),
           key: "0"
         } : void 0,
         e.field.options.suffixIcon || e.field.options.suffixText ? {
           name: "suffix",
-          fn: u(() => [
+          fn: f(() => [
             e.field.options.suffixIcon ? (l(), a(s, {
               key: 0,
               "icon-name": e.field.options.suffixIcon
             }, null, 8, ["icon-name"])) : b("", !0),
             i[1] || (i[1] = O()),
-            e.field.options.suffixText ? (l(), c("span", $u, y(e.field.options.suffixText), 1)) : b("", !0)
+            e.field.options.suffixText ? (l(), c("span", Wf, y(e.field.options.suffixText), 1)) : b("", !0)
           ]),
           key: "1"
         } : void 0
@@ -12276,10 +12470,10 @@ function Lu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const ju = /* @__PURE__ */ I(Ou, [["render", Lu]]), Du = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Gf = /* @__PURE__ */ I(Nf, [["render", qf]]), Jf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: ju
-}, Symbol.toStringTag, { value: "Module" })), Tu = C({
+  default: Gf
+}, Symbol.toStringTag, { value: "Module" })), Kf = C({
   name: "text-input",
   typeName: "FormField",
   components: {
@@ -12317,8 +12511,8 @@ const ju = /* @__PURE__ */ I(Ou, [["render", Lu]]), Du = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Vu(e, i, t, o, n, m) {
-  const s = V, f = W, p = ye, g = M;
+function Zf(e, i, t, o, n, m) {
+  const s = V, u = W, p = ye, g = M;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -12331,7 +12525,7 @@ function Vu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(p, {
         ref: "fieldEditor",
         modelValue: e.fieldValue,
@@ -12351,8 +12545,8 @@ function Vu(e, i, t, o, n, m) {
         onBlur: e.handleBlurCustomEvent,
         onInput: e.handleInputCustomEvent,
         onChange: e.handleChangeEvent
-      }, Y({
-        suffix: u(() => [
+      }, X({
+        suffix: f(() => [
           h(s, {
             "icon-name": e.field.options.suffixIcon
           }, null, 8, ["icon-name"])
@@ -12361,22 +12555,22 @@ function Vu(e, i, t, o, n, m) {
       }, [
         e.field.options.prefixText ? {
           name: "prepend",
-          fn: u(() => [
+          fn: f(() => [
             O(y(e.field.options.prefixText), 1)
           ]),
           key: "0"
         } : void 0,
         e.field.options.appendButton || e.field.options.suffixText ? {
           name: "append",
-          fn: u(() => [
+          fn: f(() => [
             !e.field.options.appendButton && e.field.options.suffixText ? (l(), c(v, { key: 0 }, [
               O(y(e.field.options.suffixText), 1)
-            ], 64)) : (l(), a(f, {
+            ], 64)) : (l(), a(u, {
               key: 1,
               disabled: e.field.options.disabled || e.field.options.appendButtonDisabled,
               onClick: U(e.emitAppendButtonClick, ["prevent"])
             }, {
-              default: u(() => [
+              default: f(() => [
                 e.field.options.buttonIcon ? (l(), a(s, {
                   key: 0,
                   "icon-name": e.field.options.buttonIcon,
@@ -12391,7 +12585,7 @@ function Vu(e, i, t, o, n, m) {
         } : void 0,
         e.field.options.prefixIcon ? {
           name: "prefix",
-          fn: u(() => [
+          fn: f(() => [
             h(s, {
               "icon-name": e.field.options.prefixIcon
             }, null, 8, ["icon-name"])
@@ -12403,10 +12597,10 @@ function Vu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Uu = /* @__PURE__ */ I(Tu, [["render", Vu]]), zu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Qf = /* @__PURE__ */ I(Kf, [["render", Zf]]), Yf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Uu
-}, Symbol.toStringTag, { value: "Module" })), Bu = C({
+  default: Qf
+}, Symbol.toStringTag, { value: "Module" })), Xf = C({
   name: "text-ui",
   typeName: "FormField",
   components: {
@@ -12431,8 +12625,8 @@ const Uu = /* @__PURE__ */ I(Tu, [["render", Vu]]), zu = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Au(e, i, t, o, n, m) {
-  const s = V, f = de, p = ao, g = $;
+function _f(e, i, t, o, n, m) {
+  const s = V, u = de, p = mo, g = $;
   return l(), a(g, {
     "build-rules": e.rules,
     field: e.field,
@@ -12446,7 +12640,7 @@ function Au(e, i, t, o, n, m) {
     "display-style": "flex",
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id,
@@ -12454,11 +12648,11 @@ function Au(e, i, t, o, n, m) {
         style: j([{ display: "flex" }, { textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left", marginBottom: e.field.options.marginBottom + "px" }])
       }, [
         e.field.options.labelIconClass && e.field.options.labelIconPosition === "front" ? (l(), c(v, { key: 0 }, [
-          e.field.options.labelTooltip ? (l(), a(f, {
+          e.field.options.labelTooltip ? (l(), a(u, {
             key: 0,
             content: e.field.options.labelTooltip
           }, {
-            default: u(() => [
+            default: f(() => [
               h(s, {
                 "icon-name": e.field.options.labelIconClass
               }, null, 8, ["icon-name"])
@@ -12475,17 +12669,17 @@ function Au(e, i, t, o, n, m) {
           style: j({ fontSize: e.field.options.fontSize + "px", color: e.field.options.fontColor }),
           class: S({ underline: !!e.field.options.underline, bold: !!e.field.options.bold, italic: !!e.field.options.italic })
         }, {
-          default: u(() => [
+          default: f(() => [
             O(y(e.field.options.content), 1)
           ]),
           _: 1
         }, 8, ["truncated", "line-clamp", "style", "class"]),
         e.field.options.labelIconClass && e.field.options.labelIconPosition === "rear" ? (l(), c(v, { key: 1 }, [
-          e.field.options.labelTooltip ? (l(), a(f, {
+          e.field.options.labelTooltip ? (l(), a(u, {
             key: 0,
             content: e.field.options.labelTooltip
           }, {
-            default: u(() => [
+            default: f(() => [
               h(s, {
                 "icon-name": e.field.options.labelIconClass
               }, null, 8, ["icon-name"])
@@ -12501,15 +12695,15 @@ function Au(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Nu = /* @__PURE__ */ I(Bu, [["render", Au], ["__scopeId", "data-v-b76cd20b"]]), Hu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const xf = /* @__PURE__ */ I(Xf, [["render", _f], ["__scopeId", "data-v-b76cd20b"]]), eu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Nu
-}, Symbol.toStringTag, { value: "Module" })), Wu = C({
+  default: xf
+}, Symbol.toStringTag, { value: "Module" })), iu = C({
   name: "textarea-input",
   typeName: "FormField",
   components: {
     FormItemWrapper: M,
-    SdPhraseSuggest: Ie
+    SdPhraseSuggest: Pe
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel"],
@@ -12566,8 +12760,8 @@ const Nu = /* @__PURE__ */ I(Bu, [["render", Au], ["__scopeId", "data-v-b76cd20b
     this.unregisterFromRefList();
   }
 });
-function qu(e, i, t, o, n, m) {
-  const s = ye, f = Ie, p = M;
+function tu(e, i, t, o, n, m) {
+  const s = ye, u = Pe, p = M;
   return l(), a(p, {
     "build-rules": e.rules,
     field: e.field,
@@ -12580,7 +12774,7 @@ function qu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         type: "textarea",
         ref: "fieldEditor",
@@ -12600,7 +12794,7 @@ function qu(e, i, t, o, n, m) {
         onInput: e.handleInputCustomEvent,
         onChange: e.handleChangeEvent
       }, null, 8, ["modelValue", "disabled", "readonly", "size", "autosize", "placeholder", "rows", "minlength", "maxlength", "show-word-limit", "onFocus", "onBlur", "onInput", "onChange"]),
-      e.phraseEnabled ? (l(), a(f, {
+      e.phraseEnabled ? (l(), a(u, {
         key: 0,
         ref: "phraseSuggest",
         "form-id": e.field.options.templateFormId,
@@ -12613,10 +12807,10 @@ function qu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Gu = /* @__PURE__ */ I(Wu, [["render", qu]]), Ju = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ou = /* @__PURE__ */ I(iu, [["render", tu]]), lu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Gu
-}, Symbol.toStringTag, { value: "Module" })), Ku = C({
+  default: ou
+}, Symbol.toStringTag, { value: "Module" })), nu = C({
   name: "time-input",
   typeName: "FormField",
   components: {
@@ -12652,9 +12846,9 @@ const Gu = /* @__PURE__ */ I(Wu, [["render", qu]]), Ju = /* @__PURE__ */ Object.
     this.unregisterFromRefList();
   }
 });
-function Zu(e, i, t, o, n, m) {
-  const s = wi, f = M;
-  return l(), a(f, {
+function su(e, i, t, o, n, m) {
+  const s = Ri, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -12666,7 +12860,7 @@ function Zu(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S([e.field.options.autoFullWidth ? "auto-full-width" : ""])
       }, [
@@ -12693,10 +12887,10 @@ function Zu(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const Qu = /* @__PURE__ */ I(Ku, [["render", Zu], ["__scopeId", "data-v-45369194"]]), Yu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ru = /* @__PURE__ */ I(nu, [["render", su], ["__scopeId", "data-v-45369194"]]), au = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Qu
-}, Symbol.toStringTag, { value: "Module" })), Xu = C({
+  default: ru
+}, Symbol.toStringTag, { value: "Module" })), du = C({
   name: "time-range-input",
   typeName: "FormField",
   components: {
@@ -12731,9 +12925,9 @@ const Qu = /* @__PURE__ */ I(Ku, [["render", Zu], ["__scopeId", "data-v-45369194
     this.unregisterFromRefList();
   }
 });
-function _u(e, i, t, o, n, m) {
-  const s = wi, f = M;
-  return l(), a(f, {
+function fu(e, i, t, o, n, m) {
+  const s = Ri, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -12745,7 +12939,7 @@ function _u(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       h(s, {
         ref: "fieldEditor",
         "is-range": "",
@@ -12770,10 +12964,10 @@ function _u(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const xu = /* @__PURE__ */ I(Xu, [["render", _u], ["__scopeId", "data-v-b059ddb1"]]), ef = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const uu = /* @__PURE__ */ I(du, [["render", fu], ["__scopeId", "data-v-b059ddb1"]]), pu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: xu
-}, Symbol.toStringTag, { value: "Module" })), tf = C({
+  default: uu
+}, Symbol.toStringTag, { value: "Module" })), mu = C({
   name: "time-select-input",
   typeName: "FormField",
   components: {
@@ -12845,9 +13039,9 @@ const xu = /* @__PURE__ */ I(Xu, [["render", _u], ["__scopeId", "data-v-b059ddb1
     this.unregisterFromRefList();
   }
 });
-function of(e, i, t, o, n, m) {
-  const s = uo, f = M;
-  return l(), a(f, {
+function hu(e, i, t, o, n, m) {
+  const s = ho, u = M;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -12859,7 +13053,7 @@ function of(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       F("div", {
         class: S([e.field.options.autoFullWidth ? "auto-full-width" : ""])
       }, [
@@ -12891,10 +13085,10 @@ function of(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const lf = /* @__PURE__ */ I(tf, [["render", of], ["__scopeId", "data-v-365dcbe8"]]), nf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const cu = /* @__PURE__ */ I(mu, [["render", hu], ["__scopeId", "data-v-365dcbe8"]]), bu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: lf
-}, Symbol.toStringTag, { value: "Module" })), sf = C({
+  default: cu
+}, Symbol.toStringTag, { value: "Module" })), gu = C({
   name: "tour-ui",
   typeName: "FormField",
   components: {
@@ -12938,8 +13132,8 @@ const lf = /* @__PURE__ */ I(tf, [["render", of], ["__scopeId", "data-v-365dcbe8
     this.unregisterFromRefList();
   }
 });
-function rf(e, i, t, o, n, m) {
-  const s = V, f = W, p = Re, g = po, w = fo, L = $;
+function Fu(e, i, t, o, n, m) {
+  const s = V, u = W, p = Oe, g = bo, w = co, L = $;
   return l(), a(L, {
     "build-rules": e.rules,
     field: e.field,
@@ -12953,12 +13147,12 @@ function rf(e, i, t, o, n, m) {
     style: j({ textAlign: e.field.options.textAlign ? e.field.options.textAlign : "left", marginBottom: e.field.options.marginBottom + "px" }),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), c("div", {
         ref: "fieldEditor",
         key: e.field.id
       }, [
-        h(f, {
+        h(u, {
           disabled: !!e.field.options.disabled,
           type: e.field.options.linkType,
           size: e.widgetSize,
@@ -12967,7 +13161,7 @@ function rf(e, i, t, o, n, m) {
           circle: !!e.field.options.circle,
           onClick: i[0] || (i[0] = U((r) => e.field.options.open = !0, ["prevent"]))
         }, {
-          default: u(() => [
+          default: f(() => [
             e.field.options.prefixIcon ? (l(), a(s, {
               key: 0,
               "icon-name": e.field.options.prefixIcon
@@ -12988,13 +13182,13 @@ function rf(e, i, t, o, n, m) {
           type: e.field.options.tourType,
           "z-index": e.field.options.zIndex ? e.field.options.zIndex : void 0,
           onFinish: e.handleOnFinish
-        }, Y({
-          default: u(() => [
+        }, X({
+          default: f(() => [
             e.field.options.steps ? (l(!0), c(v, { key: 0 }, T(e.field.options.steps, (r, d) => (l(), a(g, {
               target: e.refField(r.target)?.$el,
               title: r.title
             }, {
-              default: u(() => [
+              default: f(() => [
                 h(p, {
                   modelValue: r.content,
                   "onUpdate:modelValue": (P) => r.content = P,
@@ -13010,7 +13204,7 @@ function rf(e, i, t, o, n, m) {
         }, [
           e.field.options.indicators ? {
             name: "indicators",
-            fn: u(({ current: r, total: d }) => [
+            fn: f(({ current: r, total: d }) => [
               F("span", null, y(r + 1) + " / " + y(d), 1)
             ]),
             key: "0"
@@ -13021,15 +13215,15 @@ function rf(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "style", "sub-form-row-id"]);
 }
-const af = /* @__PURE__ */ I(sf, [["render", rf], ["__scopeId", "data-v-d56efa33"]]), df = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const yu = /* @__PURE__ */ I(gu, [["render", Fu], ["__scopeId", "data-v-d56efa33"]]), vu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: af
-}, Symbol.toStringTag, { value: "Module" })), uf = C({
+  default: yu
+}, Symbol.toStringTag, { value: "Module" })), wu = C({
   name: "tree-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SdCrudTree: pi
+    SdCrudTree: bi
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState"],
@@ -13165,8 +13359,8 @@ const af = /* @__PURE__ */ I(sf, [["render", rf], ["__scopeId", "data-v-d56efa33
     this.unregisterFromRefList();
   }
 });
-function ff(e, i, t, o, n, m) {
-  const s = re, f = V, p = W, g = he, w = pi, L = $;
+function Cu(e, i, t, o, n, m) {
+  const s = re, u = V, p = W, g = he, w = bi, L = $;
   return e.showWhenParent ? (l(), a(L, {
     key: 0,
     "build-rules": e.rules,
@@ -13181,7 +13375,7 @@ function ff(e, i, t, o, n, m) {
     class: S(["datagrid-container"]),
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(w, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -13224,7 +13418,7 @@ function ff(e, i, t, o, n, m) {
         "user-state": e.globalUserState,
         "build-state": e.builderStatus
       }, {
-        actionBtnRow: u((r) => [
+        actionBtnRow: f((r) => [
           h(s, {
             "report-list": e.field.options.reportList || [],
             size: "small",
@@ -13238,7 +13432,7 @@ function ff(e, i, t, o, n, m) {
               title: d.confirmTitle,
               onConfirm: (B) => e.emitButtonRowClick(d, +P, r.row, 0)
             }, {
-              reference: u(() => [
+              reference: f(() => [
                 h(p, {
                   size: "small",
                   type: d.type ? d.type : "",
@@ -13251,14 +13445,14 @@ function ff(e, i, t, o, n, m) {
                   loading: d.loading,
                   color: d.color
                 }, {
-                  default: u(() => [
-                    d.prefixIcon ? (l(), a(f, {
+                  default: f(() => [
+                    d.prefixIcon ? (l(), a(u, {
                       key: 0,
                       "icon-name": d.prefixIcon,
                       class: S(d.label ? "" : "ml-1")
                     }, null, 8, ["icon-name", "class"])) : b("", !0),
                     F("span", null, y(d.label), 1),
-                    d.suffixIcon ? (l(), a(f, {
+                    d.suffixIcon ? (l(), a(u, {
                       key: 1,
                       "icon-name": d.suffixIcon,
                       class: S(d.label ? "ml-1" : "")
@@ -13285,14 +13479,14 @@ function ff(e, i, t, o, n, m) {
               target: d.blank ? "_blank" : "_self",
               onClick: U((B) => e.emitButtonRowClick(d, +P, r.row, 0), ["prevent"])
             }, {
-              default: u(() => [
-                d.prefixIcon ? (l(), a(f, {
+              default: f(() => [
+                d.prefixIcon ? (l(), a(u, {
                   key: 0,
                   "icon-name": d.prefixIcon,
                   class: S(d.label ? "" : "ml-1")
                 }, null, 8, ["icon-name", "class"])) : b("", !0),
                 F("span", null, y(d.label), 1),
-                d.suffixIcon ? (l(), a(f, {
+                d.suffixIcon ? (l(), a(u, {
                   key: 1,
                   "icon-name": d.suffixIcon,
                   class: S(d.label ? "ml-1" : "")
@@ -13308,15 +13502,15 @@ function ff(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"])) : b("", !0);
 }
-const pf = /* @__PURE__ */ I(uf, [["render", ff], ["__scopeId", "data-v-c628ce18"]]), mf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Su = /* @__PURE__ */ I(wu, [["render", Cu], ["__scopeId", "data-v-c628ce18"]]), Iu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: pf
-}, Symbol.toStringTag, { value: "Module" })), hf = C({
+  default: Su
+}, Symbol.toStringTag, { value: "Module" })), Ru = C({
   name: "vue-ui",
   typeName: "FormField",
   components: {
     StaticContentWrapper: $,
-    SDCustomContent: mi
+    SDCustomContent: gi
   },
   mixins: [k],
   inject: ["refList", "getFormConfig", "globalOptionModel", "globalModel", "getOptionModel", "globalUserState"],
@@ -13340,17 +13534,19 @@ const pf = /* @__PURE__ */ I(uf, [["render", ff], ["__scopeId", "data-v-c628ce18
     // markRaw กัน component object โดน reactive wrap (Vue warn + เสีย perf)
     vueComponents() {
       return {
-        VueFlow: ie(Co),
-        Handle: ie(wo),
-        Panel: ie(vo),
+        VueFlow: Y(Mo),
+        Handle: Y(Ro),
+        Panel: Y(Io),
         // 🔴 ต้อง register ชื่อ kebab ตรงๆ ด้วย — Vue แปลง <sd-date-picker-be> เป็น 'SdDatePickerBe'
         //    (e เล็ก) ซึ่งไม่ตรงกับ 'SdDatePickerBE' ⇒ resolve ไม่เจอ tag หายเงียบๆ
-        SdDatePickerBE: ie(le),
-        "sd-date-picker-be": ie(le),
+        SdDatePickerBE: Y(le),
+        "sd-date-picker-be": Y(le),
         SdReport: this.sdReportBound,
         "sd-report": this.sdReportBound,
-        SdDrawingView: ie(Se),
-        "sd-drawing-view": ie(Se)
+        SdDrawingView: Y(Re),
+        "sd-drawing-view": Y(Re),
+        SdEmbedForm: Y(Me),
+        "sd-embed-form": Y(Me)
       };
     }
   },
@@ -13361,16 +13557,16 @@ const pf = /* @__PURE__ */ I(uf, [["render", ff], ["__scopeId", "data-v-c628ce18
     this.registerToRefList(), this.handleOnMounted();
   },
   setup() {
-    const e = R(null), i = $i({}), t = z("globalUserState", null), o = ie(
+    const e = R(null), i = Ti({}), t = z("globalUserState", null), o = Y(
       C({
         name: "SdReportBound",
         inheritAttrs: !1,
         setup(m, { attrs: s }) {
-          return () => Li(re, { userState: t, ...s });
+          return () => Vi(re, { userState: t, ...s });
         }
       })
-    ), n = ie({
-      phrase: bt(() => t, Qe()?.appContext ?? null)
+    ), n = Y({
+      phrase: vt(() => t, xe()?.appContext ?? null)
     });
     return {
       fieldEditor: e,
@@ -13385,9 +13581,9 @@ const pf = /* @__PURE__ */ I(uf, [["render", ff], ["__scopeId", "data-v-c628ce18
     this.unregisterFromRefList();
   }
 });
-function cf(e, i, t, o, n, m) {
-  const s = mi, f = $;
-  return l(), a(f, {
+function Mu(e, i, t, o, n, m) {
+  const s = gi, u = $;
+  return l(), a(u, {
     "build-rules": e.rules,
     field: e.field,
     builder: e.builder,
@@ -13399,7 +13595,7 @@ function cf(e, i, t, o, n, m) {
     "sub-form-col-index": e.subFormColIndex,
     "sub-form-row-id": e.subFormRowId
   }, {
-    default: u(() => [
+    default: f(() => [
       (l(), a(s, {
         ref: "fieldEditor",
         key: e.field.id,
@@ -13415,17 +13611,17 @@ function cf(e, i, t, o, n, m) {
     _: 1
   }, 8, ["build-rules", "field", "builder", "builder-status", "parent-field", "parent-list", "index-of-parent-list", "sub-form-row-index", "sub-form-col-index", "sub-form-row-id"]);
 }
-const bf = /* @__PURE__ */ I(hf, [["render", cf]]), gf = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const ku = /* @__PURE__ */ I(Ru, [["render", Mu]]), Pu = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: bf
+  default: ku
 }, Symbol.toStringTag, { value: "Module" }));
-function Je() {
+function Ye() {
   return {
     fields: [],
-    formConfig: D(Ff())
+    formConfig: D(Ou())
   };
 }
-function Ff() {
+function Ou() {
   return {
     modelName: "formData",
     refName: "sdForm",
@@ -13448,7 +13644,7 @@ function Ff() {
     onFormUnmounted: ""
   };
 }
-function yf(e, i) {
+function Eu(e, i) {
   if (!e) return "";
   let t = e.replace(/\\n/g, "").replace(/[\s\r\n'"]/g, "").replace(/-----BEGIN.*?-----/g, "").replace(/-----END.*?-----/g, "");
   const o = "-----BEGIN PUBLIC KEY-----", n = "-----END PUBLIC KEY-----", m = t.match(/.{1,64}/g)?.join(`
@@ -13457,20 +13653,20 @@ function yf(e, i) {
 ${m}
 ${n}`;
 }
-const vf = (e, i) => {
+const $u = (e, i) => {
   try {
-    return new Mo(i).decryptPublic(e, "utf8");
+    return new Eo(i).decryptPublic(e, "utf8");
   } catch {
     return "";
   }
-}, wf = async function(e, i) {
+}, Lu = async function(e, i) {
   if (!e) return {};
-  const { key: t, iv: o, data: n } = e, m = (f) => {
+  const { key: t, iv: o, data: n } = e, m = (u) => {
     try {
-      if (!f) return null;
-      const p = vf(t, yf(f, "public"));
+      if (!u) return null;
+      const p = $u(t, Eu(u, "public"));
       if (!p) return null;
-      const w = So.decrypt(n, Ke(p), { iv: Ke(o), mode: Ro.CBC, padding: Io.PKCS7 }).toString(Ri.Utf8);
+      const w = ko.decrypt(n, Xe(p), { iv: Xe(o), mode: Oo.CBC, padding: Po.PKCS7 }).toString(Oi.Utf8);
       return w ? JSON.parse(w) : null;
     } catch {
       return null;
@@ -13484,10 +13680,10 @@ FDOtUsg8r6dqxCMULJpEnZ2ou370CL+XDlxn3oKorwM7LPTe2qr1DTvwVvLJx2hl
 tjverk8X5A9+IBcvMQIDAQAB
 -----END PUBLIC KEY-----`)), s !== null ? s : {};
 };
-function Ke(e) {
-  return Ri.Hex.parse(e);
+function Xe(e) {
+  return Oi.Hex.parse(e);
 }
-const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
+const _e = /* @__PURE__ */ new WeakMap(), ju = C({
   name: "SdFormRender",
   emits: ["formChange"],
   components: {
@@ -13569,7 +13765,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       onResetForm: !1,
       showInput: !0,
       parentDisable: !1,
-      ProviderType: ke,
+      ProviderType: $e,
       useUserState: this.$props.userState,
       showPopupFlag: !1,
       showPopupGridFlag: !1,
@@ -13578,10 +13774,10 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       backdropParent: !1,
       formIdParent: this.sdform.joiner_field.joiner_enable && this.sdform.joiner_field.form_id !== "" ? D(this.sdform.joiner_field.form_id.value) : "",
       dataIdParent: "",
-      router: Ii(),
-      route: Si(),
+      router: Pi(),
+      route: ki(),
       isDark: q(),
-      copyClipboard: Rt,
+      copyClipboard: Ot,
       loadedForm: !1,
       // joiner ยัง resolve label ของ parent ไม่เสร็จ → overlay กันกดมั่ว. ไม่มี joiner = พร้อมทันที
       joinerReady: !this.sdform.joiner_field.joiner_enable,
@@ -13654,16 +13850,16 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
     // และ formParams เปลี่ยนทุกครั้งที่พิมพ์ช่องไหนก็ได้ → ช่อง joiner วาดใหม่ทุกตัวอักษร
     // คืน object เดิมถ้าค่า :name ที่ sql_filter ใช้ไม่เปลี่ยน (query ใช้ params แค่นั้น) → Vue ไม่ re-render
     joinerDataProvider() {
-      const e = this.sdform.joiner_field, i = this.formParams, t = It(e.sql_filter || "", i), o = Ze.get(this.$);
+      const e = this.sdform.joiner_field, i = this.formParams, t = Pt(e.sql_filter || "", i), o = _e.get(this.$);
       if (o && o.signature === t)
         return o.provider;
       const n = {
         providerId: e.form_id.value,
-        providerType: ke.FORM,
+        providerType: $e.FORM,
         params: i || null,
         options: { orderBy: e.order_by, where: e.sql_filter }
       };
-      return Ze.set(this.$, { signature: t, provider: n }), n;
+      return _e.set(this.$, { signature: t, provider: n }), n;
     }
   },
   watch: {
@@ -13682,7 +13878,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       renderFormRef: e,
       parentInput: i,
       loadingStart: () => {
-        t = co.service({
+        t = yo.service({
           lock: !0,
           text: "Loading",
           background: "rgba(0, 0, 0, 0.7)",
@@ -13703,7 +13899,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
   },
   methods: {
     subFormOpen(e) {
-      this.showPopupFlag = $e(e.modelValue) ? e.modelValue : !0;
+      this.showPopupFlag = Te(e.modelValue) ? e.modelValue : !0;
       const i = {
         modelValue: this.showPopupFlag,
         formId: this.formIdParent,
@@ -13726,7 +13922,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
     },
     // เปิด CRUD grid popup — mirror ของ subFormOpen แต่ผูกกับ <sd-crud-popup-grid>
     gridOpen(e) {
-      this.showPopupGridFlag = $e(e.modelValue) ? e.modelValue : !0;
+      this.showPopupGridFlag = Te(e.modelValue) ? e.modelValue : !0;
       const i = {
         modelValue: this.showPopupGridFlag,
         formId: "",
@@ -13745,8 +13941,8 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       if (this.loadedForm = !1, this.formRender)
         this.formRenderModel = this.formRender;
       else {
-        const e = await wf(this.sdform.form_model, this.userState);
-        e ? e.model ? this.formRenderModel = e.model : this.formRenderModel = Je() : this.formRenderModel = Je();
+        const e = await Lu(this.sdform.form_model, this.userState);
+        e ? e.model ? this.formRenderModel = e.model : this.formRenderModel = Ye() : this.formRenderModel = Ye();
       }
       this.shouldDeferJoinerFields() && (this.showInput = !1), this.buildFormModel(this.formRenderModel ? this.formRenderModel.fields : null), this.initFormRender();
     },
@@ -13788,8 +13984,8 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       if (this.sdform.joiner_field.joiner_enable && this.formData[this.sdform.joiner_field.field_name] && (i = this.formData[this.sdform.joiner_field.field_name]), this.formDataModel[this.sdform.joiner_field.field_name]) {
         let t = this.formData._id ? this.formData._id : "";
         this.formDataModel.xparentx = this.formDataModel[this.sdform.joiner_field.field_name].value || null, e = this.formDataModel[this.sdform.joiner_field.field_name];
-        const o = await St(this.sdform.dataid, t, this.formDataModel, this.$data.useUserState);
-        o.data ? (this.showInput = !1, x.warning(o.message)) : this.showInput = !0;
+        const o = await kt(this.sdform.dataid, t, this.formDataModel, this.$data.useUserState);
+        o.data ? (this.showInput = !1, ie.warning(o.message)) : this.showInput = !0;
       } else
         this.formDataModel.xparentx = null, this.showInput = !1;
       try {
@@ -13801,7 +13997,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
     },
     notify(e, i = "info", t = "Notification", o = 5e3) {
       try {
-        Ci({
+        Mi({
           title: t,
           type: i,
           message: e,
@@ -13813,7 +14009,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
     },
     alert(e, i = "info", t = 4e3) {
       try {
-        x({
+        ie({
           grouping: !0,
           type: i,
           message: e,
@@ -13951,11 +14147,11 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
             this.showInput = !0;
           else if (this.parentId != "") {
             this.joinerReady = !1;
-            const e = this.sdform.joiner_field.form_id.value, i = this.sdform.joiner_field.joiner_variable, t = Ct(), o = t.getRaw(e, i, this.parentId);
+            const e = this.sdform.joiner_field.form_id.value, i = this.sdform.joiner_field.joiner_variable, t = Mt(), o = t.getRaw(e, i, this.parentId);
             o ? (this.parentInput.itemSelected = D(o), this.parentInput.addRawData(this.parentInput.itemSelected), this.parentInput.multiItemsList(this.parentInput.rawData), this.parentInput.value = this.parentId, this.joinerReady = !0) : this.parentInput.getDataOne(
               {
                 providerId: e,
-                providerType: ke.FORM,
+                providerType: $e.FORM,
                 params: { id: this.parentId },
                 options: { where: "_id = CONVERT(:id, 'objectId')" }
               },
@@ -13993,7 +14189,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       this.formId = "sdRender" + pe(), e && this.insertCustomStyleAndScriptNode(), this.handleOnCreated(), this.addFieldValidateEventHandler(), this.registerFormToRefList();
     },
     insertCustomStyleAndScriptNode() {
-      this.formConfig && this.formConfig.cssCode && vt(this.formConfig.cssCode, this.previewState ? "" : this.formId), this.formConfig && this.formConfig.functions && wt(this.formConfig.functions, this.previewState ? "" : this.formId);
+      this.formConfig && this.formConfig.cssCode && It(this.formConfig.cssCode, this.previewState ? "" : this.formId), this.formConfig && this.formConfig.functions && Rt(this.formConfig.functions, this.previewState ? "" : this.formId);
     },
     addFieldChangeEventHandler() {
       try {
@@ -14008,7 +14204,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       try {
         if (this.formConfig && this.formConfig.onFormDataChange) {
           const s = E(this.formConfig.onFormDataChange, ["fieldName", "newValue", "oldValue", "formModel", "subFormName", "subFormRowIndex"]).call(this, e, i, t, this.formDataModel, o, n);
-          s && typeof s.then == "function" && s.catch((f) => this.alert(f?.message || String(f), "warning"));
+          s && typeof s.then == "function" && s.catch((u) => this.alert(u?.message || String(u), "warning"));
         }
       } catch (m) {
         this.alert(m.message, "warning");
@@ -14066,7 +14262,7 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       let i = [], t = null, o = (n, m) => {
         n.options && n.options.name === e && (t = m.options.name);
       };
-      if (yt(this.fields, o), t) {
+      if (St(this.fields, o), t) {
         let n = this.getFieldRef(t);
         if (n) {
           let m = n.getRowIdData();
@@ -14255,10 +14451,10 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
       }));
     },
     getFieldInput() {
-      return Ft(this.formRenderModel.fields);
+      return Ct(this.formRenderModel.fields);
     },
     getContainerFields() {
-      return gt(this.formRenderModel.fields);
+      return wt(this.formRenderModel.fields);
     },
     addEC(e, i) {
       this.externalComponents[e] = i;
@@ -14273,12 +14469,12 @@ const Ze = /* @__PURE__ */ new WeakMap(), Cf = C({
   beforeUnmount() {
     this.handleOnUnmounted();
   }
-}), Sf = ["data-id"], If = { style: { margin: "0px" } }, Rf = {
+}), Du = ["data-id"], Tu = { style: { margin: "0px" } }, Vu = {
   key: 2,
   class: "widget-wrapper"
-}, Mf = { key: 0 }, kf = { key: 1 };
-function Pf(e, i, t, o, n, m) {
-  const s = V, f = de, p = W, g = Mt, w = ae, L = bi, r = ci, d = mo, P = kt, B = Pt, ue = ho;
+}, Uu = { key: 0 }, zu = { key: 1 };
+function Bu(e, i, t, o, n, m) {
+  const s = V, u = de, p = W, g = Et, w = ae, L = vi, r = yi, d = go, P = $t, B = Lt, fe = Fo;
   return l(), c(v, null, [
     Q((l(), a(d, {
       "label-position": e.labelPosition,
@@ -14291,7 +14487,7 @@ function Pf(e, i, t, o, n, m) {
       onSubmit: i[1] || (i[1] = U(() => {
       }, ["prevent"]))
     }, {
-      default: u(() => [
+      default: f(() => [
         e.sdform.joiner_field && e.sdform.joiner_field.joiner_enable ? (l(), c("div", {
           key: 0,
           class: "joiner-wrapper",
@@ -14307,15 +14503,15 @@ function Pf(e, i, t, o, n, m) {
             required: "",
             prop: e.sdform.joiner_field.field_name
           }, {
-            label: u(() => [
+            label: f(() => [
               F("span", null, [
                 O(y(e.sdform.joiner_field.joiner_label) + " ", 1),
-                e.sdform.joiner_field.joiner_hint ? (l(), a(f, {
+                e.sdform.joiner_field.joiner_hint ? (l(), a(u, {
                   key: 0,
                   content: e.sdform.joiner_field.joiner_hint,
                   effect: "dark"
                 }, {
-                  default: u(() => [
+                  default: f(() => [
                     h(s, {
                       "icon-name": "el-info-filled",
                       size: "13px"
@@ -14325,7 +14521,7 @@ function Pf(e, i, t, o, n, m) {
                 }, 8, ["content"])) : b("", !0)
               ])
             ]),
-            default: u(() => [
+            default: f(() => [
               h(g, {
                 ref: "parentInput",
                 modelValue: e.formDataModel[e.sdform.joiner_field.field_name],
@@ -14348,10 +14544,10 @@ function Pf(e, i, t, o, n, m) {
                 size: e.size,
                 onReady: e.onJoinerReady,
                 onChange: e.handleJoinerChange
-              }, Y({ _: 2 }, [
+              }, X({ _: 2 }, [
                 e.disabled ? void 0 : {
                   name: "prefix",
-                  fn: u(() => [
+                  fn: f(() => [
                     e.showInput ? b("", !0) : (l(), c(v, { key: 0 }, [
                       e.sdform.joiner_field.insert_enable ? (l(), a(p, {
                         key: 0,
@@ -14395,7 +14591,7 @@ function Pf(e, i, t, o, n, m) {
                 size: "small",
                 style: { position: "absolute", top: "0", right: "0", "z-index": "999" }
               }, {
-                default: u(() => [
+                default: f(() => [
                   O(y(e.sdform.joiner_field.field_name), 1)
                 ]),
                 _: 1
@@ -14403,18 +14599,18 @@ function Pf(e, i, t, o, n, m) {
             ]),
             _: 1
           }, 8, ["label", "label-width", "size", "label-position", "class", "prop"])) : b("", !0)
-        ], 8, Sf)) : b("", !0),
+        ], 8, Du)) : b("", !0),
         e.dataError ? (l(), a(r, {
           key: 1,
           title: "Data Validation Error",
           type: "error",
           style: { "margin-bottom": "15px" }
         }, {
-          default: u(() => [
-            F("ul", If, [
-              (l(!0), c(v, null, T(e.formData.xerrorx, (K, fe) => (l(), c("li", null, [
+          default: f(() => [
+            F("ul", Tu, [
+              (l(!0), c(v, null, T(e.formData.xerrorx, (K, ue) => (l(), c("li", null, [
                 F("b", null, [
-                  F("u", null, y(fe), 1)
+                  F("u", null, y(ue), 1)
                 ]),
                 O(" " + y(K), 1)
               ]))), 256))
@@ -14422,22 +14618,22 @@ function Pf(e, i, t, o, n, m) {
           ]),
           _: 1
         })) : b("", !0),
-        e.showInput ? (l(), c("div", Rf, [
-          (l(!0), c(v, null, T(e.fields, (K, fe) => (l(), c(v, null, [
+        e.showInput ? (l(), c("div", Vu, [
+          (l(!0), c(v, null, T(e.fields, (K, ue) => (l(), c(v, null, [
             K.category === "container" ? (l(), a(N(K.component + "-render"), {
               field: K,
-              key: K.id ? K.id : fe,
+              key: K.id ? K.id : ue,
               "parent-list": e.fields,
-              "index-of-parent-list": fe,
+              "index-of-parent-list": ue,
               "parent-field": null
             }, null, 8, ["field", "parent-list", "index-of-parent-list"])) : (l(), a(N(K.component), {
               field: K,
               "form-model": e.formDataModel,
               builder: null,
               "builder-status": !1,
-              key: K.id ? K.id : fe,
+              key: K.id ? K.id : ue,
               "parent-list": e.fields,
-              "index-of-parent-list": fe,
+              "index-of-parent-list": ue,
               "parent-field": null
             }, null, 8, ["field", "form-model", "parent-list", "index-of-parent-list"]))
           ], 64))), 256))
@@ -14445,10 +14641,10 @@ function Pf(e, i, t, o, n, m) {
       ]),
       _: 1
     }, 8, ["label-position", "size", "class", "label-width", "model"])), [
-      [ue, !e.joinerReady]
+      [fe, !e.joinerReady]
     ]),
-    e.showPopupFlag ? (l(), c("div", Mf, [
-      (l(), a(P, te({
+    e.showPopupFlag ? (l(), c("div", Uu, [
+      (l(), a(P, oe({
         key: e.subFormBindProps.formId,
         ref: "refSubForm"
       }, e.subFormBindProps, {
@@ -14456,16 +14652,16 @@ function Pf(e, i, t, o, n, m) {
         "user-state": e.userState
       }), null, 16, ["user-state"]))
     ])) : b("", !0),
-    e.showPopupGridFlag ? (l(), c("div", kf, [
-      h(B, te({ ref: "refGrid" }, e.gridBindProps, { "user-state": e.userState }), null, 16, ["user-state"])
+    e.showPopupGridFlag ? (l(), c("div", zu, [
+      h(B, oe({ ref: "refGrid" }, e.gridBindProps, { "user-state": e.userState }), null, 16, ["user-state"])
     ])) : b("", !0)
   ], 64);
 }
-const Of = /* @__PURE__ */ I(Cf, [["render", Pf], ["__scopeId", "data-v-80f3c81d"]]), wm = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+const Au = /* @__PURE__ */ I(ju, [["render", Bu], ["__scopeId", "data-v-80f3c81d"]]), jm = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
-  default: Of
+  default: Au
 }, Symbol.toStringTag, { value: "Module" }));
 export {
-  wm as S,
-  vm as i
+  jm as S,
+  Lm as i
 };
